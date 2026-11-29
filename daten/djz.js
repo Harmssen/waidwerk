@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-11-28T06:30",
+ "stand": "2026-11-29T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
   {
@@ -30,7 +30,7 @@ window.DJZ = {
    "date": "2026-11-24",
    "title": "Wildschwein auf Stadttour: Polizei und Feuerwehr rücken an",
    "tag": "Recht",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1JodVAyWFNxdmFDZTF6ZC1KWl8wTnhUaVlrVUExdTNWS05yLV9tdFBBRjNIQVI0UnluUjJkcmNiN1FsOGs4RzVCY29lVnlrODlNdXhRSW9aWG5LNUFTNkhUNFI4MzR2dXUwMnZ6MlVUb3FzY1lFU1dFV19ldk9oOHdQWEZHOUU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkN3N0eXRwdExaQzF2VlRoeVZZT2VFcFZOX0ZtcGhwa1BxWjFVc0E0Q25QYk83ajF2NVpISHBmeHpLMEJaX1haSWx6bTJ6eVctSmFRT1I3WnJkazN5cV9UM2J0YmpLUGl1VmxmWlRBLTFrc0M2Q1Nrb0ltR1R2SWM?oc=5"
   },
   {
    "date": "2026-11-23",
