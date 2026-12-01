@@ -15,7 +15,8 @@ window.REHALTER_FOTOS = {
     "autor": "Revierbewohner (YouTube)",
     "lizenz": "YouTube-Videostandbild, nur intern",
     "quelle": "https://www.youtube.com/watch?v=9g1hwIzd7N0"
-   }
+   },
+   "belegart": "Kitz eindeutig (Größe, Gesicht, Jahreszeit)"
   },
   {
    "ansicht": "seite",
@@ -30,7 +31,8 @@ window.REHALTER_FOTOS = {
     "autor": "PIRSCH",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/rehboecke-erlegen-tipps-tricks-zur-jaehrlingsjagd-im-fruehjahr-40935"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
@@ -39,28 +41,30 @@ window.REHALTER_FOTOS = {
    "j": 1,
    "titel": "Jährling (Knopfspießer)",
    "ca": false,
-   "beleg": "Jährling (Knopfspießer)",
+   "beleg": "PIRSCH-Aufmacher: „Der Fokus sollte im Frühjahr auf Jährlingen liegen“ (Knopfspießer)",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-14-jaehrling-fruehjahr.jpg",
     "autor": "PIRSCH",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/immer-auf-die-kleinen-jagd-auf-schmalrehe-und-jaehrlinge-41091"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
    "sex": "m",
    "alter": 1,
-   "j": 1,
+   "j": 2,
    "titel": "Starker Jährling (Sechser)",
    "ca": false,
-   "beleg": "Starker Jährling",
+   "beleg": "DJZ-Rehbock-Quiz 5 (2023): „altersbestätigt, Revier in Österreich“; Auflösung Printheft 5/2023",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-08-jaehrling-stark-sechser.jpg",
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-5/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "seite",
@@ -69,43 +73,14 @@ window.REHALTER_FOTOS = {
    "j": 2,
    "titel": "Jährling (Spießer)",
    "ca": false,
-   "beleg": "Jährling (Spießer)",
+   "beleg": "DJZ-Rehbock-Quiz 4 (2023): „altersbestätigt, Revier in Österreich“; Auflösung Printheft 5/2023",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-05-jaehrling-spiesser-mahd.jpg",
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-4/"
-   }
-  },
-  {
-   "ansicht": "seite",
-   "sex": "m",
-   "alter": 1,
-   "j": 4,
-   "titel": "Jährling",
-   "ca": false,
-   "beleg": "Jährling",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-13-jaehrling-august.jpg",
-    "autor": "Wild und Hund (Agenturfoto)",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
-  },
-  {
-   "ansicht": "seite",
-   "sex": "m",
-   "alter": 2,
-   "j": 0,
-   "titel": "Zweijähriger Bock, graue Winterdecke",
-   "ca": false,
-   "beleg": "Zweijähriger Bock (graue Winterdecke)",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-20-zweijaehrig-winterdecke.jpg",
-    "autor": "Wild und Hund (Agenturfoto)",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "seite",
@@ -114,13 +89,14 @@ window.REHALTER_FOTOS = {
    "j": 3,
    "titel": "Zweijähriger Bock (Gabler)",
    "ca": false,
-   "beleg": "Zweijähriger Bock (Gabler)",
+   "beleg": "DJZ-Rehbock-Quiz (2023): „altersbestätigt, Revier in Österreich“; Auflösung Printheft 5/2023",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-18-zweijaehrig-gabler.jpg",
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-2/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "seite",
@@ -135,7 +111,8 @@ window.REHALTER_FOTOS = {
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-3/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "seite",
@@ -150,7 +127,8 @@ window.REHALTER_FOTOS = {
     "autor": "Henk Monster (Wikimedia Commons)",
     "lizenz": "CC BY 3.0",
     "quelle": "https://commons.wikimedia.org/wiki/File:A_Roe-buck_(small_kind_of_deer)_of_3_years_old_in_the_fenced_meadow_at_Hoge_Veluwe_Arnhem-Schaarsbergen_-_panoramio.jpg"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
@@ -159,13 +137,14 @@ window.REHALTER_FOTOS = {
    "j": 3,
    "titel": "Vierjähriger Bock",
    "ca": false,
-   "beleg": "Vierjähriger Bock",
+   "beleg": "DJZ-Rehbock-Quiz (2023): „altersbestätigt, Revier in Österreich“; Auflösung Printheft 5/2023",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-22-vierjaehrig.jpg",
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-6/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "seite",
@@ -174,28 +153,30 @@ window.REHALTER_FOTOS = {
    "j": 3,
    "titel": "Fünfjähriger Bock (Blattzeit)",
    "ca": false,
-   "beleg": "Fünfjähriger Bock",
+   "beleg": "DJZ-Rehbock-Quiz 8 (2023): „altersbestätigt, Revier in Österreich“; Auflösung Printheft 5/2023",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-23-fuenfjaehrig-blattzeit.jpg",
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-8/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "seite",
    "sex": "m",
    "alter": 6,
-   "j": 4,
+   "j": 2,
    "titel": "Sechsjähriger Bock (ungerader Achter)",
    "ca": false,
-   "beleg": "Sechsjähriger Bock (ungerader Achter)",
+   "beleg": "DJZ-Rehbock-Quiz 10 (2023): „altersbestätigt, Revier in Österreich“; Auflösung Printheft 5/2023",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-24-sechsjaehrig-achter.jpg",
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-10/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "seite",
@@ -204,13 +185,14 @@ window.REHALTER_FOTOS = {
    "j": 4,
    "titel": "Alter Bock (8 Jahre und älter)",
    "ca": false,
-   "beleg": "Alter Bock (8 Jahre und älter)",
+   "beleg": "DJZ-Rehbock-Quiz (2023): „altersbestätigt, Revier in Österreich“; Auflösung Printheft 5/2023",
    "bild": {
     "datei": "bilder/ansprechen/reh-bock-25-achtjaehrig-plus.jpg",
     "autor": "DJZ-Rehbock-Quiz",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/rehbock-quiz-7/"
-   }
+   },
+   "belegart": "DJZ-Quiz 2023 „altersbestätigt“ (Auflösung nur im Printheft)"
   },
   {
    "ansicht": "kopf",
@@ -225,37 +207,8 @@ window.REHALTER_FOTOS = {
     "autor": "PIRSCH / sebgsh – stock.adobe.com",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/mythos-moerderboecke-wie-gefaehrlich-sind-spiesser-beim-rehwild-38912"
-   }
-  },
-  {
-   "ansicht": "kopf",
-   "sex": "m",
-   "alter": 1,
-   "j": 1,
-   "titel": "Jährling (Spießer) im Haarwechsel",
-   "ca": false,
-   "beleg": "Spießer im Haarwechsel",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-39-spiesser-haarwechsel.jpg",
-    "autor": "PIRSCH / Claas Nowak",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/mythos-moerderboecke-wie-gefaehrlich-sind-spiesser-beim-rehwild-38912"
-   }
-  },
-  {
-   "ansicht": "kopf",
-   "sex": "m",
-   "alter": 1,
-   "j": 3,
-   "titel": "Jährling (Sechser) von vorn",
-   "ca": false,
-   "beleg": "Jährling (Sechser)",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-07-jaehrling-sechser.jpg",
-    "autor": "Naturfoto Schilling / Wild und Hund",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
@@ -270,7 +223,8 @@ window.REHALTER_FOTOS = {
     "autor": "AnRo0002",
     "lizenz": "CC0",
     "quelle": "https://commons.wikimedia.org/wiki/File:20240613Capreolus_capreolus1.jpg"
-   }
+   },
+   "belegart": "Fleckenkleid und Aufnahmedatum – Kitz eindeutig"
   },
   {
    "ansicht": "seite",
@@ -279,20 +233,21 @@ window.REHALTER_FOTOS = {
    "j": 4,
    "titel": "Zwei Kitze im Spätsommer",
    "ca": false,
-   "beleg": "Zwei Kitze",
+   "beleg": "PIRSCH: „Von den Rehkitzen schauen nur die Häupter aus dem grünen Blätterwald raus“",
    "bild": {
     "datei": "bilder/ansprechen/reh-weibl-39-kitze-spaetsommer.jpg",
     "autor": "PIRSCH (Bildnachweis auf der Seite)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/kitzbejagung-ab-august-jagdzeiten-fuer-rehwild-auf-dem-pruefstand-36168"
-   }
+   },
+   "belegart": "Kitz eindeutig (Größe, Gesicht, Jahreszeit)"
   },
   {
    "ansicht": "seite",
    "sex": "x",
    "alter": 0,
    "j": 8,
-   "titel": "Ricke mit Bock- und Geißkitz im Winter",
+   "titel": "Ricke mit zwei Kitzen im Winter",
    "ca": false,
    "beleg": "Ricke mit Bockkitz und Geißkitz",
    "bild": {
@@ -300,7 +255,8 @@ window.REHALTER_FOTOS = {
     "autor": "Kanal „Wald Jäger“ (YouTube)",
     "lizenz": "YouTube-Videostandbild, nur intern",
     "quelle": "https://www.youtube.com/watch?v=x3Ox1juJu0o"
-   }
+   },
+   "belegart": "Kitz eindeutig (Größe, Gesicht, Jahreszeit)"
   },
   {
    "ansicht": "seite",
@@ -315,22 +271,24 @@ window.REHALTER_FOTOS = {
     "autor": "PIRSCH (Bildnachweis auf der Seite)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/schmalrehe-ansprechen-darauf-sollten-sie-bei-der-jagd-achten-38809"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
    "sex": "f",
    "alter": 1,
-   "j": 1,
+   "j": 2,
    "titel": "Schmalreh (körperlich stark)",
    "ca": false,
-   "beleg": "Schmalreh (körperlich stark)",
+   "beleg": "PIRSCH: „Ein körperlich sehr starkes Schmalreh mit deutlich jugendlichen Zügen“",
    "bild": {
     "datei": "bilder/ansprechen/reh-weibl-24-kapitales-schmalreh.jpg",
     "autor": "PIRSCH (Bildnachweis auf der Seite)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/jagd-auf-schmalrehe-mit-vorsicht-den-mai-34084"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
@@ -345,7 +303,8 @@ window.REHALTER_FOTOS = {
     "autor": "Georg Bonsen (in WILD UND HUND)",
     "lizenz": "Magazinseite (Website-Scan, zugeschnitten), nur intern",
     "quelle": "https://wildundhund.de/der-schmale-grat-schmalrehe-ansprechen/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
@@ -360,7 +319,8 @@ window.REHALTER_FOTOS = {
     "autor": "PIRSCH (Bildnachweis auf der Seite)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/jagd-auf-schmalrehe-mit-vorsicht-den-mai-34084"
-   }
+   },
+   "belegart": "markiertes Stück (Ohrmarke)"
   },
   {
    "ansicht": "kopf",
@@ -375,7 +335,8 @@ window.REHALTER_FOTOS = {
     "autor": "Dieter Hopf (DJZ)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://djz.de/schmalrehe-jetzt-oder-nie/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "kopf",
@@ -390,7 +351,8 @@ window.REHALTER_FOTOS = {
     "autor": "PIRSCH (Bildnachweis auf der Seite)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/jagd-auf-schmalrehe-mit-vorsicht-den-mai-34084"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "hinten",
@@ -405,7 +367,8 @@ window.REHALTER_FOTOS = {
     "autor": "Christian Schätze (JÄGER)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.jaegermagazin.de/jaeger-praxis/rehwild-ansprechen-wie-die-unterscheidung-von-schmalwild-und-ricke-gelingt/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "gebiss",
@@ -420,13 +383,14 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Abbildung, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden"
   },
   {
    "ansicht": "gebiss",
    "sex": "x",
    "alter": 1.25,
-   "j": 3,
+   "j": 5,
    "titel": "Unterkiefer 1¼-jährig",
    "ca": false,
    "beleg": "1 ¼ jährig",
@@ -435,7 +399,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden"
   },
   {
    "ansicht": "gebiss",
@@ -450,7 +415,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden (Abschliff-Schätzung)"
   },
   {
    "ansicht": "gebiss",
@@ -465,7 +431,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden (Abschliff-Schätzung)"
   },
   {
    "ansicht": "gebiss",
@@ -480,7 +447,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden (Abschliff-Schätzung)"
   },
   {
    "ansicht": "gebiss",
@@ -495,7 +463,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden (Abschliff-Schätzung)"
   },
   {
    "ansicht": "gebiss",
@@ -510,7 +479,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden (Abschliff-Schätzung)"
   },
   {
    "ansicht": "gebiss",
@@ -525,7 +495,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden (Abschliff-Schätzung)"
   },
   {
    "ansicht": "gebiss",
@@ -540,7 +511,8 @@ window.REHALTER_FOTOS = {
     "autor": "Amt für Jagd und Fischerei Graubünden",
     "lizenz": "Merkblatt-Foto, nur intern",
     "quelle": "https://www.gr.ch/DE/institutionen/verwaltung/diem/ajf/jagd/JagdDokumente/Merkbl%C3%A4tter,%20Publikationen,%20Projekte/6500-199.171_Altersbestimmung_Paarhufer.pdf"
-   }
+   },
+   "belegart": "Referenztafel Amt für Jagd und Fischerei Graubünden (Abschliff-Schätzung)"
   },
   {
    "ansicht": "kopf",
@@ -555,13 +527,14 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.jaegermagazin.de/wildarten/rehwild/bockjagd-nach-der-brunft-so-finden-sie-alte-boecke-im-herbst/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "kopf",
    "sex": "m",
    "alter": 1,
-   "j": 2,
+   "j": 4,
    "titel": "Jährlingsspießer frontal, Sommerdecke",
    "ca": false,
    "beleg": "Bildunterschrift/Alt: „Jährlingsspießer“",
@@ -570,13 +543,14 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://waidwissen.com/rehwild"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "kopf",
    "sex": "m",
    "alter": 3,
-   "j": 2,
+   "j": 0,
    "titel": "Kapitalbock (Serie B) als Dreijähriger, Haupt frontal",
    "ca": false,
    "beleg": "„3-jährig – Dieser Kapitalbock zeigte stets viel Masse, ob als Dreijähriger, ein Jahr später (unten) oder als Fünfjähriger“",
@@ -586,7 +560,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "derselbe Bock über Jahre verfolgt (Winsmann-Steins)"
   },
   {
    "ansicht": "kopf",
@@ -602,7 +577,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "derselbe Bock über Jahre verfolgt (Winsmann-Steins)"
   },
   {
    "ansicht": "kopf",
@@ -618,7 +594,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "derselbe Bock über Jahre verfolgt (Winsmann-Steins)"
   },
   {
    "ansicht": "kopf",
@@ -633,13 +610,14 @@ window.REHALTER_FOTOS = {
     "autor": "Burkhard Winsmann-Steins (Artikelautor/Fotograf)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
-   }
+   },
+   "belegart": "derselbe Bock über Jahre verfolgt (Winsmann-Steins)"
   },
   {
    "ansicht": "kopf",
    "sex": "m",
    "alter": 7,
-   "j": 2,
+   "j": 3,
    "titel": "Abnormer Bock (Serie C) mit sieben Jahren, Haupt frontal",
    "ca": false,
    "beleg": "„7-jährig“; Text: „Den abnormen Bock habe ich … 2000 und 2001 herangeblattet … nach dem Zahnabschliff sicher achtjährig“",
@@ -649,7 +627,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "Zahnabschliff nach Erlegung, zurückgerechnet (Winsmann-Steins)"
   },
   {
    "ansicht": "hinten",
@@ -664,13 +643,14 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.jaegermagazin.de/jaeger-praxis/rehwild-ansprechen-wie-die-unterscheidung-von-schmalwild-und-ricke-gelingt/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
    "sex": "m",
    "alter": 1,
-   "j": 2,
+   "j": 4,
    "titel": "Bock aus Schonen (Serie A) als Jährling",
    "ca": false,
    "beleg": "„1-jährig“; Text: „Sein 'Beibock' war ein guter Jährling … Es war also hundertprozentig der gute Jährling vom Vorjahr.“",
@@ -680,7 +660,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "derselbe Bock über Jahre verfolgt (Winsmann-Steins)"
   },
   {
    "ansicht": "seite",
@@ -696,7 +677,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "derselbe Bock über Jahre verfolgt (Winsmann-Steins)"
   },
   {
    "ansicht": "seite",
@@ -712,7 +694,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "derselbe Bock über Jahre verfolgt (Winsmann-Steins)"
   },
   {
    "ansicht": "seite",
@@ -727,7 +710,8 @@ window.REHALTER_FOTOS = {
     "autor": "Henk Monster",
     "lizenz": "CC BY 3.0 (Wikimedia Commons)",
     "quelle": "https://commons.wikimedia.org/wiki/File:A_Roe-buck_(small_kind_of_deer)_of_3_years_old_in_the_fenced_meadow_at_Hoge_Veluwe_Arnhem-Schaarsbergen_-_panoramio.jpg"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
@@ -742,13 +726,14 @@ window.REHALTER_FOTOS = {
     "autor": "Burkhard Winsmann-Steins (Artikelautor/Fotograf)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
-   }
+   },
+   "belegart": "derselbe Bock über Jahre verfolgt, als Siebenjähriger erlegt (Winsmann-Steins)"
   },
   {
    "ansicht": "seite",
    "sex": "m",
    "alter": 8,
-   "j": 6,
+   "j": 4,
    "titel": "Abnormer Bock (Serie C) mit acht Jahren",
    "ca": false,
    "beleg": "„8-jährig“; „Im Oktober 2001 wurde er erlegt und war nach dem Zahnabschliff sicher achtjährig.“",
@@ -758,28 +743,14 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/wiedererkennen-von-boecken/"
    },
-   "prio": 1
-  },
-  {
-   "ansicht": "seite",
-   "sex": "m",
-   "alter": 8,
-   "j": 2,
-   "titel": "Älterer Bock in fahlgrauer Winterdecke (Spätwinter/Frühjahr)",
-   "ca": false,
-   "beleg": "„Tiefsitzende Rosen, dicker Träger und eine fahlgraue Decke. Ganz klar ein älterer Bock“",
-   "bild": {
-    "datei": "bilder/rehalter/seite-bock-alt-winter-02.jpg",
-    "autor": "Jens Krüger",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://parey-jagdausbildung.de/rehwild-ansprechen/"
-   }
+   "prio": 1,
+   "belegart": "Zahnabschliff nach Erlegung (Winsmann-Steins)"
   },
   {
    "ansicht": "seite",
    "sex": "m",
    "alter": 0,
-   "j": 4,
+   "j": 5,
    "titel": "Bockkitz mit beginnenden Rosenstöcken (Spätsommer)",
    "ca": false,
    "beleg": "Alt: „Bockkitz mit Rosenstöcken (Spätsommer)“",
@@ -788,7 +759,8 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://waidwissen.com/rehwild"
-   }
+   },
+   "belegart": "Kitz eindeutig (Größe, Gesicht, Jahreszeit)"
   },
   {
    "ansicht": "seite",
@@ -803,7 +775,8 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://waidwissen.com/rehwild"
-   }
+   },
+   "belegart": "Kitz eindeutig (Größe, Gesicht, Jahreszeit)"
   },
   {
    "ansicht": "seite",
@@ -818,7 +791,8 @@ window.REHALTER_FOTOS = {
     "autor": "Dieter Hopf",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://parey-jagdausbildung.de/rehwild-ansprechen/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "seite",
@@ -833,7 +807,8 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.jaegermagazin.de/jaeger-praxis/rehwild-ansprechen-wie-die-unterscheidung-von-schmalwild-und-ricke-gelingt/"
-   }
+   },
+   "belegart": "Ansprache des Autors"
   },
   {
    "ansicht": "gehoern",
@@ -848,7 +823,8 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://waidwissen.com/rehwild"
-   }
+   },
+   "belegart": "Sammlung / Museum"
   },
   {
    "ansicht": "gehoern",
@@ -863,7 +839,8 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://waidwissen.com/rehwild"
-   }
+   },
+   "belegart": "Sammlung / Museum"
   },
   {
    "ansicht": "gehoern",
@@ -879,7 +856,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/geweihe-auf-dem-pruefstand-das-muessen-sie-ueber-die-trophaee-wissen-36849"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "Sammlung / Museum"
   },
   {
    "ansicht": "gehoern",
@@ -895,7 +873,8 @@ window.REHALTER_FOTOS = {
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/geweihe-auf-dem-pruefstand-das-muessen-sie-ueber-die-trophaee-wissen-36849"
    },
-   "prio": 1
+   "prio": 1,
+   "belegart": "Sammlung / Museum"
   }
  ]
 };

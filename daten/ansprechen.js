@@ -1641,13 +1641,7 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Sommer",
-   "beleg": "Dateiname der Bildagentur-Datei (Wild und Hund): „Rehwild-Naturfoto-Schilling … 6er_Jaehrling“; Bildbeschreibung „Jährling Wiese kauend Kartoffel“",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-07-jaehrling-sechser.jpg",
-    "autor": "Naturfoto Schilling / Wild und Hund",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
+   "beleg": "Dateiname der Bildagentur-Datei (Wild und Hund): „Rehwild-Naturfoto-Schilling … 6er_Jaehrling“; Bildbeschreibung „Jährling Wiese kauend Kartoffel“"
   },
   {
    "wildart": "Rehwild",
@@ -1797,13 +1791,7 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 2,
    "jahreszeit": "August",
-   "beleg": "Bildbeschreibung Wild und Hund: „Rehbock (Jährling) auf einer Wiese Anfang August, Hessen“",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-13-jaehrling-august.jpg",
-    "autor": "Wild und Hund (Agenturfoto)",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
+   "beleg": "Bildbeschreibung Wild und Hund: „Rehbock (Jährling) auf einer Wiese Anfang August, Hessen“"
   },
   {
    "wildart": "Rehwild",
@@ -1982,13 +1970,7 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Frühjahr/Herbst",
-   "beleg": "Dateiname der Bildagentur-Datei bei Wild und Hund: „2-jähriger Bock, graues Winterfell, hohes Gras“",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-20-zweijaehrig-winterdecke.jpg",
-    "autor": "Wild und Hund (Agenturfoto)",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
+   "beleg": "Dateiname der Bildagentur-Datei bei Wild und Hund: „2-jähriger Bock, graues Winterfell, hohes Gras“"
   },
   {
    "wildart": "Rehwild",
@@ -2467,13 +2449,7 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 2,
    "jahreszeit": "Mai",
-   "beleg": "PIRSCH-Aufmacher „Mörderböcke – Mythos oder Gefahr“, Alt-Text „Rehbock-Spiesser“ (Alter nicht angegeben)",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-39-spiesser-haarwechsel.jpg",
-    "autor": "PIRSCH / Claas Nowak",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/mythos-moerderboecke-wie-gefaehrlich-sind-spiesser-beim-rehwild-38912"
-   }
+   "beleg": "PIRSCH-Aufmacher „Mörderböcke – Mythos oder Gefahr“, Alt-Text „Rehbock-Spiesser“ (Alter nicht angegeben)"
   },
   {
    "wildart": "Rehwild",

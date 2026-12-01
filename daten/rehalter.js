@@ -578,7 +578,7 @@ window.REHALTER = {
       cap.dataset.key = key;
       cap.innerHTML = `<b>${esc(alt(f))}</b> · ${esc(f.titel)}${f.j !== undefined && a !== "gebiss" ? ` (${MONL[f.j]})` : ""}`
         + (achte ? `<span class="ra-achte">${achte}</span>` : "")
-        + `<small>${f.bild.quelle ? `<a href="${esc(f.bild.quelle)}" target="_blank" rel="noopener">${esc(f.bild.autor || "Quelle")}</a>` : esc(f.bild.autor || "")} – ${esc(f.bild.lizenz || "")}</small>`
+        + `<small>${f.bild.quelle ? `<a href="${esc(f.bild.quelle)}" target="_blank" rel="noopener">${esc(f.bild.autor || "Quelle")}</a>` : esc(f.bild.autor || "")} – ${esc(f.bild.lizenz || "")}${f.belegart ? `<br>Altersbeleg: ${esc(f.belegart)}` : ""}</small>`
         + strip(w.stufen);
     }
   }
