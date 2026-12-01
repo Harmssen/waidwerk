@@ -213,21 +213,6 @@ window.REHALTER_FOTOS = {
    }
   },
   {
-   "ansicht": "seite",
-   "sex": "m",
-   "alter": 11,
-   "j": 1,
-   "titel": "Alter, zurückgesetzter Bock",
-   "ca": true,
-   "beleg": "Alter, zurückgesetzter Bock",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-28-alter-bock-zurueckgesetzt.jpg",
-    "autor": "Schütte / Wild und Hund",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
-  },
-  {
    "ansicht": "kopf",
    "sex": "m",
    "alter": 1,
@@ -270,21 +255,6 @@ window.REHALTER_FOTOS = {
     "autor": "Naturfoto Schilling / Wild und Hund",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://wildundhund.de/"
-   }
-  },
-  {
-   "ansicht": "kopf",
-   "sex": "m",
-   "alter": 8,
-   "j": 2,
-   "titel": "Alter Bock – Haupt",
-   "ca": true,
-   "beleg": "Alter Bock",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-27-alter-bock-haupt.jpg",
-    "autor": "Jäger der neuen Zeit (YouTube)",
-    "lizenz": "YouTube-Videostandbild, nur intern",
-    "quelle": "https://www.youtube.com/watch?v=VWOg5oD_L6Y"
    }
   },
   {
@@ -393,51 +363,6 @@ window.REHALTER_FOTOS = {
    }
   },
   {
-   "ansicht": "seite",
-   "sex": "f",
-   "alter": 4,
-   "j": 0,
-   "titel": "Ricke (Alter nicht angegeben)",
-   "ca": true,
-   "beleg": "Ricke",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-weibl-35-ricke-april.jpg",
-    "autor": "Erell",
-    "lizenz": "CC BY-SA 3.0",
-    "quelle": "https://commons.wikimedia.org/wiki/File:Ricke_bei_Wietzow_2022-04-16.jpg"
-   }
-  },
-  {
-   "ansicht": "seite",
-   "sex": "f",
-   "alter": 4,
-   "j": 1,
-   "titel": "Ricke im Haarwechsel (Alter nicht angegeben)",
-   "ca": true,
-   "beleg": "Ricke",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-weibl-31-ricke-haarwechsel-sh.jpg",
-    "autor": "Lukasz G.",
-    "lizenz": "CC BY-SA 4.0",
-    "quelle": "https://commons.wikimedia.org/wiki/File:Neugierige_Ricke.jpg"
-   }
-  },
-  {
-   "ansicht": "seite",
-   "sex": "f",
-   "alter": 4,
-   "j": 2,
-   "titel": "Ricke im Juni, noch Winterhaar (Alter nicht angegeben)",
-   "ca": true,
-   "beleg": "Ricke",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-weibl-04-ricke-juni-winterhaar.jpg",
-    "autor": "Klaus Schendel (in WILD UND HUND)",
-    "lizenz": "Magazinseite (Website-Scan, zugeschnitten), nur intern",
-    "quelle": "https://wildundhund.de/der-schmale-grat-schmalrehe-ansprechen/"
-   }
-  },
-  {
    "ansicht": "kopf",
    "sex": "f",
    "alter": 1,
@@ -468,21 +393,6 @@ window.REHALTER_FOTOS = {
    }
   },
   {
-   "ansicht": "kopf",
-   "sex": "f",
-   "alter": 4,
-   "j": 1,
-   "titel": "Ricke von vorn (Alter nicht angegeben)",
-   "ca": true,
-   "beleg": "Ricke",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-weibl-32-ricke-mai.jpg",
-    "autor": "PeterRohrbeck",
-    "lizenz": "CC BY-SA 4.0",
-    "quelle": "https://commons.wikimedia.org/wiki/File:Reh12ibrn.jpg"
-   }
-  },
-  {
    "ansicht": "hinten",
    "sex": "f",
    "alter": 1,
@@ -495,21 +405,6 @@ window.REHALTER_FOTOS = {
     "autor": "Christian Schätze (JÄGER)",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.jaegermagazin.de/jaeger-praxis/rehwild-ansprechen-wie-die-unterscheidung-von-schmalwild-und-ricke-gelingt/"
-   }
-  },
-  {
-   "ansicht": "hinten",
-   "sex": "f",
-   "alter": 4,
-   "j": 1,
-   "titel": "Führende Ricke – Spinne sichtbar",
-   "ca": true,
-   "beleg": "Führende Ricke (Spinne)",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-weibl-36-ricke-gesaeuge.jpg",
-    "autor": "Gernot Schreiber",
-    "lizenz": "CC BY 3.0",
-    "quelle": "https://commons.wikimedia.org/wiki/File:Ricke_mit_Ges%C3%A4uge.jpg"
    }
   },
   {
@@ -759,66 +654,6 @@ window.REHALTER_FOTOS = {
   {
    "ansicht": "hinten",
    "sex": "f",
-   "alter": 4,
-   "j": 9,
-   "titel": "Ricke im Winterhaar von hinten: Spiegel mit Schürze",
-   "ca": true,
-   "beleg": "Alt/Überschrift: „Spiegel und Schürze der Ricke“ (Herzförmig, mit Schürze); Alter nicht genannt",
-   "bild": {
-    "datei": "bilder/rehalter/hinten-ricke-winter-schuerze-01.jpg",
-    "autor": "",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://waidwissen.com/rehwild"
-   }
-  },
-  {
-   "ansicht": "hinten",
-   "sex": "m",
-   "alter": 4,
-   "j": 9,
-   "titel": "Bock von hinten, nierenförmiger Spiegel ohne Schürze (graue Decke, gefegt)",
-   "ca": true,
-   "beleg": "Alt: „Spiegel des Rehbocks“ (Nierenförmig); Alter nicht genannt",
-   "bild": {
-    "datei": "bilder/rehalter/hinten-bock-spiegel-01.jpg",
-    "autor": "",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://waidwissen.com/rehwild"
-   }
-  },
-  {
-   "ansicht": "hinten",
-   "sex": "m",
-   "alter": 0,
-   "j": 6,
-   "titel": "Junger Bock im Oktober von hinten (Spiegel ohne Schürze, Knöpfe/Rosenstöcke)",
-   "ca": true,
-   "beleg": "„Junger Reh-Bock (Fotos: Axel Steiner, 14.10.2016)“ – Quelle sagt nur 'junger Rehbock'; alter=0 aus Datum+Erscheinung abgeleitet, NICHT von Quelle bestätigt",
-   "bild": {
-    "datei": "bilder/rehalter/hinten-bock-jung-oktober-01.jpg",
-    "autor": "Axel Steiner",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://natur-in-nrw.de/HTML/Tiere/Saeugetiere/TM-5.html"
-   }
-  },
-  {
-   "ansicht": "hinten",
-   "sex": "f",
-   "alter": 4,
-   "j": 3,
-   "titel": "Führende Ricke im Sommerhaar, schräg von hinten – Spinne sichtbar",
-   "ca": true,
-   "beleg": "Alt: „Rehwild von hinten.“ Text: „Ein Blick zwischen die Läufe, und man weiß sofort Bescheid“; Alter nicht genannt",
-   "bild": {
-    "datei": "bilder/rehalter/hinten-ricke-fuehrend-spinne-01.jpg",
-    "autor": "© Redaktion PIRSCH",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://www.pirsch.de/jagdpraxis/jagderleben/unterschied-zwischen-ricke-und-schmalreh-rehwild-ansprechen-33937"
-   }
-  },
-  {
-   "ansicht": "hinten",
-   "sex": "f",
    "alter": 1,
    "j": 2,
    "titel": "Schmalreh schräg von hinten – keine Spinne",
@@ -957,21 +792,6 @@ window.REHALTER_FOTOS = {
   },
   {
    "ansicht": "seite",
-   "sex": "m",
-   "alter": 0,
-   "j": 9,
-   "titel": "Ricke mit Bockkitz im Winterhaar im Schnee (Größenvergleich)",
-   "ca": true,
-   "beleg": "Alt: „Ricke mit Bockkitz im Winter“ (Ricke Alter nicht genannt)",
-   "bild": {
-    "datei": "bilder/rehalter/seite-ricke-mit-bockkitz-winter-01.jpg",
-    "autor": "",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://waidwissen.com/rehwild"
-   }
-  },
-  {
-   "ansicht": "seite",
    "sex": "x",
    "alter": 0,
    "j": 4,
@@ -1002,21 +822,6 @@ window.REHALTER_FOTOS = {
   },
   {
    "ansicht": "seite",
-   "sex": "f",
-   "alter": 1,
-   "j": 1,
-   "titel": "Ricke (links) und Schmalreh (rechts) nebeneinander",
-   "ca": true,
-   "beleg": "Alt: „Ricke und Schmalreh“ (Ricke Alter nicht genannt)",
-   "bild": {
-    "datei": "bilder/rehalter/seite-ricke-und-schmalreh-01.jpg",
-    "autor": "",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://waidwissen.com/rehwild"
-   }
-  },
-  {
-   "ansicht": "seite",
    "sex": "x",
    "alter": 1,
    "j": 0,
@@ -1028,21 +833,6 @@ window.REHALTER_FOTOS = {
     "autor": "",
     "lizenz": "Website-Foto, nur intern",
     "quelle": "https://www.jaegermagazin.de/jaeger-praxis/rehwild-ansprechen-wie-die-unterscheidung-von-schmalwild-und-ricke-gelingt/"
-   }
-  },
-  {
-   "ansicht": "seite",
-   "sex": "f",
-   "alter": 4,
-   "j": 9,
-   "titel": "Ricke im Winterhaar (Spiegel, Schürze angedeutet)",
-   "ca": true,
-   "beleg": "Alt: „Ricke im Winterhaar“; Alter nicht genannt",
-   "bild": {
-    "datei": "bilder/rehalter/seite-ricke-winter-01.jpg",
-    "autor": "",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://waidwissen.com/rehwild"
    }
   },
   {

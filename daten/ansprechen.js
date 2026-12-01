@@ -2179,13 +2179,7 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Juni",
-   "beleg": "Videotitel: „Alter Rehbock mit jugendlichem Aussehen. Warum reife Böcke oft noch einmal richtig jung wirken.“ (Jäger der neuen Zeit); Standbild ohne Texteinblendung",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-27-alter-bock-haupt.jpg",
-    "autor": "Jäger der neuen Zeit (YouTube)",
-    "lizenz": "YouTube-Videostandbild, nur intern",
-    "quelle": "https://www.youtube.com/watch?v=VWOg5oD_L6Y"
-   }
+   "beleg": "Videotitel: „Alter Rehbock mit jugendlichem Aussehen. Warum reife Böcke oft noch einmal richtig jung wirken.“ (Jäger der neuen Zeit); Standbild ohne Texteinblendung"
   },
   {
    "wildart": "Rehwild",
@@ -2208,13 +2202,7 @@ window.ANSPRECHEN = {
    "jagdlich": "Alter, zurückgesetzter Bock – jagdlich ein klassischer Abschussbock. Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Mai/Juni",
-   "beleg": "Bildtitel Wild und Hund: „Alter und zurückgesetzter Rehbock markiert im grünen Unterholz“",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-bock-28-alter-bock-zurueckgesetzt.jpg",
-    "autor": "Schütte / Wild und Hund",
-    "lizenz": "Website-Foto, nur intern",
-    "quelle": "https://wildundhund.de/"
-   }
+   "beleg": "Bildtitel Wild und Hund: „Alter und zurückgesetzter Rehbock markiert im grünen Unterholz“"
   },
   {
    "wildart": "Rehwild",
@@ -2697,13 +2685,7 @@ window.ANSPRECHEN = {
    "jagdlich": "§ 22 Abs. 4 BJagdG: Die für die Aufzucht notwendigen Elterntiere dürfen bis zum Selbständigwerden der Jungtiere nicht bejagt werden – führende Ricke nie vor dem Kitz; im Herbst gilt: Kitz vor Ricke.",
    "schwierigkeit": 2,
    "jahreszeit": "Juni",
-   "beleg": "WILD UND HUND: „Hat man … in der zweiten Junihälfte ein Stück mit noch – wenn auch nur an wenigen Stellen – Winterhaar vor, handelt es sich sicherlich nicht um ein Schmalreh, sondern, wie hier, um eine Ricke.“",
-   "bild": {
-    "datei": "bilder/ansprechen/reh-weibl-04-ricke-juni-winterhaar.jpg",
-    "autor": "Klaus Schendel (in WILD UND HUND)",
-    "lizenz": "Magazinseite (Website-Scan, zugeschnitten), nur intern",
-    "quelle": "https://wildundhund.de/der-schmale-grat-schmalrehe-ansprechen/"
-   }
+   "beleg": "WILD UND HUND: „Hat man … in der zweiten Junihälfte ein Stück mit noch – wenn auch nur an wenigen Stellen – Winterhaar vor, handelt es sich sicherlich nicht um ein Schmalreh, sondern, wie hier, um eine Ricke.“"
   },
   {
    "wildart": "Rehwild",

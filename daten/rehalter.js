@@ -544,16 +544,23 @@ window.REHALTER = {
     // nächstliegende belegte Altersstufe; bei Gleichstand (z. B. 5 J. zwischen 4 und 6) die ältere
     let k = stufen[0];
     for (const s of stufen) if (Math.abs(s - x) <= Math.abs(k - x) + 1e-9) k = s;
-    const f = best[k];
-    return { f, stufen: stufen.map(s => best[s]), genau: Math.abs(k - x) < 0.6 || (ansicht === "gebiss" && Math.abs(k - x) < 1.6) };
+    // nur ein Foto, dessen belegtes Alter zur eingestellten Stufe passt – sonst keins (Gebiss-Stufen decken Spannen ab)
+    const genau = Math.abs(k - x) < 0.6 || (ansicht === "gebiss" && Math.abs(k - x) < 1.6);
+    return { f: genau ? best[k] : null, stufen: stufen.map(s => best[s]) };
   }
   function zeigeFotos() {
     root.className = "ra-mode-" + st.mode;
     const merk = new Map(merkmale());
     for (const box of root.querySelectorAll(".ra-foto")) {
       const a = box.dataset.a, w = fotoWahl(a), cap = root.querySelector(`.ra-fcap[data-a="${a}"]`);
-      box.closest("figure").classList.toggle("ra-hatfoto", !!w);
-      if (!w) { cap.innerHTML = "Für diese Ansicht gibt es noch kein passendes Foto."; cap.dataset.key = ""; continue; }
+      box.closest("figure").classList.toggle("ra-hatfoto", !!(w && w.f));
+      const alt = g => a === "gebiss" ? g.beleg : g.alter === 0 ? "Kitz" : `${g.alter}${g.ca ? " (ca.)" : ""} J.`;
+      const strip = s => s.length > 1 ? `<span class="ra-strip">${s.map(g => `<button type="button" data-n="${Math.min(14, Math.round(g.alter))}" aria-pressed="${g === (w && w.f)}" title="${esc(alt(g) + " – " + g.titel)}"><img src="${esc(g.bild.datei)}" alt="" loading="lazy"><i>${esc(a === "gebiss" ? g.beleg.replace(/ ?jährig/, "") : g.alter === 0 ? "Kitz" : g.alter)}</i></button>`).join("")}</span>` : "";
+      if (!w || !w.f) {
+        const key = "leer|" + st.n + st.sex + a;
+        if (cap.dataset.key !== key) { cap.dataset.key = key; cap.innerHTML = `<span class="ra-pct">Für dieses Alter gibt es kein Foto mit gesichertem Alter.</span>${w ? ` Belegte Stufen:${strip(w.stufen)}` : ""}`; }
+        continue;
+      }
       const f = w.f;
       // Überblendung: neues Bild oben einblenden, alle anderen ausblenden
       let img = [...box.querySelectorAll("img")].find(im => im.dataset.src === f.bild.datei);
@@ -566,15 +573,13 @@ window.REHALTER = {
       const alle = [...box.querySelectorAll("img")].sort((p, q) => (+q.style.zIndex || 0) - (+p.style.zIndex || 0));
       alle.slice(3).forEach(im => im.remove());
       const achte = (ACHTE[a] || []).filter(k => merk.has(k)).map(k => `<b>${esc(k)}:</b> ${esc(merk.get(k))}`).join(" ");
-      const key = f.bild.datei + "|" + w.genau + "|" + achte.length + st.mode;
+      const key = f.bild.datei + "|" + achte.length + st.mode;
       if (cap.dataset.key === key) continue;
       cap.dataset.key = key;
-      const alt = g => a === "gebiss" ? g.beleg : g.alter === 0 ? "Kitz" : `${g.alter}${g.ca ? " (ca.)" : ""} J.`;
       cap.innerHTML = `<b>${esc(alt(f))}</b> · ${esc(f.titel)}${f.j !== undefined && a !== "gebiss" ? ` (${MONL[f.j]})` : ""}`
-        + (w.genau ? "" : ` <span class="ra-pct">für dieses Alter kein belegtes Foto – nächstliegendes Stück</span>`)
         + (achte ? `<span class="ra-achte">${achte}</span>` : "")
         + `<small>${f.bild.quelle ? `<a href="${esc(f.bild.quelle)}" target="_blank" rel="noopener">${esc(f.bild.autor || "Quelle")}</a>` : esc(f.bild.autor || "")} – ${esc(f.bild.lizenz || "")}</small>`
-        + (w.stufen.length > 1 ? `<span class="ra-strip">${w.stufen.map(g => `<button type="button" data-n="${Math.min(14, Math.round(g.alter))}" aria-pressed="${g === f}" title="${esc(alt(g) + " – " + g.titel)}"><img src="${esc(g.bild.datei)}" alt="" loading="lazy"><i>${esc(a === "gebiss" ? g.beleg.replace(/ ?jährig/, "") : g.alter === 0 ? "Kitz" : g.alter)}</i></button>`).join("")}</span>` : "");
+        + strip(w.stufen);
     }
   }
   // stufenlose Reglerstellung setzen: Fotos immer, Zeichnungen/Texte nur beim Wechsel des Altersjahres
