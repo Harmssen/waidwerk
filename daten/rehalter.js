@@ -492,7 +492,7 @@ window.REHALTER = {
     <div class="ra-ctrl">
       <div class="ra-age">
         <div class="ra-age-top"><span class="lbl">Alter</span><strong id="ra-age-out"></strong></div>
-        <input type="range" id="ra-n" min="0" max="14" step="0.01" value="1" aria-label="Alter in Jahren (0 = Kitz)">
+        <input type="range" id="ra-n" min="0" max="14" step="1" value="1" aria-label="Alter in Jahren (0 = Kitz)">
         <div class="ra-ticks">${Array.from({ length: 15 }, (_, i) => `<span>${i === 0 ? "Kitz" : i}</span>`).join("")}</div>
       </div>
       <div class="ra-row">
@@ -505,7 +505,7 @@ window.REHALTER = {
       <div class="ra-sich"><span>Wie sicher ist die Altersansprache?</span><div class="ra-bar"><i id="ra-bar"></i></div><small id="ra-sich-t"></small></div></div>
     <div class="ra-grid">
       ${[["kopf", "Kopf von vorn", ""], ["seite", "Seitenansicht", " ra-wide"], ["hinten", "Hinterteil – Spiegel", ""], ["gebiss", "Gebiss – linker Unterkiefer (erlegtes Stück)", " ra-wide"]].map(([a, t, c]) =>
-        `<figure class="ra-fig${c}"><figcaption>${t}</figcaption><div class="ra-foto" data-a="${a}"><canvas class="ra-morph" width="${a === "seite" ? 960 : a === "gebiss" ? 960 : 640}" height="${a === "seite" ? 540 : a === "gebiss" ? 370 : 480}"></canvas></div><p class="ra-fcap" data-a="${a}"></p></figure>`).join("")}
+        `<figure class="ra-fig${c}"><figcaption>${t}</figcaption><div class="ra-foto" data-a="${a}"></div><p class="ra-fcap" data-a="${a}"></p></figure>`).join("")}
     </div>
     <div class="ra-kalbox"><div class="lbl">Jahreslauf dieses Stücks</div><div id="ra-kal"></div><p class="ra-legend"><i style="background:${BAST}"></i>Bast <i style="background:#b9273a"></i>Fegen <i style="background:${HORN}"></i>gefegt <i style="background:#7a2a22"></i>Abwurf <i style="background:#b4562b"></i>Sommerhaar <i style="background:#6f6253"></i>Winterhaar</p></div>
     <div class="ra-merk" id="ra-merk"></div>
@@ -519,74 +519,62 @@ window.REHALTER = {
         <li><b>Für die Praxis:</b> Kitz, Jährling/Schmalreh, mittelalt (2–4), alt (ab 5). Immer das Gesamtbild aus Körper, Verhalten und Kalender ansprechen, nie ein einzelnes Merkmal.</li>
       </ul>
       <div id="ra-gal" class="ra-gal"></div>
-      <p class="ra-note">Die Fotos zeigen verschiedene Stücke; beim Schieben werden sie über Passpunkte (Lichter, Lauscher, Windfang, Rosenstöcke, Widerrist, Keulen, Läufe bzw. Zahnreihe) aufeinander ausgerichtet und ineinander verformt. Einzelne Stücke weichen stark ab, etwa durch Kondition, Setzzeitpunkt oder Äsung. Monate sind Faustwerte für das Flachland; im Gebirge liegt alles später.</p>
+      <p class="ra-note">Je Altersstufe wird ein Foto eines Stücks mit belegtem Alter gezeigt; die Bildleiste darunter springt direkt zu den belegten Altersstufen. Die Fotos zeigen verschiedene Stücke, einzelne weichen stark ab, etwa durch Kondition, Setzzeitpunkt oder Äsung. Monate sind Faustwerte für das Flachland; im Gebirge liegt alles später.</p>
       <details class="ra-q"><summary>Quellen</summary><ol>${window.REHALTER.quellen.map(q => `<li><a href="${q.u}" target="_blank" rel="noopener">${q.t}</a></li>`).join("")}</ol></details>
     </div>`;
 
-  /* ---------- Echte Fotos: Überblendung zwischen den Nachbar-Altersstufen ---------- */
+  /* ---------- Echte Fotos: je Altersstufe genau ein belegtes Einzelbild, weich überblendet ---------- */
   const FOTOS = ((window.REHALTER_FOTOS || {}).fotos || []).filter(f => f.bild && f.bild.datei);
   st.mode = "foto";
-  const MORPH = window.REHALTER_MORPH || null;
-  const hatMarke = f => !!(MORPH && MORPH.hat(f.bild.datei));
   const mdist = (a, b) => { const d = Math.abs(a - b) % 12; return Math.min(d, 12 - d); };
   const esc = t => String(t || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  function fotoMix(ansicht) {
-    // Gebiss: unter 13 Monaten Milchgebiss-Schema, danach Abschliff-Reihe nach tatsächlichem Alter
-    const mx = st.x * 12 + st.j - 2;
-    const x = ansicht === "gebiss" ? (mx < 13 ? 0 : Math.max(1.25, mx / 12)) : st.x;
-    let pool = FOTOS.filter(f => f.ansicht === ansicht && (f.sex === "x" || f.sex === st.sex || (st.n === 0 && f.alter === 0)));
-    if (MORPH && pool.some(hatMarke)) pool = pool.filter(hatMarke);   // nur Fotos mit Passpunkten – sonst kein sauberes Morphing
-    if (!pool.length) return [];
-    const best = {};                                   // je Altersstufe das Foto mit dem passendsten Monat
-    // Fotoserien desselben Bocks (prio) zuerst – dann wirkt die Überblendung wie ein Altern; sonst passendster Monat
-    const score = f => mdist(f.j, st.j) - (f.prio ? 3 : 0) + (f.ca ? 1 : 0) - (hatMarke(f) ? 8 : 0);   // Fotos mit Passpunkten (Morphing) zuerst
+  // Worauf in dieser Ansicht beim eingestellten Alter zu achten ist (aus den Merkmalen)
+  const ACHTE = { kopf: ["Kopf von vorn", "Träger"], seite: ["Körper", "Gehörn", "Haarwechsel"], hinten: ["Hinterteil"], gebiss: ["Gebiss (erlegtes Stück)"] };
+  function fotoWahl(ansicht) {
+    // Gebiss: unter 13 Monaten Milchgebiss, danach Abschliff-Reihe nach tatsächlichem Alter in Jahren
+    const mx = st.n * 12 + st.j - 2;
+    const x = ansicht === "gebiss" ? (mx < 13 ? 0 : Math.max(1.25, mx / 12)) : st.n;
+    const pool = FOTOS.filter(f => f.ansicht === ansicht && (f.sex === "x" || f.sex === st.sex || (st.n === 0 && f.alter === 0)));
+    if (!pool.length) return null;
+    // je Altersstufe das Foto mit dem passendsten Monat; sicher belegte Stücke (ohne „ca.“) und Serien desselben Bocks zuerst
+    const score = f => mdist(f.j, st.j) - (f.prio ? 2 : 0) + (f.ca ? 1.5 : 0);
+    const best = {};
     for (const f of pool) { const k = f.alter, b = best[k]; if (!b || score(f) < score(b)) best[k] = f; }
     const stufen = Object.keys(best).map(Number).sort((a, b) => a - b);
-    const lo = stufen.filter(a => a <= x).pop(), hi = stufen.find(a => a >= x);
-    let res;
-    if (lo === undefined || hi === undefined || lo === hi) res = [[best[lo === undefined ? hi : lo], 1]];
-    else {                                             // gleitende Überblendung zwischen den beiden Nachbar-Altersstufen
-      const u = (x - lo) / (hi - lo), t = u * u * (3 - 2 * u);
-      res = [[best[lo], 1 - t], [best[hi], t]];
-    }
-    const dom = res.reduce((a, b) => (b[1] > a[1] ? b : a));
-    res.stufen = stufen.map(a => best[a]); res.dom = dom[0];
-    res.genau = Math.abs(dom[0].alter - x) < 0.6 || res.length > 1;
-    return res;
+    // nächstliegende belegte Altersstufe; bei Gleichstand (z. B. 5 J. zwischen 4 und 6) die ältere
+    let k = stufen[0];
+    for (const s of stufen) if (Math.abs(s - x) <= Math.abs(k - x) + 1e-9) k = s;
+    const f = best[k];
+    return { f, stufen: stufen.map(s => best[s]), genau: Math.abs(k - x) < 0.6 || (ansicht === "gebiss" && Math.abs(k - x) < 1.6) };
   }
   function zeigeFotos() {
     root.className = "ra-mode-" + st.mode;
+    const merk = new Map(merkmale());
     for (const box of root.querySelectorAll(".ra-foto")) {
-      const a = box.dataset.a, mix = fotoMix(a), cap = root.querySelector(`.ra-fcap[data-a="${a}"]`);
-      box.closest("figure").classList.toggle("ra-hatfoto", mix.length > 0);
-      const cv = box.querySelector("canvas.ra-morph");
-      const morphbar = MORPH && mix.length && mix.every(([f]) => hatMarke(f));
-      box.classList.toggle("ra-morphing", !!morphbar);
-      if (morphbar) {
-        const dateien = FOTOS.filter(f => f.ansicht === a && hatMarke(f)).map(f => f.bild.datei);
-        const [fa] = mix[0], fb = mix[1] ? mix[1][0] : null, t = mix[1] ? mix[1][1] : 0;
-        MORPH.zeichne(cv, a, dateien, fa.bild.datei, fb && fb.bild.datei, t, () => zeigeFotos());
-      }
-      const an = new Map(mix.map(([f, w]) => [f.bild.datei, w]));
-      for (const img of box.querySelectorAll("img")) if (!an.has(img.dataset.src) || morphbar) img.style.opacity = 0;
-      if (!morphbar) mix.forEach(([f, w], i) => {
-        let img = [...box.querySelectorAll("img")].find(im => im.dataset.src === f.bild.datei);
-        if (!img) { img = new Image(); img.alt = f.titel; img.dataset.src = f.bild.datei; img.src = f.bild.datei; img.style.opacity = 0; box.appendChild(img); requestAnimationFrame(() => requestAnimationFrame(() => (img.style.opacity = img.dataset.w))); }
-        img.dataset.w = i === 0 ? 1 : f1(w);        // unteres Bild deckend, oberes blendet stufenlos darüber
-        img.style.zIndex = i + 1;
-        if (img.complete) img.style.opacity = img.dataset.w;
-      });
-      // nur Bildunterschrift neu schreiben, wenn sich die Fotos oder Anteile merklich ändern (flüssiges Ziehen)
-      const key = mix.map(([f, w]) => f.bild.datei + Math.round(w * 20)).join("|") + st.mode;
+      const a = box.dataset.a, w = fotoWahl(a), cap = root.querySelector(`.ra-fcap[data-a="${a}"]`);
+      box.closest("figure").classList.toggle("ra-hatfoto", !!w);
+      if (!w) { cap.innerHTML = "Für diese Ansicht gibt es noch kein passendes Foto."; cap.dataset.key = ""; continue; }
+      const f = w.f;
+      // Überblendung: neues Bild oben einblenden, alle anderen ausblenden
+      let img = [...box.querySelectorAll("img")].find(im => im.dataset.src === f.bild.datei);
+      if (!img) { img = new Image(); img.alt = f.titel; img.dataset.src = f.bild.datei; img.src = f.bild.datei; img.style.opacity = 0; box.appendChild(img); }
+      const z = (+box.dataset.z || 1) + 1; box.dataset.z = z; img.style.zIndex = z;
+      for (const im of box.querySelectorAll("img")) if (im !== img) im.style.opacity = 0;
+      img.dataset.w = 1;
+      if (img.complete) requestAnimationFrame(() => (img.style.opacity = 1));
+      // aufräumen: höchstens drei Bilder je Kasten behalten
+      const alle = [...box.querySelectorAll("img")].sort((p, q) => (+q.style.zIndex || 0) - (+p.style.zIndex || 0));
+      alle.slice(3).forEach(im => im.remove());
+      const achte = (ACHTE[a] || []).filter(k => merk.has(k)).map(k => `<b>${esc(k)}:</b> ${esc(merk.get(k))}`).join(" ");
+      const key = f.bild.datei + "|" + w.genau + "|" + achte.length + st.mode;
       if (cap.dataset.key === key) continue;
       cap.dataset.key = key;
-      if (!mix.length) { cap.innerHTML = "Für diese Ansicht gibt es noch kein passendes Foto."; continue; }
-      const alt = f => a === "gebiss" ? f.beleg : f.alter === 0 ? "Kitz" : `${f.alter}${f.ca ? " (ca.)" : ""} J.`;
-      const f = mix.dom;
-      cap.innerHTML = mix.map(([g, w]) => `<b>${esc(alt(g))}</b> · ${esc(g.titel)}${g.j !== undefined && a !== "gebiss" ? ` (${MONL[g.j]})` : ""}${mix.length > 1 ? ` <span class="ra-pct">${Math.round((g === mix[0][0] ? 1 - mix[1][1] : w) * 100)} %</span>` : ""}`).join(" → ")
-        + (mix.genau ? "" : ` <span class="ra-pct">nächstes Foto – für dieses Alter keins</span>`)
+      const alt = g => a === "gebiss" ? g.beleg : g.alter === 0 ? "Kitz" : `${g.alter}${g.ca ? " (ca.)" : ""} J.`;
+      cap.innerHTML = `<b>${esc(alt(f))}</b> · ${esc(f.titel)}${f.j !== undefined && a !== "gebiss" ? ` (${MONL[f.j]})` : ""}`
+        + (w.genau ? "" : ` <span class="ra-pct">für dieses Alter kein belegtes Foto – nächstliegendes Stück</span>`)
+        + (achte ? `<span class="ra-achte">${achte}</span>` : "")
         + `<small>${f.bild.quelle ? `<a href="${esc(f.bild.quelle)}" target="_blank" rel="noopener">${esc(f.bild.autor || "Quelle")}</a>` : esc(f.bild.autor || "")} – ${esc(f.bild.lizenz || "")}</small>`
-        + (mix.stufen.length > 1 ? `<span class="ra-strip">${mix.stufen.map(g => `<button type="button" data-n="${Math.min(14, g.alter)}" aria-pressed="${g === f}" title="${esc(alt(g) + " – " + g.titel)}"><img src="${esc(g.bild.datei)}" alt="" loading="lazy"><i>${esc(a === "gebiss" ? g.beleg.replace(/ ?jährig/, "") : g.alter === 0 ? "Kitz" : g.alter)}</i></button>`).join("")}</span>` : "");
+        + (w.stufen.length > 1 ? `<span class="ra-strip">${w.stufen.map(g => `<button type="button" data-n="${Math.min(14, Math.round(g.alter))}" aria-pressed="${g === f}" title="${esc(alt(g) + " – " + g.titel)}"><img src="${esc(g.bild.datei)}" alt="" loading="lazy"><i>${esc(a === "gebiss" ? g.beleg.replace(/ ?jährig/, "") : g.alter === 0 ? "Kitz" : g.alter)}</i></button>`).join("")}</span>` : "");
     }
   }
   // stufenlose Reglerstellung setzen: Fotos immer, Zeichnungen/Texte nur beim Wechsel des Altersjahres
@@ -604,7 +592,7 @@ window.REHALTER = {
     const step = now => { const u = clamp((now - t0) / ms); setX(von + (ziel - von) * (u * u * (3 - 2 * u))); if (u < 1) anim = requestAnimationFrame(step); else if (fertig) fertig(); };
     anim = requestAnimationFrame(step);
   }
-  root.addEventListener("click", e => { const b = e.target.closest(".ra-strip button"); if (b) fahre(+b.dataset.n, 900); });
+  root.addEventListener("click", e => { const b = e.target.closest(".ra-strip button"); if (b) { cancelAnimationFrame(anim); setX(+b.dataset.n); } });
 
   function zeichne() {                              // die vier Zeichnungen – morphen stufenlos mit st.x
     $("#ra-kopf").innerHTML = svgKopf();
