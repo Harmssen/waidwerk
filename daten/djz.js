@@ -1,7 +1,25 @@
 window.DJZ = {
- "stand": "2026-11-30T06:30",
+ "stand": "2026-12-01T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-11-30",
+   "title": "BW: Drückjagdstand bei Rheinau gestohlen",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5odGkxVzF4bXFsbGlhblF3eFRJelJsY1FtNVJabGhzcHNyUFNpZWFtQ19Kai1kNXNqTlFITHVjVk9sUjQ2b1lobjVBdDk4blJBcFk0UFJKc3lPZ0VXRVFPM3VHRkdnMXc?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "RWS Adventskalender 2026 – 24 Tage. 24 Chancen. Jede Menge Highlights.",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3R1bTlrZ0dRRkZjdE5NeXNOTkpEal9yRmVDUjN1VWpRWGg3ekVFX2U5WjJkQzZOTkROR0lJM1VGYll5cFN4d01rVGxnUGhHaVN4ZllxcTlraGthX1dXMkpYZDRjZWRfdEVvanc5Q2NGb1lkZV9XSVRBZ2JLZUk3dVExdFAzZkc4?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Adventskalender 2026 Tür 1 – Gewinnen Sie heute ein RWS Merchpaket!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwbWtEYk5UaTZ6RURKUlFoSlZJQ2FpQ0hWS1FBNHVwTnZRa0U1dUhVT21IZkpMMDB2UmFZZ3l3Wmhja2dJYS1WMy03VTFJRF81MG00TXRLWk5EcWNDel93ZQ?oc=5"
+  },
   {
    "date": "2026-11-26",
    "title": "Schweiz: Wolf illegal als Hund eingeführt und im Garten gehalten",
@@ -163,24 +181,6 @@ window.DJZ = {
    "title": "Drückjagd - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrODZCQmphcllLejRpcXlYbXBiZFRfa1NUMnRtNnBDakR6ak5tc2psTnN2WFlMX3JnYUhPTkw2WHJ3amxkMUE?oc=5"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Wasserbüffel und Wolf bei Verkehrsunfällen erfasst - DJZ",
-   "tag": "Wolf",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9adWV5LVNQcklWeVVZZi1ZVzgxRlVRbUpsbF9TSnpsbFM1bVZueFc3U2xmRUZZZG5ZVWR0c2lCMVlHWDhaRVFDX29JMFRqTkxEZWx6UVF5dnVneDhhR0dlZmFjYThUTHkwbGxPLTRta2diQmNDNlcw?oc=5"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Achtjährige schwer verletzt – war es ein Wolf?",
-   "tag": "Wolf",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJX3ZhVFVMaTF0UUdfdmR2S1ZyQ1huQl9nWDNtaFZzd3dfQVh1TW5WNzd4bDRWUWZQMkZDTk5rX2dEc2pUTmtZX3YtNUZROUN0X1RIWWtDV3VSWDVMeERnWmdLZzBCWGZPSXpBUg?oc=5"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Achtjährige schwer verletzt – war es ein Wolf? - DJZ",
-   "tag": "Wolf",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJX3ZhVFVMaTF0UUdfdmR2S1ZyQ1huQl9nWDNtaFZzd3dfQVh1TW5WNzd4bDRWUWZQMkZDTk5rX2dEc2pUTmtZX3YtNUZROUN0X1RIWWtDV3VSWDVMeERnWmdLZzBCWGZPSXpBUg?oc=5"
   }
  ]
 };
