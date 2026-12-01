@@ -494,16 +494,15 @@ window.REHALTER = {
       <div class="ra-row">
         <div class="filters" id="ra-sex" role="group" aria-label="Geschlecht"><button type="button" data-v="m" aria-pressed="true">♂ Bock</button><button type="button" data-v="f" aria-pressed="false">♀ Ricke</button></div>
         <div class="filters ra-mon" id="ra-mon" role="group" aria-label="Monat">${MON.map((m, i) => `<button type="button" data-v="${i}" aria-pressed="${i === 1}">${m}</button>`).join("")}</div>
+        <div class="filters" id="ra-mode" role="group" aria-label="Darstellung"><button type="button" data-v="foto">Fotos</button><button type="button" data-v="beides">Fotos + Zeichnung</button><button type="button" data-v="zeich">Zeichnung</button></div>
         <button type="button" class="ra-play" id="ra-play" aria-pressed="false">▶ Jahre durchlaufen</button>
       </div>
     </div>
     <div class="ra-head"><div><span class="ra-klasse" id="ra-klasse"></span><span class="ra-sub" id="ra-sub"></span></div>
       <div class="ra-sich"><span>Wie sicher ist die Altersansprache?</span><div class="ra-bar"><i id="ra-bar"></i></div><small id="ra-sich-t"></small></div></div>
     <div class="ra-grid">
-      <figure class="ra-fig"><figcaption>Kopf von vorn</figcaption><div id="ra-kopf"></div></figure>
-      <figure class="ra-fig ra-wide"><figcaption>Seitenansicht</figcaption><div id="ra-seite"></div></figure>
-      <figure class="ra-fig"><figcaption>Hinterteil – Spiegel</figcaption><div id="ra-hinten"></div></figure>
-      <figure class="ra-fig ra-wide"><figcaption>Gebiss – linker Unterkiefer (erlegtes Stück)</figcaption><div id="ra-gebiss"></div></figure>
+      ${[["kopf", "Kopf von vorn", ""], ["seite", "Seitenansicht", " ra-wide"], ["hinten", "Hinterteil – Spiegel", ""], ["gebiss", "Gebiss – linker Unterkiefer (erlegtes Stück)", " ra-wide"]].map(([a, t, c]) =>
+        `<figure class="ra-fig${c}"><figcaption>${t}</figcaption><div class="ra-foto" data-a="${a}"></div><p class="ra-fcap" data-a="${a}"></p><div id="ra-${a}" class="ra-zeich"></div></figure>`).join("")}
     </div>
     <div class="ra-kalbox"><div class="lbl">Jahreslauf dieses Stücks</div><div id="ra-kal"></div><p class="ra-legend"><i style="background:${BAST}"></i>Bast <i style="background:#b9273a"></i>Fegen <i style="background:${HORN}"></i>gefegt <i style="background:#7a2a22"></i>Abwurf <i style="background:#b4562b"></i>Sommerhaar <i style="background:#6f6253"></i>Winterhaar</p></div>
     <div class="ra-merk" id="ra-merk"></div>
@@ -519,6 +518,49 @@ window.REHALTER = {
       <p class="ra-note">Die Zeichnungen sind schematisch und zeigen typische Tendenzen. Einzelne Stücke weichen stark ab, etwa durch Kondition, Setzzeitpunkt oder Äsung. Monate sind Faustwerte für das Flachland; im Gebirge liegt alles später.</p>
       <details class="ra-q"><summary>Quellen</summary><ol>${window.REHALTER.quellen.map(q => `<li><a href="${q.u}" target="_blank" rel="noopener">${q.t}</a></li>`).join("")}</ol></details>
     </div>`;
+
+  /* ---------- Echte Fotos: Überblendung zwischen den Nachbar-Altersstufen ---------- */
+  const FOTOS = ((window.REHALTER_FOTOS || {}).fotos || []).filter(f => f.bild && f.bild.datei);
+  st.mode = FOTOS.length ? "foto" : "zeich";
+  const mdist = (a, b) => { const d = Math.abs(a - b) % 12; return Math.min(d, 12 - d); };
+  const esc = t => String(t || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  function fotoMix(ansicht) {
+    // Gebiss: unter 13 Monaten Milchgebiss-Schema, danach Abschliff-Reihe nach tatsächlichem Alter
+    const x = ansicht === "gebiss" ? (monate() < 13 ? 0 : Math.max(1.25, monate() / 12)) : st.n;
+    const pool = FOTOS.filter(f => f.ansicht === ansicht && (f.sex === "x" || f.sex === st.sex || (st.n === 0 && f.alter === 0)));
+    if (!pool.length) return [];
+    const best = {};                                   // je Altersstufe das Foto mit dem passendsten Monat
+    for (const f of pool) { const k = f.alter, b = best[k]; if (!b || mdist(f.j, st.j) < mdist(b.j, st.j)) best[k] = f; }
+    const stufen = Object.keys(best).map(Number).sort((a, b) => a - b);
+    const lo = stufen.filter(a => a <= x).pop(), hi = stufen.find(a => a >= x);
+    const pick = lo === undefined ? hi : hi === undefined ? lo : (x - lo <= hi - x ? lo : hi);
+    const res = [[best[pick], 1]];
+    res.stufen = stufen.map(a => best[a]); res.genau = Math.abs(pick - x) < 0.6;
+    return res;
+  }
+  function zeigeFotos() {
+    root.className = "ra-mode-" + st.mode;
+    for (const box of root.querySelectorAll(".ra-foto")) {
+      const a = box.dataset.a, mix = fotoMix(a), cap = root.querySelector(`.ra-fcap[data-a="${a}"]`);
+      box.closest("figure").classList.toggle("ra-hatfoto", mix.length > 0);
+      const an = new Map(mix.map(([f, w]) => [f.bild.datei, w]));
+      for (const img of box.querySelectorAll("img")) if (!an.has(img.dataset.src)) img.style.opacity = 0;
+      mix.forEach(([f, w], i) => {
+        let img = [...box.querySelectorAll("img")].find(im => im.dataset.src === f.bild.datei);
+        if (!img) { img = new Image(); img.alt = f.titel; img.dataset.src = f.bild.datei; img.src = f.bild.datei; img.style.opacity = 0; box.appendChild(img); requestAnimationFrame(() => requestAnimationFrame(() => (img.style.opacity = img.dataset.w))); }
+        img.dataset.w = i === 0 ? 1 : w;            // unteres Bild deckend, oberes blendet darüber
+        img.style.zIndex = i + 1;
+        if (img.complete) img.style.opacity = img.dataset.w;
+      });
+      if (!mix.length) { cap.innerHTML = st.mode === "zeich" ? "" : "Für diese Ansicht gibt es noch kein passendes Foto – Zeichnung."; continue; }
+      const alt = f => a === "gebiss" ? f.beleg : f.alter === 0 ? "Kitz" : `${f.alter}${f.ca ? " (ca.)" : ""} J.`;
+      const [f] = mix[0];
+      cap.innerHTML = `<b>${esc(alt(f))}</b> · ${esc(f.titel)}${f.j !== undefined ? ` (${MONL[f.j]})` : ""}${mix.genau ? "" : ` <span class="ra-pct">nächstes Foto – für dieses Alter keins</span>`}`
+        + `<small>${f.bild.quelle ? `<a href="${esc(f.bild.quelle)}" target="_blank" rel="noopener">${esc(f.bild.autor || "Quelle")}</a>` : esc(f.bild.autor || "")} – ${esc(f.bild.lizenz || "")}</small>`
+        + (mix.stufen.length > 1 ? `<span class="ra-strip">${mix.stufen.map(g => `<button type="button" data-n="${Math.min(14, Math.round(g.alter))}" aria-pressed="${g === f}" title="${esc(alt(g) + " – " + g.titel)}"><img src="${esc(g.bild.datei)}" alt="" loading="lazy"><i>${esc(a === "gebiss" ? g.beleg.replace(/ ?jährig/, "") : g.alter === 0 ? "Kitz" : g.alter)}</i></button>`).join("")}</span>` : "");
+    }
+  }
+  root.addEventListener("click", e => { const b = e.target.closest(".ra-strip button"); if (b) { st.n = +b.dataset.n; draw(); } });
 
   function draw() {
     const n = st.n;
@@ -540,7 +582,11 @@ window.REHALTER = {
     $("#ra-gebiss").innerHTML = svgGebiss();
     $("#ra-kal").innerHTML = kalender();
     $("#ra-merk").innerHTML = merkmale().map(([k, v]) => `<div class="ra-m"><h5>${k}</h5><p>${v}</p></div>`).join("");
+    root.querySelectorAll("#ra-mode button").forEach(b => { b.setAttribute("aria-pressed", String(b.dataset.v === st.mode)); b.hidden = !FOTOS.length; });
+    zeigeFotos();
   }
+  $("#ra-mode").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { st.mode = b.dataset.v; draw(); } });
+  root.addEventListener("load", e => { if (e.target.tagName === "IMG" && e.target.dataset.w) e.target.style.opacity = e.target.dataset.w; }, true);
   $("#ra-n").addEventListener("input", e => { st.n = +e.target.value; draw(); });
   $("#ra-sex").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { st.sex = b.dataset.v; draw(); } });
   $("#ra-mon").addEventListener("click", e => { const b = e.target.closest("button"); if (b && !b.disabled) { st.j = +b.dataset.v; draw(); } });
