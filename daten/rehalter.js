@@ -29,7 +29,9 @@ window.REHALTER = {
 
   /* ---------- Modell: was hängt woran? ---------- */
   // Alter in Monaten (Setzzeit Ende Mai/Juni ≈ j = 2)
-  const monate = () => st.n * 12 + st.j - 2;
+  const monate = () => st.x * 12 + st.j - 2;
+  // Tabellenwert stufenlos zwischen zwei Altersjahren
+  const ip = (arr, x) => { x = clamp(x, 0, arr.length - 1); const a = Math.floor(x), b = Math.min(arr.length - 1, a + 1); return lerp(arr[a], arr[b], x - a); };
   // Haar: 0 = Winterdecke (grau), 1 = Sommerdecke (rot). Jung vor Alt (Frankonia S. 25), Geiß mit Kitzen spät (S. 14)
   function sommer(n = st.n, sex = st.sex, j = st.j + 0.5) {
     if (n === 0) return j < 5.3 ? 1 : clamp(1 - (j - 5.3) / 0.6);
@@ -68,7 +70,7 @@ window.REHALTER = {
   const RSD = [7, 9, 10.5, 11.5, 12.5, 13.5, 14, 14.5, 15, 15.5, 16, 16, 16, 16, 16];
   const ROSENKIPP = [0, 0, 0, 3, 6, 9, 12, 15, 18, 21, 24, 26, 28, 28, 28];
   // Körper (1 = alt/massig) und Wuchs (1 = ausgewachsen)
-  const reife = n => [0, 0.08, 0.3, 0.55, 0.72, 0.85, 0.92, 1, 1, 1, 1, 1, 1, 1, 1][Math.min(14, n)];
+  const reife = x => ip([0, 0.08, 0.3, 0.55, 0.72, 0.85, 0.92, 1, 1, 1, 1, 1, 1, 1, 1], x);
   const verfall = n => clamp((n - 7.5) / 5);           // ab ~8 Jahren „Überaltern“ (Scherer)
   const wuchs = () => clamp(1 - 0.6 * Math.exp(-Math.max(0, monate()) / 5), 0.4, 1);
 
@@ -81,7 +83,7 @@ window.REHALTER = {
 
   /* ---------- Farben ---------- */
   const mix = (a, b, t) => "#" + [0, 2, 4].map(i => Math.round(lerp(parseInt(a.substr(i + 1, 2), 16), parseInt(b.substr(i + 1, 2), 16), t)).toString(16).padStart(2, "0")).join("");
-  const fell = () => { const s = sommer(); return { c: mix("#6f6253", "#b4562b", s), d: mix("#4f463c", "#7d3a1c", s), l: mix("#cfc6b8", "#e2b48a", s), s }; };
+  const fell = () => { const a = Math.floor(st.x), t = st.x - a, s = lerp(sommer(a), sommer(Math.min(14, a + 1)), t); return { c: mix("#6f6253", "#b4562b", s), d: mix("#4f463c", "#7d3a1c", s), l: mix("#cfc6b8", "#e2b48a", s), s }; };
   const BAST = "#8a7a6a", BASTD = "#5e5246", HORN = "#4a3726", HORND = "#2e2117";
 
   /* ---------- SVG-Helfer ---------- */
@@ -116,11 +118,11 @@ window.REHALTER = {
       const q = Math.max(2, w * 0.32); return `<path d="M${f1(sx - q)},${f1(sy + q)} L${f1(ex)},${f1(ey)} L${f1(sx + q)},${f1(sy - q)}Z" fill="${col}" stroke="${colD}" stroke-width="${bast ? 2.2 : 1}" stroke-linejoin="round"/>`;
     };
     if (!front) {
-      if (enden >= 2) s += spross(0.55, H * 0.28 / f || 0, -55);            // Vorderspross
-      if (enden >= 3) s += spross(0.78, H * 0.22 / f || 0, 60);             // Hinterspross
+      if (enden > 1.05) s += spross(0.55, (H * 0.28 / f || 0) * clamp(enden - 1), -55);   // Vorderspross
+      if (enden > 2.05) s += spross(0.78, (H * 0.22 / f || 0) * clamp(enden - 2), 60);    // Hinterspross
     } else {
-      if (enden >= 2) s += spross(0.52, h * 0.26, dir * 42);
-      if (enden >= 3) s += spross(0.8, h * 0.22, -dir * 38);
+      if (enden > 1.05) s += spross(0.52, h * 0.26 * clamp(enden - 1), dir * 42);
+      if (enden > 2.05) s += spross(0.8, h * 0.22 * clamp(enden - 2), -dir * 38);
     }
     if (!bast) {                                                           // Perlung unten, weiße Enden
       const perl = Math.round(w * 0.9);
@@ -136,9 +138,11 @@ window.REHALTER = {
     const n = st.n, g = gehoern();
     if (g.z === "keins") return "";
     const sc = scale;
-    let rh = RSH[n] * sc, rd = RSD[n] * sc;
+    const X = Math.max(n === 0 ? 0 : 1, st.x);
+    let rh = ip(RSH, X) * sc, rd = ip(RSD, X) * sc;
     if (n === 0) { rh = 10 * sc * clamp(g.z === "zapfen" ? g.f : 1); rd = 7 * sc; }
-    const kipp = (front ? dir : 1) * ROSENKIPP[n];
+    const kipp = (front ? dir : 1) * ip(ROSENKIPP, X);
+    const laenge = x2 => lerp(60, 95, clamp(x2 - 1));
     let s = `<g transform="rotate(${front ? f1(kipp * 0.6) : 0} ${f1(x)} ${f1(y)})">`;
     // Rosenstock (behaart, Fellfarbe)
     const fc = fell();
@@ -149,7 +153,7 @@ window.REHALTER = {
       s += `<ellipse cx="${f1(x)}" cy="${f1(ry)}" rx="${f1(rd / 2 + 1)}" ry="${f1(2.2 * sc)}" fill="${g.f < 0.08 ? "#7a2a22" : "#3b302a"}"/>`;
       if (g.naechst && g.f > 0.08 && n < 14) {
         const m = n + 1;
-        s += stange(x, ry, (m === 1 ? 60 : 95) * STAERKE[m] * sc, RSD[m] * sc * 0.8, ENDEN[m], { z: "bast", f: g.f }, dir, front);
+        s += stange(x, ry, laenge(X + 1) * ip(STAERKE, X + 1) * sc, ip(RSD, X + 1) * sc * 0.8, ip(ENDEN, X + 1), { z: "bast", f: g.f }, dir, front);
       }
       return s + "</g>";
     }
@@ -160,13 +164,13 @@ window.REHALTER = {
       s += `<ellipse cx="${f1(x)}" cy="${f1(ry - kh / 2)}" rx="${f1(rd / 2)}" ry="${f1(kh / 2 + 1)}" fill="${g.z === "bast" ? BAST : HORN}"/>`;
       return s + "</g>";
     }
-    s += stange(x, ry, (n === 1 ? 60 : 95) * STAERKE[n] * sc, (n <= 2 ? 0.8 : 1) * rd * 0.82, ENDEN[n], g, dir, front);
+    s += stange(x, ry, laenge(X) * ip(STAERKE, X) * sc, lerp(0.8, 1, clamp((X - 2) / 1)) * rd * 0.82, ip(ENDEN, X), g, dir, front);
     return s + "</g>";
   }
 
   /* ---------- Ansicht 1: Kopf von vorn ---------- */
   function svgKopf() {
-    const n = st.n, w = wuchs(), r = reife(n), v = verfall(n), fc = fell(), fem = st.sex === "f";
+    const n = st.n, w = wuchs(), r = reife(st.x), v = verfall(st.x), fc = fell(), fem = st.sex === "f";
     const cx = 150;
     const hw = lerp(30, fem ? 37 : 42, r) * lerp(0.82, 1, w);                // halbe Stirnbreite
     const hl = lerp(78, fem ? 112 : 104, clamp(r * 1.1)) * lerp(0.75, 1, w);  // Kopflänge
@@ -212,7 +216,7 @@ window.REHALTER = {
 
   /* ---------- Ansicht 2: Seitenansicht ---------- */
   function svgSeite() {
-    const n = st.n, w = wuchs(), r = reife(n), v = verfall(n), fc = fell(), fem = st.sex === "f", j = st.j;
+    const n = st.n, w = wuchs(), r = reife(st.x), v = verfall(st.x), fc = fell(), fem = st.sex === "f", j = st.j;
     const hoch = fem && n >= 2 && j < 1.9;                          // hochtragend April/Mai
     const spinne = fem && n >= 2 && j >= 1.9 && j < 5;              // Säugezeit bis Ende August
     const ground = 300;
@@ -283,7 +287,7 @@ window.REHALTER = {
 
   /* ---------- Ansicht 3: Hinterteil (Spiegel) ---------- */
   function svgHinten() {
-    const n = st.n, w = wuchs(), r = reife(n), v = verfall(n), fc = fell(), fem = st.sex === "f", j = st.j;
+    const n = st.n, w = wuchs(), r = reife(st.x), v = verfall(st.x), fc = fell(), fem = st.sex === "f", j = st.j;
     const spinne = fem && n >= 2 && j >= 1.9 && j < 5;
     const cx = 150, S = lerp(0.6, 1, clamp((w - 0.4) / 0.6));
     const kw = lerp(56, fem ? 74 : 72, r) - v * 7;      // Keulenbreite
@@ -522,7 +526,7 @@ window.REHALTER = {
 
   /* ---------- Echte Fotos: Überblendung zwischen den Nachbar-Altersstufen ---------- */
   const FOTOS = ((window.REHALTER_FOTOS || {}).fotos || []).filter(f => f.bild && f.bild.datei);
-  st.mode = FOTOS.length ? "foto" : "zeich";
+  st.mode = FOTOS.length ? "beides" : "zeich";
   const mdist = (a, b) => { const d = Math.abs(a - b) % 12; return Math.min(d, 12 - d); };
   const esc = t => String(t || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   function fotoMix(ansicht) {
@@ -579,7 +583,7 @@ window.REHALTER = {
   function setX(x) {
     st.x = clamp(x, 0, 14);
     const n = Math.round(st.x);
-    if (n !== st.n) { st.n = n; draw(); } else zeigeFotos();
+    if (n !== st.n) { st.n = n; draw(); } else { zeichne(); zeigeFotos(); }
     const r = $("#ra-n"); if (document.activeElement !== r) r.value = st.x;
   }
   // gleitend zu einem Alter fahren (Bildleiste, Durchlauf)
@@ -592,13 +596,19 @@ window.REHALTER = {
   }
   root.addEventListener("click", e => { const b = e.target.closest(".ra-strip button"); if (b) fahre(+b.dataset.n, 900); });
 
+  function zeichne() {                              // die vier Zeichnungen – morphen stufenlos mit st.x
+    $("#ra-kopf").innerHTML = svgKopf();
+    $("#ra-seite").innerHTML = svgSeite();
+    $("#ra-hinten").innerHTML = svgHinten();
+    $("#ra-gebiss").innerHTML = svgGebiss();
+  }
   function draw() {
     const n = st.n;
     if (n === 0 && st.j < 2) st.j = 2;            // Kitze gibt es erst ab der Setzzeit
     root.querySelectorAll("#ra-mon button").forEach(b => { b.setAttribute("aria-pressed", String(+b.dataset.v === st.j)); b.disabled = n === 0 && +b.dataset.v < 2; });
     root.querySelectorAll("#ra-sex button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === st.sex)));
     if (document.activeElement !== $("#ra-n")) $("#ra-n").value = st.x;
-    const a = monate();
+    const a = Math.round(monate());
     $("#ra-age-out").textContent = n === 0 ? `Kitz – ca. ${a} Monate` : `${n} ${n === 1 ? "Jahr" : "Jahre"} (im ${MONL[st.j]} ca. ${Math.floor(a / 12)} J. ${a % 12} Mon.)`;
     $("#ra-klasse").textContent = klasse();
     const g = gehoern();
@@ -606,10 +616,7 @@ window.REHALTER = {
     const [p, t] = sicherheit();
     $("#ra-bar").style.width = p + "%"; $("#ra-bar").style.background = p > 70 ? "#A0CE4E" : p > 30 ? "#e0b341" : "#d9534f";
     $("#ra-sich-t").textContent = t;
-    $("#ra-kopf").innerHTML = svgKopf();
-    $("#ra-seite").innerHTML = svgSeite();
-    $("#ra-hinten").innerHTML = svgHinten();
-    $("#ra-gebiss").innerHTML = svgGebiss();
+    zeichne();
     $("#ra-kal").innerHTML = kalender();
     $("#ra-merk").innerHTML = merkmale().map(([k, v]) => `<div class="ra-m"><h5>${k}</h5><p>${v}</p></div>`).join("");
     root.querySelectorAll("#ra-mode button").forEach(b => { b.setAttribute("aria-pressed", String(b.dataset.v === st.mode)); b.hidden = !FOTOS.length; });
