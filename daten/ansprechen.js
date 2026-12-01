@@ -1485,7 +1485,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Kitze dürfen in der Herbst-/Winterjagdzeit erlegt werden; Bockkitze werden oft beim Kitzabschuss mit erlegt. Jagdzeit Kitze: 1. Sept. – 31. Jan. (Bund).",
    "schwierigkeit": 2,
    "jahreszeit": "November",
-   "beleg": "Videotitel: „Rehwild – Bockkitz aus 2015 äst im Tageseinstand“ (Wildkamera 03.11.2015)"
+   "beleg": "Videotitel: „Rehwild – Bockkitz aus 2015 äst im Tageseinstand“ (Wildkamera 03.11.2015)",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-01-bockkitz-winter.jpg",
+    "autor": "Revierbewohner (YouTube)",
+    "lizenz": "YouTube-Videostandbild, nur intern",
+    "quelle": "https://www.youtube.com/watch?v=9g1hwIzd7N0"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1554,7 +1560,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 1,
    "jahreszeit": "Mai/Juni",
-   "beleg": "PIRSCH-Artikel zu Spießern; Bildunterschrift: „Da Jährlinge sich in der Regel von Einstands- und Brunftkämpfen fernhalten …“, Datei „jaehrling-spiesser“"
+   "beleg": "PIRSCH-Artikel zu Spießern; Bildunterschrift: „Da Jährlinge sich in der Regel von Einstands- und Brunftkämpfen fernhalten …“, Datei „jaehrling-spiesser“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-04-jaehrling-spiesser.jpg",
+    "autor": "PIRSCH / sebgsh – stock.adobe.com",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/mythos-moerderboecke-wie-gefaehrlich-sind-spiesser-beim-rehwild-38912"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1577,7 +1589,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 2,
    "jahreszeit": "Juni",
-   "beleg": "DJZ-Quiz 4: „Rehbock, Jährling, Spiesser äst frisch gemähtes Gras, Allgäu“"
+   "beleg": "DJZ-Quiz 4: „Rehbock, Jährling, Spiesser äst frisch gemähtes Gras, Allgäu“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-05-jaehrling-spiesser-mahd.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-4/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1623,7 +1641,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Sommer",
-   "beleg": "Dateiname der Bildagentur-Datei (Wild und Hund): „Rehwild-Naturfoto-Schilling … 6er_Jaehrling“; Bildbeschreibung „Jährling Wiese kauend Kartoffel“"
+   "beleg": "Dateiname der Bildagentur-Datei (Wild und Hund): „Rehwild-Naturfoto-Schilling … 6er_Jaehrling“; Bildbeschreibung „Jährling Wiese kauend Kartoffel“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-07-jaehrling-sechser.jpg",
+    "autor": "Naturfoto Schilling / Wild und Hund",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://wildundhund.de/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1646,7 +1670,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Mai/Juni",
-   "beleg": "DJZ-Quiz 5: „Rehbock, starker Jährling, Allgäu, Bayern“"
+   "beleg": "DJZ-Quiz 5: „Rehbock, starker Jährling, Allgäu, Bayern“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-08-jaehrling-stark-sechser.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-5/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1692,7 +1722,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 1,
    "jahreszeit": "April/Mai",
-   "beleg": "PIRSCH-Aufmacher zur Jährlingsjagd, Bildunterschrift: „Ob man Jährlinge im Bast erlegen sollte – daran scheiden sich die Geister.“ (Datei rehbock-jaehrling)"
+   "beleg": "PIRSCH-Aufmacher zur Jährlingsjagd, Bildunterschrift: „Ob man Jährlinge im Bast erlegen sollte – daran scheiden sich die Geister.“ (Datei rehbock-jaehrling)",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-10-jaehrling-bast-april.jpg",
+    "autor": "PIRSCH",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/rehboecke-erlegen-tipps-tricks-zur-jaehrlingsjagd-im-fruehjahr-40935"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1761,7 +1797,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 2,
    "jahreszeit": "August",
-   "beleg": "Bildbeschreibung Wild und Hund: „Rehbock (Jährling) auf einer Wiese Anfang August, Hessen“"
+   "beleg": "Bildbeschreibung Wild und Hund: „Rehbock (Jährling) auf einer Wiese Anfang August, Hessen“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-13-jaehrling-august.jpg",
+    "autor": "Wild und Hund (Agenturfoto)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://wildundhund.de/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1784,7 +1826,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 1,
    "jahreszeit": "Mai",
-   "beleg": "PIRSCH-Aufmacher „Jagd auf Schmalrehe und Jährlinge“, Bildunterschrift: „Der Fokus sollte im Frühjahr auf Jährlingen liegen.“ (Datei jaehrling-fruehjahr; Bild auf den Bock zugeschnitten)"
+   "beleg": "PIRSCH-Aufmacher „Jagd auf Schmalrehe und Jährlinge“, Bildunterschrift: „Der Fokus sollte im Frühjahr auf Jährlingen liegen.“ (Datei jaehrling-fruehjahr; Bild auf den Bock zugeschnitten)",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-14-jaehrling-fruehjahr.jpg",
+    "autor": "PIRSCH",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/immer-auf-die-kleinen-jagd-auf-schmalrehe-und-jaehrlinge-41091"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1876,7 +1924,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Sommer",
-   "beleg": "DJZ-Quiz 2: „Rehbock, 2 Jahre, Gabler, sichert im hohen Bewuchs, Allgäu“"
+   "beleg": "DJZ-Quiz 2: „Rehbock, 2 Jahre, Gabler, sichert im hohen Bewuchs, Allgäu“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-18-zweijaehrig-gabler.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-2/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1899,7 +1953,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Sommer",
-   "beleg": "DJZ-Quiz 3: „Rehbock, zwei Jahre, in der Wiese, Niederösterreich“"
+   "beleg": "DJZ-Quiz 3: „Rehbock, zwei Jahre, in der Wiese, Niederösterreich“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-19-zweijaehrig-wiese.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-3/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1922,7 +1982,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Frühjahr/Herbst",
-   "beleg": "Dateiname der Bildagentur-Datei bei Wild und Hund: „2-jähriger Bock, graues Winterfell, hohes Gras“"
+   "beleg": "Dateiname der Bildagentur-Datei bei Wild und Hund: „2-jähriger Bock, graues Winterfell, hohes Gras“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-20-zweijaehrig-winterdecke.jpg",
+    "autor": "Wild und Hund (Agenturfoto)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://wildundhund.de/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1974,7 +2040,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Sommer",
-   "beleg": "DJZ-Quiz 6: „Rehbock, 4 Jahre, sichert auf der Wiese, Niederösterreich“"
+   "beleg": "DJZ-Quiz 6: „Rehbock, 4 Jahre, sichert auf der Wiese, Niederösterreich“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-22-vierjaehrig.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-6/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -1997,7 +2069,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Abschuss reifer Böcke bevorzugt in der Blattzeit (Ende Juli/Anfang August). Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Juli",
-   "beleg": "DJZ-Quiz 8: „Rehbock, 5 Jahre, zu Beginn der Blattzeit, Niederösterreich“"
+   "beleg": "DJZ-Quiz 8: „Rehbock, 5 Jahre, zu Beginn der Blattzeit, Niederösterreich“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-23-fuenfjaehrig-blattzeit.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-8/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2020,7 +2098,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Reifer Bock – typischer Erntebock. Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 2,
    "jahreszeit": "Juli/August",
-   "beleg": "DJZ-Quiz 10 (Mediendatei 4323): „Rehbock, 6 Jahre, ungerader Achter während der Blattzeit, Allgäu“"
+   "beleg": "DJZ-Quiz 10 (Mediendatei 4323): „Rehbock, 6 Jahre, ungerader Achter während der Blattzeit, Allgäu“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-24-sechsjaehrig-achter.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-10/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2043,7 +2127,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Alter Bock zum Ende der Blattzeit. Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "August",
-   "beleg": "DJZ-Quiz 7: „Rehbock, 8 Jahre plus, zum Ende der Blattzeit, Allgäu“"
+   "beleg": "DJZ-Quiz 7: „Rehbock, 8 Jahre plus, zum Ende der Blattzeit, Allgäu“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-25-achtjaehrig-plus.jpg",
+    "autor": "DJZ-Rehbock-Quiz",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/rehbock-quiz-7/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2089,7 +2179,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Juni",
-   "beleg": "Videotitel: „Alter Rehbock mit jugendlichem Aussehen. Warum reife Böcke oft noch einmal richtig jung wirken.“ (Jäger der neuen Zeit); Standbild ohne Texteinblendung"
+   "beleg": "Videotitel: „Alter Rehbock mit jugendlichem Aussehen. Warum reife Böcke oft noch einmal richtig jung wirken.“ (Jäger der neuen Zeit); Standbild ohne Texteinblendung",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-27-alter-bock-haupt.jpg",
+    "autor": "Jäger der neuen Zeit (YouTube)",
+    "lizenz": "YouTube-Videostandbild, nur intern",
+    "quelle": "https://www.youtube.com/watch?v=VWOg5oD_L6Y"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2112,7 +2208,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Alter, zurückgesetzter Bock – jagdlich ein klassischer Abschussbock. Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 3,
    "jahreszeit": "Mai/Juni",
-   "beleg": "Bildtitel Wild und Hund: „Alter und zurückgesetzter Rehbock markiert im grünen Unterholz“"
+   "beleg": "Bildtitel Wild und Hund: „Alter und zurückgesetzter Rehbock markiert im grünen Unterholz“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-28-alter-bock-zurueckgesetzt.jpg",
+    "autor": "Schütte / Wild und Hund",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://wildundhund.de/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2377,7 +2479,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Böcke: 1. Mai – 15. Oktober (BJagdZV; SH-Landesverordnung aktuell prüfen).",
    "schwierigkeit": 2,
    "jahreszeit": "Mai",
-   "beleg": "PIRSCH-Aufmacher „Mörderböcke – Mythos oder Gefahr“, Alt-Text „Rehbock-Spiesser“ (Alter nicht angegeben)"
+   "beleg": "PIRSCH-Aufmacher „Mörderböcke – Mythos oder Gefahr“, Alt-Text „Rehbock-Spiesser“ (Alter nicht angegeben)",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-bock-39-spiesser-haarwechsel.jpg",
+    "autor": "PIRSCH / Claas Nowak",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/mythos-moerderboecke-wie-gefaehrlich-sind-spiesser-beim-rehwild-38912"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2515,7 +2623,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Schmalreh-Bejagung im Frühjahr nur bei zweifelsfreier Ansprache; laut PIRSCH sind Schmalrehe in Schleswig-Holstein im Juni nicht frei (aktuelle Landesverordnung prüfen).",
    "schwierigkeit": 1,
    "jahreszeit": "Mai",
-   "beleg": "PIRSCH-Bildunterschrift: „Schlanker Habitus, gerade Bauchlinie, Anfang Mai weit verfärbt, keine Spinne: eindeutig ein Schmalreh.“"
+   "beleg": "PIRSCH-Bildunterschrift: „Schlanker Habitus, gerade Bauchlinie, Anfang Mai weit verfärbt, keine Spinne: eindeutig ein Schmalreh.“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-01-schmalreh-mai.jpg",
+    "autor": "PIRSCH (Bildnachweis auf der Seite)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdwissen/wildbiologie/schmalrehe-ansprechen-darauf-sollten-sie-bei-der-jagd-achten-38809"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2583,7 +2697,13 @@ window.ANSPRECHEN = {
    "jagdlich": "§ 22 Abs. 4 BJagdG: Die für die Aufzucht notwendigen Elterntiere dürfen bis zum Selbständigwerden der Jungtiere nicht bejagt werden – führende Ricke nie vor dem Kitz; im Herbst gilt: Kitz vor Ricke.",
    "schwierigkeit": 2,
    "jahreszeit": "Juni",
-   "beleg": "WILD UND HUND: „Hat man … in der zweiten Junihälfte ein Stück mit noch – wenn auch nur an wenigen Stellen – Winterhaar vor, handelt es sich sicherlich nicht um ein Schmalreh, sondern, wie hier, um eine Ricke.“"
+   "beleg": "WILD UND HUND: „Hat man … in der zweiten Junihälfte ein Stück mit noch – wenn auch nur an wenigen Stellen – Winterhaar vor, handelt es sich sicherlich nicht um ein Schmalreh, sondern, wie hier, um eine Ricke.“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-04-ricke-juni-winterhaar.jpg",
+    "autor": "Klaus Schendel (in WILD UND HUND)",
+    "lizenz": "Magazinseite (Website-Scan, zugeschnitten), nur intern",
+    "quelle": "https://wildundhund.de/der-schmale-grat-schmalrehe-ansprechen/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2761,7 +2881,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Schmalreh-Bejagung im Frühjahr nur bei zweifelsfreier Ansprache; laut PIRSCH sind Schmalrehe in Schleswig-Holstein im Juni nicht frei (aktuelle Landesverordnung prüfen).",
    "schwierigkeit": 1,
    "jahreszeit": "Mai/Juni",
-   "beleg": "WILD UND HUND: „Der erste Eindruck täuscht selten: Jugendlich-neugieriges Verhalten, frühe Sommerdecke, zierlicher Körperbau … – wenn ihr erster Eindruck Schmalreh war, liegen Sie bei diesem Stück richtig!“"
+   "beleg": "WILD UND HUND: „Der erste Eindruck täuscht selten: Jugendlich-neugieriges Verhalten, frühe Sommerdecke, zierlicher Körperbau … – wenn ihr erster Eindruck Schmalreh war, liegen Sie bei diesem Stück richtig!“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-12-schmalreh-erster-eindruck.jpg",
+    "autor": "Georg Bonsen (in WILD UND HUND)",
+    "lizenz": "Magazinseite (Website-Scan, zugeschnitten), nur intern",
+    "quelle": "https://wildundhund.de/der-schmale-grat-schmalrehe-ansprechen/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2805,7 +2931,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Schmalreh-Bejagung im Frühjahr nur bei zweifelsfreier Ansprache; laut PIRSCH sind Schmalrehe in Schleswig-Holstein im Juni nicht frei (aktuelle Landesverordnung prüfen).",
    "schwierigkeit": 1,
    "jahreszeit": "Mai",
-   "beleg": "DJZ-Bildunterschrift: „Die ‚kindlichen Gesichter‘ lassen keine Zweifel zu: Bei diesen Stücken handelt es sich um Schmalrehe.“"
+   "beleg": "DJZ-Bildunterschrift: „Die ‚kindlichen Gesichter‘ lassen keine Zweifel zu: Bei diesen Stücken handelt es sich um Schmalrehe.“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-14-schmalrehe-kindergesicht.jpg",
+    "autor": "Dieter Hopf (DJZ)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://djz.de/schmalrehe-jetzt-oder-nie/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2849,7 +2981,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Schmalreh-Bejagung im Frühjahr nur bei zweifelsfreier Ansprache; laut PIRSCH sind Schmalrehe in Schleswig-Holstein im Juni nicht frei (aktuelle Landesverordnung prüfen).",
    "schwierigkeit": 2,
    "jahreszeit": "Mai/Juni",
-   "beleg": "JÄGER-Bildunterschrift: „Definitiv ein Schmalreh: Der Blick zwischen die Keulen hat es verraten.“"
+   "beleg": "JÄGER-Bildunterschrift: „Definitiv ein Schmalreh: Der Blick zwischen die Keulen hat es verraten.“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-16-schmalreh-von-hinten.jpg",
+    "autor": "Christian Schätze (JÄGER)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.jaegermagazin.de/jaeger-praxis/rehwild-ansprechen-wie-die-unterscheidung-von-schmalwild-und-ricke-gelingt/"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2962,7 +3100,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Bei solchen Zweifelsfällen keinen Schmalreh-Abschuss wagen.",
    "schwierigkeit": 3,
    "jahreszeit": "Mai",
-   "beleg": "PIRSCH-Bildunterschrift: „Ein im Wildbret schwaches Stück, weder Bauch noch Spinne sind zu sehen, doch ist bereits das Haupt gestreckt und ausgewachsen – die Ohrmarke verrät das zweijährige Stück.“"
+   "beleg": "PIRSCH-Bildunterschrift: „Ein im Wildbret schwaches Stück, weder Bauch noch Spinne sind zu sehen, doch ist bereits das Haupt gestreckt und ausgewachsen – die Ohrmarke verrät das zweijährige Stück.“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-21-zweijaehrige-geiss.jpg",
+    "autor": "PIRSCH (Bildnachweis auf der Seite)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/jagd-auf-schmalrehe-mit-vorsicht-den-mai-34084"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -2984,7 +3128,13 @@ window.ANSPRECHEN = {
    "jagdlich": "§ 22 Abs. 4 BJagdG: Die für die Aufzucht notwendigen Elterntiere dürfen bis zum Selbständigwerden der Jungtiere nicht bejagt werden – führende Ricke nie vor dem Kitz; im Herbst gilt: Kitz vor Ricke.",
    "schwierigkeit": 3,
    "jahreszeit": "Mai/Juni",
-   "beleg": "PIRSCH-Bildunterschrift: „Ein starkes Schmalreh oder eine junge Geiß, die gesetzt hat? Aus der Perspektive nicht eindeutig zu sagen. Nach dem Drehen war die deutlich durchhängende Bauchlinie zu sehen! Offensichtlich eine Zweijährige …“"
+   "beleg": "PIRSCH-Bildunterschrift: „Ein starkes Schmalreh oder eine junge Geiß, die gesetzt hat? Aus der Perspektive nicht eindeutig zu sagen. Nach dem Drehen war die deutlich durchhängende Bauchlinie zu sehen! Offensichtlich eine Zweijährige …“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-22-junge-geiss-frontal.jpg",
+    "autor": "PIRSCH (Bildnachweis auf der Seite)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/jagd-auf-schmalrehe-mit-vorsicht-den-mai-34084"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -3029,7 +3179,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Hegeaspekt: Starke Schmalrehe schonen, schwache entnehmen.",
    "schwierigkeit": 2,
    "jahreszeit": "Mai",
-   "beleg": "PIRSCH-Bildunterschrift: „Ein körperlich sehr starkes Schmalreh mit deutlich jugendlichen Zügen. … Schonen!“"
+   "beleg": "PIRSCH-Bildunterschrift: „Ein körperlich sehr starkes Schmalreh mit deutlich jugendlichen Zügen. … Schonen!“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-24-kapitales-schmalreh.jpg",
+    "autor": "PIRSCH (Bildnachweis auf der Seite)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/jagd-auf-schmalrehe-mit-vorsicht-den-mai-34084"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -3414,7 +3570,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Ab September gilt: zuerst das Kitz, dann die Ricke (§ 22 Abs. 4 BJagdG).",
    "schwierigkeit": 3,
    "jahreszeit": "Dezember",
-   "beleg": "YouTube-Videotitel (Wildkamera): „Ricke mit Bockkitz und Rickenkitz Dezember 2014“; Einblendung 27.12.2014."
+   "beleg": "YouTube-Videotitel (Wildkamera): „Ricke mit Bockkitz und Rickenkitz Dezember 2014“; Einblendung 27.12.2014.",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-38-wintersprung-ricke-kitze.jpg",
+    "autor": "Kanal „Wald Jäger“ (YouTube)",
+    "lizenz": "YouTube-Videostandbild, nur intern",
+    "quelle": "https://www.youtube.com/watch?v=x3Ox1juJu0o"
+   }
   },
   {
    "wildart": "Rehwild",
@@ -3437,7 +3599,13 @@ window.ANSPRECHEN = {
    "jagdlich": "Kitzbejagung ab 1. September (BJagdZV) – Kitz vor Ricke.",
    "schwierigkeit": 1,
    "jahreszeit": "August",
-   "beleg": "PIRSCH-Bildunterschrift: „Von den Rehkitzen schauen nur die Häupter aus dem grünen Blätterwald raus.“"
+   "beleg": "PIRSCH-Bildunterschrift: „Von den Rehkitzen schauen nur die Häupter aus dem grünen Blätterwald raus.“",
+   "bild": {
+    "datei": "bilder/ansprechen/reh-weibl-39-kitze-spaetsommer.jpg",
+    "autor": "PIRSCH (Bildnachweis auf der Seite)",
+    "lizenz": "Website-Foto, nur intern",
+    "quelle": "https://www.pirsch.de/jagdpraxis/jagdarten/kitzbejagung-ab-august-jagdzeiten-fuer-rehwild-auf-dem-pruefstand-36168"
+   }
   },
   {
    "wildart": "Rehwild",
