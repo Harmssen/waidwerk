@@ -424,6 +424,292 @@ window.REHALTER_FOTOS = {
    "titel": "Unterkiefer über 12-jährig",
    "ca": true,
    "beleg": "über 12 jährig"
+  },
+  {
+   "ansicht": "kopf",
+   "sex": "m",
+   "alter": 1,
+   "j": 6,
+   "titel": "Jährling frontal am Maisfeld im Herbst",
+   "ca": false,
+   "beleg": "„Feldreh: Dieser Jährling hat seinen Einstand im Körnermais.“"
+  },
+  {
+   "ansicht": "kopf",
+   "sex": "m",
+   "alter": 1,
+   "j": 2,
+   "titel": "Jährlingsspießer frontal, Sommerdecke",
+   "ca": false,
+   "beleg": "Bildunterschrift/Alt: „Jährlingsspießer“"
+  },
+  {
+   "ansicht": "kopf",
+   "sex": "m",
+   "alter": 3,
+   "j": 2,
+   "titel": "Kapitalbock (Serie B) als Dreijähriger, Haupt frontal",
+   "ca": false,
+   "beleg": "„3-jährig – Dieser Kapitalbock zeigte stets viel Masse, ob als Dreijähriger, ein Jahr später (unten) oder als Fünfjähriger“",
+   "prio": 1
+  },
+  {
+   "ansicht": "kopf",
+   "sex": "m",
+   "alter": 4,
+   "j": 2,
+   "titel": "Kapitalbock (Serie B) als Vierjähriger, Haupt frontal",
+   "ca": false,
+   "beleg": "„4-jährig“ (derselbe Kapitalbock)",
+   "prio": 1
+  },
+  {
+   "ansicht": "kopf",
+   "sex": "m",
+   "alter": 5,
+   "j": 2,
+   "titel": "Bock aus Schonen (Serie A) mit fünf Jahren – starker Träger, Dachrosen",
+   "ca": false,
+   "beleg": "„5-jährig … Auffällig im fünften Jahr der starke Träger und die ausgeprägten Dachrosen“",
+   "prio": 1
+  },
+  {
+   "ansicht": "kopf",
+   "sex": "m",
+   "alter": 6,
+   "j": 2,
+   "titel": "Sechsjähriger Bock, Haupt frontal",
+   "ca": false,
+   "beleg": "„6-jährig“"
+  },
+  {
+   "ansicht": "kopf",
+   "sex": "m",
+   "alter": 7,
+   "j": 2,
+   "titel": "Abnormer Bock (Serie C) mit sieben Jahren, Haupt frontal",
+   "ca": false,
+   "beleg": "„7-jährig“; Text: „Den abnormen Bock habe ich … 2000 und 2001 herangeblattet … nach dem Zahnabschliff sicher achtjährig“",
+   "prio": 1
+  },
+  {
+   "ansicht": "hinten",
+   "sex": "f",
+   "alter": 4,
+   "j": 9,
+   "titel": "Ricke im Winterhaar von hinten: Spiegel mit Schürze",
+   "ca": true,
+   "beleg": "Alt/Überschrift: „Spiegel und Schürze der Ricke“ (Herzförmig, mit Schürze); Alter nicht genannt"
+  },
+  {
+   "ansicht": "hinten",
+   "sex": "m",
+   "alter": 4,
+   "j": 9,
+   "titel": "Bock von hinten, nierenförmiger Spiegel ohne Schürze (graue Decke, gefegt)",
+   "ca": true,
+   "beleg": "Alt: „Spiegel des Rehbocks“ (Nierenförmig); Alter nicht genannt"
+  },
+  {
+   "ansicht": "hinten",
+   "sex": "m",
+   "alter": 0,
+   "j": 6,
+   "titel": "Junger Bock im Oktober von hinten (Spiegel ohne Schürze, Knöpfe/Rosenstöcke)",
+   "ca": true,
+   "beleg": "„Junger Reh-Bock (Fotos: Axel Steiner, 14.10.2016)“ – Quelle sagt nur 'junger Rehbock'; alter=0 aus Datum+Erscheinung abgeleitet, NICHT von Quelle bestätigt"
+  },
+  {
+   "ansicht": "hinten",
+   "sex": "f",
+   "alter": 4,
+   "j": 3,
+   "titel": "Führende Ricke im Sommerhaar, schräg von hinten – Spinne sichtbar",
+   "ca": true,
+   "beleg": "Alt: „Rehwild von hinten.“ Text: „Ein Blick zwischen die Läufe, und man weiß sofort Bescheid“; Alter nicht genannt"
+  },
+  {
+   "ansicht": "hinten",
+   "sex": "f",
+   "alter": 1,
+   "j": 2,
+   "titel": "Schmalreh schräg von hinten – keine Spinne",
+   "ca": false,
+   "beleg": "„Definitiv ein Schmalreh: Der Blick zwischen die Keulen hat es verraten.“"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 1,
+   "j": 2,
+   "titel": "Bock aus Schonen (Serie A) als Jährling",
+   "ca": false,
+   "beleg": "„1-jährig“; Text: „Sein 'Beibock' war ein guter Jährling … Es war also hundertprozentig der gute Jährling vom Vorjahr.“",
+   "prio": 1
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 3,
+   "j": 2,
+   "titel": "Bock aus Schonen (Serie A) mit drei Jahren",
+   "ca": false,
+   "beleg": "„3-jährig – Dieser Bock aus Schonen … Die Aufnahmen zeigen ihn … mit drei, vier und fünf Jahren.“",
+   "prio": 1
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 4,
+   "j": 2,
+   "titel": "Bock aus Schonen (Serie A) mit vier Jahren",
+   "ca": false,
+   "beleg": "„4-jährig“",
+   "prio": 1
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 3,
+   "j": 2,
+   "titel": "Dreijähriger Bock im Sommerhaar (Ausschnitt)",
+   "ca": false,
+   "beleg": "„A Roe-buck (small kind of deer) of 3 years old in the fenced meadow at Hoge Veluwe“ (14.06.2011)",
+   "bild": {
+    "datei": "bilder/rehalter/seite-bock-3j-01.jpg",
+    "autor": "Henk Monster",
+    "lizenz": "CC BY 3.0 (Wikimedia Commons)",
+    "quelle": "https://commons.wikimedia.org/wiki/File:A_Roe-buck_(small_kind_of_deer)_of_3_years_old_in_the_fenced_meadow_at_Hoge_Veluwe_Arnhem-Schaarsbergen_-_panoramio.jpg"
+   }
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 7,
+   "j": 2,
+   "titel": "Siebenjähriger Bock ('Enggestellter') im Sommerhaar",
+   "ca": false,
+   "beleg": "„7-jährig“; Text: „der 'Enggestellte' … wurde als Siebenjähriger erlegt“"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 8,
+   "j": 6,
+   "titel": "Abnormer Bock (Serie C) mit acht Jahren",
+   "ca": false,
+   "beleg": "„8-jährig“; „Im Oktober 2001 wurde er erlegt und war nach dem Zahnabschliff sicher achtjährig.“",
+   "prio": 1
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 8,
+   "j": 2,
+   "titel": "Älterer Bock in fahlgrauer Winterdecke (Spätwinter/Frühjahr)",
+   "ca": false,
+   "beleg": "„Tiefsitzende Rosen, dicker Träger und eine fahlgraue Decke. Ganz klar ein älterer Bock“"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 0,
+   "j": 4,
+   "titel": "Bockkitz mit beginnenden Rosenstöcken (Spätsommer)",
+   "ca": false,
+   "beleg": "Alt: „Bockkitz mit Rosenstöcken (Spätsommer)“"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "m",
+   "alter": 0,
+   "j": 9,
+   "titel": "Ricke mit Bockkitz im Winterhaar im Schnee (Größenvergleich)",
+   "ca": true,
+   "beleg": "Alt: „Ricke mit Bockkitz im Winter“ (Ricke Alter nicht genannt)"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "x",
+   "alter": 0,
+   "j": 4,
+   "titel": "Kitz (Sommer, nach Fleckenverlust) – kindliches Gesicht",
+   "ca": false,
+   "beleg": "Alt: „Rehkitz mit jugendlichem Gesicht“ (Geschlecht nicht genannt)"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "f",
+   "alter": 1,
+   "j": 1,
+   "titel": "Schmalreh im Frühjahr – schlank, grazil",
+   "ca": false,
+   "beleg": "„Der schlanke Wildkörper lässt dieses Schmalreh grazil wirken. Hier fällt die Ansprache leicht“"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "f",
+   "alter": 1,
+   "j": 1,
+   "titel": "Ricke (links) und Schmalreh (rechts) nebeneinander",
+   "ca": true,
+   "beleg": "Alt: „Ricke und Schmalreh“ (Ricke Alter nicht genannt)"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "x",
+   "alter": 1,
+   "j": 0,
+   "titel": "Ricke mit drei Jährlingen im Winterhaar (2 Knopf-/Spießböcke, 1 Schmalreh)",
+   "ca": false,
+   "beleg": "„Deutlicher geht es nicht: Ricke mit drei Jährlingen (2 Böcke, 1 Schmalreh).“"
+  },
+  {
+   "ansicht": "seite",
+   "sex": "f",
+   "alter": 4,
+   "j": 9,
+   "titel": "Ricke im Winterhaar (Spiegel, Schürze angedeutet)",
+   "ca": true,
+   "beleg": "Alt: „Ricke im Winterhaar“; Alter nicht genannt"
+  },
+  {
+   "ansicht": "gehoern",
+   "sex": "m",
+   "alter": 1,
+   "j": 2,
+   "titel": "Schädel eines jungen Bocks: lange, dünne Rosenstöcke, sichtbare Stirnnaht",
+   "ca": true,
+   "beleg": "Alt: „Schädel eines jungen Rehbocks“ (Tabelle: Rosenstockhöhe lang, Durchmesser klein, Stirnnaht sichtbar) – 'jung', keine Jahreszahl"
+  },
+  {
+   "ansicht": "gehoern",
+   "sex": "m",
+   "alter": 8,
+   "j": 2,
+   "titel": "Trophäe eines alten Bocks: kurze, dicke Rosenstöcke, tiefe Rosen",
+   "ca": false,
+   "beleg": "Alt: „Trophäe eines alten Rehbocks“ (Rosenstockhöhe kurz, Durchmesser groß, Stirnnaht kaum sichtbar)"
+  },
+  {
+   "ansicht": "gehoern",
+   "sex": "m",
+   "alter": 4,
+   "j": 2,
+   "titel": "Lebensabwurfreihen dreier Gatterböcke (Rehmuseum Berchtesgaden)",
+   "ca": true,
+   "beleg": "„Die Lebensabwurfreihen dreier Gatterböcke … Die Reihen zeigen deutlich den Entwicklungssprung vom Jährling zum Zweijährigen um etwa 100 Gramm Zuwachs.“",
+   "prio": 1
+  },
+  {
+   "ansicht": "gehoern",
+   "sex": "m",
+   "alter": 4,
+   "j": 2,
+   "titel": "Abwurfserie eines Bocks über sein Leben + Endtrophäe (Rehmuseum)",
+   "ca": true,
+   "beleg": "„Erhebliche Veränderungen der Stangenform und der Perlung im Laufe dieses Bocklebens.“",
+   "prio": 1
   }
  ]
 };

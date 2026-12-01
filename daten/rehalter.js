@@ -515,6 +515,7 @@ window.REHALTER = {
         <li><b>Sicher</b> ist das Alter nur bis 12–14 Monate: Bis dahin ist der dritte Backenzahn dreiteilig (Milchzahn), danach zweiteilig. Das genaue Alter liefert nur die Zementzonen-Analyse am M1. Die Forschungsstelle für Jagdkunde Bonn bietet sie an, für Jäger aus NRW kostenlos.</li>
         <li><b>Für die Praxis:</b> Kitz, Jährling/Schmalreh, mittelalt (2–4), alt (ab 5). Immer das Gesamtbild aus Körper, Verhalten und Kalender ansprechen, nie ein einzelnes Merkmal.</li>
       </ul>
+      <div id="ra-gal" class="ra-gal"></div>
       <p class="ra-note">Die Zeichnungen sind schematisch und zeigen typische Tendenzen. Einzelne Stücke weichen stark ab, etwa durch Kondition, Setzzeitpunkt oder Äsung. Monate sind Faustwerte für das Flachland; im Gebirge liegt alles später.</p>
       <details class="ra-q"><summary>Quellen</summary><ol>${window.REHALTER.quellen.map(q => `<li><a href="${q.u}" target="_blank" rel="noopener">${q.t}</a></li>`).join("")}</ol></details>
     </div>`;
@@ -531,7 +532,9 @@ window.REHALTER = {
     const pool = FOTOS.filter(f => f.ansicht === ansicht && (f.sex === "x" || f.sex === st.sex || (st.n === 0 && f.alter === 0)));
     if (!pool.length) return [];
     const best = {};                                   // je Altersstufe das Foto mit dem passendsten Monat
-    for (const f of pool) { const k = f.alter, b = best[k]; if (!b || mdist(f.j, st.j) < mdist(b.j, st.j)) best[k] = f; }
+    // Fotoserien desselben Bocks (prio) zuerst – dann wirkt die Überblendung wie ein Altern; sonst passendster Monat
+    const score = f => mdist(f.j, st.j) - (f.prio ? 3 : 0) + (f.ca ? 1 : 0);
+    for (const f of pool) { const k = f.alter, b = best[k]; if (!b || score(f) < score(b)) best[k] = f; }
     const stufen = Object.keys(best).map(Number).sort((a, b) => a - b);
     const lo = stufen.filter(a => a <= x).pop(), hi = stufen.find(a => a >= x);
     let res;
@@ -612,6 +615,9 @@ window.REHALTER = {
     root.querySelectorAll("#ra-mode button").forEach(b => { b.setAttribute("aria-pressed", String(b.dataset.v === st.mode)); b.hidden = !FOTOS.length; });
     zeigeFotos();
   }
+  // Galerie: Rosenstöcke jung/alt und Lebens-Abwurfreihen (Rehmuseum Berchtesgaden, Sammlung Albrecht von Bayern)
+  const GAL = FOTOS.filter(f => f.ansicht === "gehoern");
+  if (GAL.length) $("#ra-gal").innerHTML = `<h4>Gehörn im Lauf des Lebens</h4><div class="ra-gal-grid">${GAL.map(f => `<figure><a href="${esc(f.bild.datei)}" target="_blank" rel="noopener"><img src="${esc(f.bild.datei)}" alt="${esc(f.titel)}" loading="lazy"></a><figcaption>${esc(f.titel)}<small>${f.bild.quelle ? `<a href="${esc(f.bild.quelle)}" target="_blank" rel="noopener">${esc(f.bild.autor || "Quelle")}</a>` : esc(f.bild.autor)} – ${esc(f.bild.lizenz)}</small></figcaption></figure>`).join("")}</div>`;
   $("#ra-mode").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { st.mode = b.dataset.v; draw(); } });
   root.addEventListener("load", e => { if (e.target.tagName === "IMG" && e.target.dataset.w) e.target.style.opacity = e.target.dataset.w; }, true);
   $("#ra-n").addEventListener("input", e => { cancelAnimationFrame(anim); setX(+e.target.value); });
