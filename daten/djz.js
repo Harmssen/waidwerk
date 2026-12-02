@@ -1,7 +1,19 @@
 window.DJZ = {
- "stand": "2026-12-01T06:30",
+ "stand": "2026-12-02T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-01",
+   "title": "Jagd- und Schonzeiten",
+   "tag": "Service",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Adventskalender 2026 Tür 2 – Gewinnen Sie heute ein Tactical Flinten-Futteral von Bulldog Cases zu gewinnen!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaWpnTmt2ZUFOZ2NseURwS0V1TUN1Vy1NNXQ1ZUlObm5DWnFBTFBCSkk5M0RsZmRJM2lNbGwxV0FFLWNLWXFwT0RmekRuRDBSOXJZUUx1WndyeHNpdTNlUDJUWDllUHhvMzkxMHlR?oc=5"
+  },
   {
    "date": "2026-11-30",
    "title": "BW: Drückjagdstand bei Rheinau gestohlen",
@@ -49,6 +61,12 @@ window.DJZ = {
    "title": "Wildschwein auf Stadttour: Polizei und Feuerwehr rücken an",
    "tag": "Recht",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkN3N0eXRwdExaQzF2VlRoeVZZT2VFcFZOX0ZtcGhwa1BxWjFVc0E0Q25QYk83ajF2NVpISHBmeHpLMEJaX1haSWx6bTJ6eVctSmFRT1I3WnJkazN5cV9UM2J0YmpLUGl1VmxmWlRBLTFrc0M2Q1Nrb0ltR1R2SWM?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "DJZ Adventskalender",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84ZUZsd0liYU9GT1ctVHVVR1dWcDNYbTgzNG5RLVg0RWtmN1VjUEZfVDVIRmYyUTV6dmQ0MlF3R3dJR1Jxemc?oc=5"
   },
   {
    "date": "2026-11-23",
@@ -129,12 +147,6 @@ window.DJZ = {
    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFA2aTJzbnRZNVJYZUJFUmtQdHdkcldMZTRkYkEyZW84YVNOOWFKZjBiVFY2dVRSVEkwMGlVV215Zw?oc=5"
   },
   {
-   "date": "2026-11-10",
-   "title": "Jagd- und Schonzeiten",
-   "tag": "Service",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
-  },
-  {
    "date": "2026-11-09",
    "title": "Kärnten: 38-jähriger Jäger verunglückt bei Wildbergung schwer",
    "tag": "Jagd",
@@ -169,18 +181,6 @@ window.DJZ = {
    "title": "Gemeine Esche ist Baum des Jahres 2027",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rdWRPOVRjQ0FZbkhxcTRFTndlVnNhTVlQNU5YSTZkcHJFX0gySEFKQjRQcE9tNDNxbjBleEZEMUFtSVgwVkd2Vk9EVXhlamFNLWg2MGh5ODNWNkxhSmY4OHQ0dW8?oc=5"
-  },
-  {
-   "date": "2026-10-31",
-   "title": "Veranstaltungen für 7. Nov. 2026",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUZQYWFlQXZHTTc2c1BDUjhCMzJyWnVZMlNNQU5xbHBkZmQxZVhRal96MHM5ajNZdXRDTXdlZ1FhenlwS09tTzUzc2t4dkQtbGhEU1VpTXUwemFfZDJ0SEpkV3dRcWllaWlnYXBsNDl0ZG9ZdHdQd2dXanF3elNielZxak9sdDA?oc=5"
-  },
-  {
-   "date": "2026-10-30",
-   "title": "Drückjagd - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrODZCQmphcllLejRpcXlYbXBiZFRfa1NUMnRtNnBDakR6ak5tc2psTnN2WFlMX3JnYUhPTkw2WHJ3amxkMUE?oc=5"
   }
  ]
 };
