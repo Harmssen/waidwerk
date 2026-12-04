@@ -1,7 +1,25 @@
 window.DJZ = {
- "stand": "2026-12-02T06:30",
+ "stand": "2026-12-04T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-03",
+   "title": "Brandenburg setzt Wolfsmanagementplan vorerst aus",
+   "tag": "Wolf",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RaGp2X2FXem15VV9nMWhrSERuem4xNjUwemVET0lCOEZlVVJHMkc2dWlPaGpBUDR6cy1hX1Bvd1pxU3pFZWQyUzZ4MzBBcGpZWjAyaXhvbm5MZHRqVzdiaDdPWEw1SjFQRWk5c2JOLTVQcmwzbnduTUdmOA?oc=5"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Adventskalender 2026 Tür 4 – Gewinnen Sie heute ein Black Fire Secret Spray Anis!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51ZkVkMk53Q1pfN1pfbk82b3V2THNxUHM0NGJpcjJBMXR0LVJQbDhoeGRiZE5IWmVRbG1nelc5bnQ5M2pVM1V6ai05RGhkRW1OMUtxMEt4SDh4cDVVZy04cUZoMA?oc=5"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Adventskalender 2026 Tür 3 – Gewinnen Sie heute ein original Rottumtaler Mauspfeifchen!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ia2xLSE9JQzAtWlQ0cDZ3WHoyc01zUkRBbXNCU1N3UzNGUi1sQWkzRzROQlJIQ2RfbTBEVFR4QWJtLW5fOTgxQTBQVjh2dXdwVDBBbWkxWnFLZnhYNHZIaWNLOA?oc=5"
+  },
   {
    "date": "2026-12-01",
    "title": "Jagd- und Schonzeiten",
@@ -163,24 +181,6 @@ window.DJZ = {
    "title": "Einbruch in Waffengeschäft: Täter stehlen Schalldämpfer und Wärmebildgeräte - DJZ",
    "tag": "Ausrüstung",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEMxUkNCLWliOVk1Nll5N0o1RXFpdUdCbEVDNDZERWh5M0wzMmphWElrZFBKWTlCTU0tZ0pZOWZGUGcwdDlhelpReVh2TTU3c09aMV9hYjVRbFFCTHZPWWVKTmFZY2JxZ2tvRmtEWDZ3V1dUcEJoaDIxMHlWSmxhSWIwYkw0TW9ZR3IxSjdLN0F4c3Rjbm8tcU1TRQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "Gemeine Esche ist Baum des Jahres 2027 - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rdWRPOVRjQ0FZbkhxcTRFTndlVnNhTVlQNU5YSTZkcHJFX0gySEFKQjRQcE9tNDNxbjBleEZEMUFtSVgwVkd2Vk9EVXhlamFNLWg2MGh5ODNWNkxhSmY4OHQ0dW8?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "Einbruch in Waffengeschäft: Täter stehlen Schalldämpfer und Wärmebildgeräte",
-   "tag": "Ausrüstung",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEMxUkNCLWliOVk1Nll5N0o1RXFpdUdCbEVDNDZERWh5M0wzMmphWElrZFBKWTlCTU0tZ0pZOWZGUGcwdDlhelpReVh2TTU3c09aMV9hYjVRbFFCTHZPWWVKTmFZY2JxZ2tvRmtEWDZ3V1dUcEJoaDIxMHlWSmxhSWIwYkw0TW9ZR3IxSjdLN0F4c3Rjbm8tcU1TRQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "Gemeine Esche ist Baum des Jahres 2027",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rdWRPOVRjQ0FZbkhxcTRFTndlVnNhTVlQNU5YSTZkcHJFX0gySEFKQjRQcE9tNDNxbjBleEZEMUFtSVgwVkd2Vk9EVXhlamFNLWg2MGh5ODNWNkxhSmY4OHQ0dW8?oc=5"
   }
  ]
 };
