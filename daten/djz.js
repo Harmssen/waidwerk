@@ -1,7 +1,19 @@
 window.DJZ = {
- "stand": "2026-12-04T06:30",
+ "stand": "2026-12-05T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-04",
+   "title": "Adventskalender 2026 Tür 5 – Gewinnen Sie heute ein Hawke Vantage HD 30 1-8×24 L4A Dot Extended Riflescope!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYTFVhV3RPUXdhbkFsc3p2aUNEU0lCeTN0cG52OUluZDlIWnNmWDdvM25MWXp6d0R2RnFpT3VqWTZnUVlSeElHT0ZjU3VVQUNsajVPQjVtQzd5WmowMUozTg?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Adventskalender 2026 Tür 5 – Gewinnen Sie heute ein Hawke Vantage HD 30 1-8x24 L4A Dot Extended Riflescope!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PUlRMU1dfZkozYW5nUHBfdVNCRmZQTG9YaXV4R0pQNW1mRGlWUlZTZC1iZndEUzVwVDJ5Umc4S1BHSnFpVER2bFlJbndHaFZmLVhiN3V6Z1M0bUdZSW5RLTJnLW1yUUtO?oc=5"
+  },
   {
    "date": "2026-12-03",
    "title": "Brandenburg setzt Wolfsmanagementplan vorerst aus",
@@ -12,7 +24,7 @@ window.DJZ = {
    "date": "2026-12-03",
    "title": "Adventskalender 2026 Tür 4 – Gewinnen Sie heute ein Black Fire Secret Spray Anis!",
    "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51ZkVkMk53Q1pfN1pfbk82b3V2THNxUHM0NGJpcjJBMXR0LVJQbDhoeGRiZE5IWmVRbG1nelc5bnQ5M2pVM1V6ai05RGhkRW1OMUtxMEt4SDh4cDVVZy04cUZoMA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LY1lKbWN3RU5XZDhrZFg4eGVmV1ZtRk9UWDZCajA3QnlzQVVWZ2VCNFB6UDl5bjFNT3IxdEZHeS02aWIzSS1ROU50SlVCSTFfNXpkT096S1JBOE0?oc=5"
   },
   {
    "date": "2026-12-02",
@@ -48,7 +60,7 @@ window.DJZ = {
    "date": "2026-11-30",
    "title": "Adventskalender 2026 Tür 1 – Gewinnen Sie heute ein RWS Merchpaket!",
    "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwbWtEYk5UaTZ6RURKUlFoSlZJQ2FpQ0hWS1FBNHVwTnZRa0U1dUhVT21IZkpMMDB2UmFZZ3l3Wmhja2dJYS1WMy03VTFJRF81MG00TXRLWk5EcWNDel93ZQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVems5SU5WNmVZOTRLalgwM2hFT1lwcmFQVVBHeTRDVXVKTi1RNURqMk9OWjVsdGRaN25pX3lEaFpvajdJbzU4Vl9xLWZnOWVPakxLaGtJSTM?oc=5"
   },
   {
    "date": "2026-11-26",
@@ -169,18 +181,6 @@ window.DJZ = {
    "title": "Kärnten: 38-jähriger Jäger verunglückt bei Wildbergung schwer",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLWNINTZsdGdkV2ZjUzFuTG9RWFBqXzlCeFV4NHhkRmtLc2JqWk4xM0YzWUxqWGdlOTVxaVhXWFVlcS02eW1OdTIzdnlpV1p1Qm9QZ28tZ1J2eE1VQWlJWVhKdTJ3SzBrb0hkT0ZGNHR2a2hnOW1mREpJZjVFZmtueVdlV0M5Wm8?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "title": "Kärnten: 38-jähriger Jäger verunglückt bei Wildbergung schwer - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLWNINTZsdGdkV2ZjUzFuTG9RWFBqXzlCeFV4NHhkRmtLc2JqWk4xM0YzWUxqWGdlOTVxaVhXWFVlcS02eW1OdTIzdnlpV1p1Qm9QZ28tZ1J2eE1VQWlJWVhKdTJ3SzBrb0hkT0ZGNHR2a2hnOW1mREpJZjVFZmtueVdlV0M5Wm8?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "Einbruch in Waffengeschäft: Täter stehlen Schalldämpfer und Wärmebildgeräte - DJZ",
-   "tag": "Ausrüstung",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEMxUkNCLWliOVk1Nll5N0o1RXFpdUdCbEVDNDZERWh5M0wzMmphWElrZFBKWTlCTU0tZ0pZOWZGUGcwdDlhelpReVh2TTU3c09aMV9hYjVRbFFCTHZPWWVKTmFZY2JxZ2tvRmtEWDZ3V1dUcEJoaDIxMHlWSmxhSWIwYkw0TW9ZR3IxSjdLN0F4c3Rjbm8tcU1TRQ?oc=5"
   }
  ]
 };
