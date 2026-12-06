@@ -1,7 +1,13 @@
 window.DJZ = {
- "stand": "2026-12-05T06:30",
+ "stand": "2026-12-06T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-05",
+   "title": "Adventskalender 2026 Tür 6 – Gewinnen Sie heute eine Ikone – das Böker Vollintegral 2.0!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xMXM0ek9kcEwwSm1LM1FUS3J2TXY2QjFrQWptaUdiN0JQR2JYbEl3NDBPOXZXVlN0NVZMaTFnaFB2VWRiTFRvVWpHX21tY1A3MzZlbFNWaGh0QjQyVVRseVZrYjI?oc=5"
+  },
   {
    "date": "2026-12-04",
    "title": "Adventskalender 2026 Tür 5 – Gewinnen Sie heute ein Hawke Vantage HD 30 1-8×24 L4A Dot Extended Riflescope!",
@@ -30,7 +36,7 @@ window.DJZ = {
    "date": "2026-12-02",
    "title": "Adventskalender 2026 Tür 3 – Gewinnen Sie heute ein original Rottumtaler Mauspfeifchen!",
    "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ia2xLSE9JQzAtWlQ0cDZ3WHoyc01zUkRBbXNCU1N3UzNGUi1sQWkzRzROQlJIQ2RfbTBEVFR4QWJtLW5fOTgxQTBQVjh2dXdwVDBBbWkxWnFLZnhYNHZIaWNLOA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92OVlXcEhkUHFlODc2Ujg1SDVkY3o3NmFXZ1NxcUlXaVdVRlJTOEtobF9lMTU2dW9mSXJVSmt1elIybVBiNEFHNFc5V3F4QTNfSGhOci1aT2wwcWc?oc=5"
   },
   {
    "date": "2026-12-01",
@@ -175,12 +181,6 @@ window.DJZ = {
    "title": "Sonnen- und Mondzeiten - DJZ",
    "tag": "Service",
    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFA2aTJzbnRZNVJYZUJFUmtQdHdkcldMZTRkYkEyZW84YVNOOWFKZjBiVFY2dVRSVEkwMGlVV215Zw?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "title": "Kärnten: 38-jähriger Jäger verunglückt bei Wildbergung schwer",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLWNINTZsdGdkV2ZjUzFuTG9RWFBqXzlCeFV4NHhkRmtLc2JqWk4xM0YzWUxqWGdlOTVxaVhXWFVlcS02eW1OdTIzdnlpV1p1Qm9QZ28tZ1J2eE1VQWlJWVhKdTJ3SzBrb0hkT0ZGNHR2a2hnOW1mREpJZjVFZmtueVdlV0M5Wm8?oc=5"
   }
  ]
 };
