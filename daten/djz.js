@@ -1,12 +1,18 @@
 window.DJZ = {
- "stand": "2026-12-06T06:30",
+ "stand": "2026-12-07T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-06",
+   "title": "Adventskalender 2026 Tür 7 – Gewinnen Sie heute ein Ergo Grip Jagd Messerset!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nMVhmQzhxc21oS0xfTWFzeFZBbkN3eEY3OGRqVkRObEtza0R1Ym9OOXB2Z0ZMckg3cVlteTNFNGhDeW5MRE5BWTNpWDRJOERwYWxMMWx4aHZXVTM3Q1RjeUh3?oc=5"
+  },
   {
    "date": "2026-12-05",
    "title": "Adventskalender 2026 Tür 6 – Gewinnen Sie heute eine Ikone – das Böker Vollintegral 2.0!",
    "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xMXM0ek9kcEwwSm1LM1FUS3J2TXY2QjFrQWptaUdiN0JQR2JYbEl3NDBPOXZXVlN0NVZMaTFnaFB2VWRiTFRvVWpHX21tY1A3MzZlbFNWaGh0QjQyVVRseVZrYjI?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xbS02T0ptVHNWa0ZUZElZWEtJVElfVGcyaW9EQ1hiaDBZc3E0VFE2ZzI4bHNMaDNfZG9aTWlqRjdCcXZfa003bEhxSzhhN0lGOTRlU3lhMUxtSmxY?oc=5"
   },
   {
    "date": "2026-12-04",
@@ -175,12 +181,6 @@ window.DJZ = {
    "title": "Jagd- und Schonzeiten - DJZ",
    "tag": "Service",
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
-  },
-  {
-   "date": "2026-11-10",
-   "title": "Sonnen- und Mondzeiten - DJZ",
-   "tag": "Service",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFA2aTJzbnRZNVJYZUJFUmtQdHdkcldMZTRkYkEyZW84YVNOOWFKZjBiVFY2dVRSVEkwMGlVV215Zw?oc=5"
   }
  ]
 };
