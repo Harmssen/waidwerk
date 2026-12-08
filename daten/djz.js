@@ -1,12 +1,30 @@
 window.DJZ = {
- "stand": "2026-12-07T06:30",
+ "stand": "2026-12-08T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-07",
+   "title": "40 Jahre JAGEN UND FISCHEN: Jubiläumsmesse im Januar 2027 - DJZ",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84QTlkMTA1VnFzcUdtN05ScEt5S2FVa2pBcjI3X2xKcW15TUR1Y0ZEVzl1ZjZvMWhNQndYdl93eDlHbnExcVBSNmtpUDZEdHdSZ2hkajFoZVdFT2pIUDV6QlJkMGkxVlFkeU02T2Z0bVNzclBLd2FEMi1qbFdBZw?oc=5"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Adventskalender 2026 Tür 8 – Gewinnen Sie heute ein exklusives Geschenk-Set von Birkenhof! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSE5zTmMwMWNIX01TY1pOYlpqQjRjcU9yUXE5TWtNQTVoaTBWd01DTjFWUHYzRFIwNGZGY2xfV2hjX2Q5ZmdHZkRCTEdlYzd0STl3bkxkQzVfenFQZm9WVw?oc=5"
+  },
   {
    "date": "2026-12-06",
    "title": "Adventskalender 2026 Tür 7 – Gewinnen Sie heute ein Ergo Grip Jagd Messerset!",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nMVhmQzhxc21oS0xfTWFzeFZBbkN3eEY3OGRqVkRObEtza0R1Ym9OOXB2Z0ZMckg3cVlteTNFNGhDeW5MRE5BWTNpWDRJOERwYWxMMWx4aHZXVTM3Q1RjeUh3?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Adventskalender 2026 Tür 7 – Gewinnen Sie heute ein Ergo Grip Jagd Messerset! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMLS1sdUd1R1JQdXBvR19BN1JTVkxhUTNCdHVpZDl3b2tzVFpwd3RBcndLYkVKTDdKVjFOOWZsNDB2RllJT0owRHluYTQyMWwwQ0JvRXZvVFBRQQ?oc=5"
   },
   {
    "date": "2026-12-05",
@@ -30,7 +48,7 @@ window.DJZ = {
    "date": "2026-12-03",
    "title": "Brandenburg setzt Wolfsmanagementplan vorerst aus",
    "tag": "Wolf",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RaGp2X2FXem15VV9nMWhrSERuem4xNjUwemVET0lCOEZlVVJHMkc2dWlPaGpBUDR6cy1hX1Bvd1pxU3pFZWQyUzZ4MzBBcGpZWjAyaXhvbm5MZHRqVzdiaDdPWEw1SjFQRWk5c2JOLTVQcmwzbnduTUdmOA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrNDlZMFRZZEluZld0QWtWcVVMcUdxdkkzdkhQcmEtNDcxbUZqN0hfWWcyUUdsSnFRY1Zyd0RfNm1XUFFJWGhuOWFBQ3l6VGxSam1yVlVXQVZOQ1NCMHhwS3BiWFdiUFY0bW9TLTQyc1RDZkE?oc=5"
   },
   {
    "date": "2026-12-03",
@@ -75,6 +93,12 @@ window.DJZ = {
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVems5SU5WNmVZOTRLalgwM2hFT1lwcmFQVVBHeTRDVXVKTi1RNURqMk9OWjVsdGRaN25pX3lEaFpvajdJbzU4Vl9xLWZnOWVPakxLaGtJSTM?oc=5"
   },
   {
+   "date": "2026-11-30",
+   "title": "RWS Adventskalender 2026 – 24 Tage. 24 Chancen. Jede Menge Highlights. - DJZ",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3R1bTlrZ0dRRkZjdE5NeXNOTkpEal9yRmVDUjN1VWpRWGg3ekVFX2U5WjJkQzZOTkROR0lJM1VGYll5cFN4d01rVGxnUGhHaVN4ZllxcTlraGthX1dXMkpYZDRjZWRfdEVvanc5Q2NGb1lkZV9XSVRBZ2JLZUk3dVExdFAzZkc4?oc=5"
+  },
+  {
    "date": "2026-11-26",
    "title": "Schweiz: Wolf illegal als Hund eingeführt und im Garten gehalten",
    "tag": "Wolf",
@@ -107,6 +131,12 @@ window.DJZ = {
   {
    "date": "2026-11-24",
    "title": "DJZ Adventskalender",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84ZUZsd0liYU9GT1ctVHVVR1dWcDNYbTgzNG5RLVg0RWtmN1VjUEZfVDVIRmYyUTV6dmQ0MlF3R3dJR1Jxemc?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Adventskalender - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84ZUZsd0liYU9GT1ctVHVVR1dWcDNYbTgzNG5RLVg0RWtmN1VjUEZfVDVIRmYyUTV6dmQ0MlF3R3dJR1Jxemc?oc=5"
   },
@@ -151,36 +181,6 @@ window.DJZ = {
    "title": "Zivilcouragepreis für vier Jäger nach erfolgreicher Fahndung",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkZtaWg5bU1SNWktNVhXbEJyMWEyMGVoeFRrc21QTElaYUdzNlg2SjAtZEI2Zko3dEU2M0U2MmZNOWZEaklsVHc5WGItVHBZTjVjNGVjSWppbFBZRmRFTjFGWi0zRFRqc2hHNTl2MWdsU01VV2pLZmVXQzlEdU92T1ZlM3I?oc=5"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "NRW: 100-Kilo-Wildschwein gestohlen! - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vcl9pYjY5Z1lIZVdzLWdnanN0TGEyMFF6VmctNGx6aEhEWWRIQ3MxNkVaZnRjRFZ0eHd6SUhuQWQzMUtaZGpjM0JZMW9mNUVyYWtQRDRuNmZ0Wko2R0dPaHREcUV4Vnc?oc=5"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "NRW: 100-Kilo-Wildschwein gestohlen!",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eFJTVHlMU2hsTWNTaG1hYWxUU2dxSXlRSmpibEdzYndlbmZDTmFTTUVoU2h5QXNjaERSLXJBZVRQN0J5QlpuYnVTeGlzaGo1Q2EwYnV4OHZ6VVNEYWE0?oc=5"
-  },
-  {
-   "date": "2026-11-11",
-   "title": "Meroder Wald: Verdacht auf Jagdwilderei - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42OW1EN0Z3dlNkTTU1TzZzaFc3amRJX185OE5MdDNzdFk5NlFlS2pvaXNoVDV4ckpYM0J1M2o4NXdZUGFuaTU0TWltWG44SWNjajJMdnpyWkZQbGJZTWFmNmg2RzE?oc=5"
-  },
-  {
-   "date": "2026-11-11",
-   "title": "Meroder Wald: Verdacht auf Jagdwilderei",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42OW1EN0Z3dlNkTTU1TzZzaFc3amRJX185OE5MdDNzdFk5NlFlS2pvaXNoVDV4ckpYM0J1M2o4NXdZUGFuaTU0TWltWG44SWNjajJMdnpyWkZQbGJZTWFmNmg2RzE?oc=5"
-  },
-  {
-   "date": "2026-11-10",
-   "title": "Jagd- und Schonzeiten - DJZ",
-   "tag": "Service",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
   }
  ]
 };
