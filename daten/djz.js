@@ -1,7 +1,19 @@
 window.DJZ = {
- "stand": "2026-12-08T06:30",
+ "stand": "2026-12-10T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-09",
+   "title": "Adventskalender 2026 Tür 10 – Gewinnen Sie heute ein Loden Cape! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kakZsSHhjOTVEczk0YWFwcDFSUHUwTHA1bGdDWkx2dlI5bUlvT3pBNXhlUkZFQm0tN3NEQmpsQWM5Si1Ud3M4MWNIODB2MVNpaWVNQVk3eDgtTmZYSkJPLTJLSEFKWTVhcVhZZEpR?oc=5"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Adventskalender 2026 Tür 9 – Gewinnen Sie heute das Buch \"Jagdliche Messer\"! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82Vm1obHN5eS1Qd0c2dXhCczc0RWhyMmtoVFVIVXVGMWN4a0NVNnExZ0M4NGdQcDdrMDhSYS1HTzdqa2dvdjl4Si1VTVE2dXFOaU9yYTZlMmVFZ25lRWpyTzl0QmtnMWxfVTRn?oc=5"
+  },
   {
    "date": "2026-12-07",
    "title": "40 Jahre JAGEN UND FISCHEN: Jubiläumsmesse im Januar 2027 - DJZ",
@@ -57,6 +69,12 @@ window.DJZ = {
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LY1lKbWN3RU5XZDhrZFg4eGVmV1ZtRk9UWDZCajA3QnlzQVVWZ2VCNFB6UDl5bjFNT3IxdEZHeS02aWIzSS1ROU50SlVCSTFfNXpkT096S1JBOE0?oc=5"
   },
   {
+   "date": "2026-12-03",
+   "title": "Brandenburg setzt Wolfsmanagementplan vorerst aus - DJZ",
+   "tag": "Wolf",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrNDlZMFRZZEluZld0QWtWcVVMcUdxdkkzdkhQcmEtNDcxbUZqN0hfWWcyUUdsSnFRY1Zyd0RfNm1XUFFJWGhuOWFBQ3l6VGxSam1yVlVXQVZOQ1NCMHhwS3BiWFdiUFY0bW9TLTQyc1RDZkE?oc=5"
+  },
+  {
    "date": "2026-12-02",
    "title": "Adventskalender 2026 Tür 3 – Gewinnen Sie heute ein original Rottumtaler Mauspfeifchen!",
    "tag": "Gewinnspiel",
@@ -73,6 +91,12 @@ window.DJZ = {
    "title": "Adventskalender 2026 Tür 2 – Gewinnen Sie heute ein Tactical Flinten-Futteral von Bulldog Cases zu gewinnen!",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaWpnTmt2ZUFOZ2NseURwS0V1TUN1Vy1NNXQ1ZUlObm5DWnFBTFBCSkk5M0RsZmRJM2lNbGwxV0FFLWNLWXFwT0RmekRuRDBSOXJZUUx1WndyeHNpdTNlUDJUWDllUHhvMzkxMHlR?oc=5"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Jagd- und Schonzeiten - DJZ",
+   "tag": "Service",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
   },
   {
    "date": "2026-11-30",
@@ -141,46 +165,22 @@ window.DJZ = {
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84ZUZsd0liYU9GT1ctVHVVR1dWcDNYbTgzNG5RLVg0RWtmN1VjUEZfVDVIRmYyUTV6dmQ0MlF3R3dJR1Jxemc?oc=5"
   },
   {
-   "date": "2026-11-23",
-   "title": "Black-Waidday-Woche im Pareyshop",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pdU5uMGR6bmlTNE05RWwtTE85TnNBa2wycjhyNmZqSnFZT2FGRmpHcWkyX2VmRmhPYVM3TDhBZVZ1ZGUtV0FnT3dmMFMtMTZDbloxOGRndC1qQXFt?oc=5"
+   "date": "2026-11-24",
+   "title": "Klavinius-Weihnachts-Gewinnspiel 2026 - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oN3ZJT1kxd2RUTE5FSWlHa1NURllwNGJsM2J2Zy1pQXlBTjhiRGo5bm10dkZSbVUwR2xJNlFxMU9TalZZVk95cHQ1MFFSbjNWLW54NEVWYkY4R1JWZ1FFVUVmOA?oc=5"
   },
   {
-   "date": "2026-11-23",
-   "title": "Jagdhund bei Drückjagd erschossen – Polizei ermittelt",
+   "date": "2026-11-24",
+   "title": "Sonnen- und Mondzeiten - DJZ",
+   "tag": "Service",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFA2aTJzbnRZNVJYZUJFUmtQdHdkcldMZTRkYkEyZW84YVNOOWFKZjBiVFY2dVRSVEkwMGlVV215Zw?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Wildschwein auf Stadttour: Polizei und Feuerwehr rücken an - DJZ",
    "tag": "Recht",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFV1c3Ylg0MloxX21OX3lJSG9pWkJUYWdDQ3plNE9UenNYajlpd09Bdy1OZjVaSy0tbjl0VHZIQm94S1N5RVY5Y05LaWZ6cHdLbVVYbDgzbmVHclNFTlFlM0k5RkhWUV9hek4takNYT29yV0EtTTRF?oc=5"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Noblex: jetzt 1000€ gespart bis zum 30.11.2026!",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZG1fLXcyZUhKUkx2akEzNUZkMXp5SU5CZmkyMkozY3hBQ0NIN1hiODNGUXVyV2hLXzE3aE12dTZMeXJybGtPZkx4ODhCZ3Y0dnFxejdfNHhQRThiNGUxNG5QZDF2VjZsSWY4VnR2VVgwc2hDVUdOZHdsUi02UEN5S213NA?oc=5"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "Jagdtragödie in Italien: Geschoss traf Neffen",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15WG10NG9kZk9hZGtYSDkzdksxV1p4WENlQ2E2bWpzYldxYkM4YU5Oa3U2OVUwSFpWQ0E1Uk9meDRqZC1GS251akJTemY4RUE3TEo2Tkl4Sy1odklGS0JyUTIwaXo3bWpOaXNUcXpB?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "title": "BW: Wildschwein nach Wildunfall gestohlen – Polizei sucht Zeugen",
-   "tag": "Recht",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2F0bTA1VUtXcDZkb3AtaDJoYzQ1SXk0OWEzeU56M0JVSGlpTUlrOS1fZzBxcnk0TVVfMll2MmpUR3FkMHNfd3MwYktxd3VjMzhZZFItTlVENEswd19FWXJWcmR3amFPdUV4Vk9qdl96cDMtU3ZaMzJZSkRiYjlneDMtUQ?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Tirol: Junge Gams gewildert – Täter nimmt Haupt und Blatt mit",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTUtbTRQanJQQURrSVlhSGM2QllIZVprMjF2SHN5Q0RqMWxYRG83Qk9iSG80ZjlOamp6X1daM3FSd19IYzA4T3puUEdyRDN4Z3ZKSUVZbk1nNmlCTEpqU0NTb0RqbDhrZlc3LTZ5YmROYkdCaUdLYjNrUUwyVFhnOQ?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "Zivilcouragepreis für vier Jäger nach erfolgreicher Fahndung",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkZtaWg5bU1SNWktNVhXbEJyMWEyMGVoeFRrc21QTElaYUdzNlg2SjAtZEI2Zko3dEU2M0U2MmZNOWZEaklsVHc5WGItVHBZTjVjNGVjSWppbFBZRmRFTjFGWi0zRFRqc2hHNTl2MWdsU01VV2pLZmVXQzlEdU92T1ZlM3I?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkN3N0eXRwdExaQzF2VlRoeVZZT2VFcFZOX0ZtcGhwa1BxWjFVc0E0Q25QYk83ajF2NVpISHBmeHpLMEJaX1haSWx6bTJ6eVctSmFRT1I3WnJkazN5cV9UM2J0YmpLUGl1VmxmWlRBLTFrc0M2Q1Nrb0ltR1R2SWM?oc=5"
   }
  ]
 };
