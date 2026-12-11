@@ -1,7 +1,31 @@
 window.DJZ = {
- "stand": "2026-12-10T06:30",
+ "stand": "2026-12-11T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-10",
+   "title": "Schießkinos in Deutschland",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03NHFPYTAycjFSV3JCUkVGam1SaEtZV0N3V1F6TXp2QXFiLXJhdFAwejVvbm5VVGxwWk1lOFdRN1oyMzlSLTdBYg?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Österreich: Jäger stürzt mit Auto 30 Meter in die Tiefe – Hund eingeschlossen",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzEyV0NzOWNEWHFOVkl6UU5VSFl2RGNienlBUFotZDZXdTV4ekRmLWt0U25CdDVnM1IxTGdaeG5xUl92YmlJV1NOMHQ5R3NRbG1qT2tRa1VmLUNRZWpBWDlQV05IajNGNjJ6bHFROUNvMjRoYnl0U2V6cTZzSHlGdVRtY3FhWVVvYk54TUEzYXd0N0VzTmExMg?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Adventskalender 2026 Tür 11 – Gewinnen Sie heute ein original Dentler-Set!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iSm1KbVY3cmlkZHR5dG96cDY2YUthb3k1S19GQndqNFpUTjJDQ1RxZ3dsb3lpbjVkekJOQnBURDZNZ2FldnpBTHdOUkxkN3BVREdZS2hidExVeUhLRUhF?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Treibjagd in Rossatz: Hund verliert rechte Vorderpfote",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16NkVEQWFjT3ozRUpadHd5TnRWOEVZU3EwTU9GYXFLZG91dUFJUk85djRPUEI2X1dOZzA4bUl4WmhRbTRURWRKdHNYdkZOcklLWW9CVnoycUhUNW41MlFEOVRKbm1VSk9Ra2RtSjY2SXRPaDB2c1NtQQ?oc=5"
+  },
   {
    "date": "2026-12-09",
    "title": "Adventskalender 2026 Tür 10 – Gewinnen Sie heute ein Loden Cape! - DJZ",
@@ -9,10 +33,16 @@ window.DJZ = {
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kakZsSHhjOTVEczk0YWFwcDFSUHUwTHA1bGdDWkx2dlI5bUlvT3pBNXhlUkZFQm0tN3NEQmpsQWM5Si1Ud3M4MWNIODB2MVNpaWVNQVk3eDgtTmZYSkJPLTJLSEFKWTVhcVhZZEpR?oc=5"
   },
   {
+   "date": "2026-12-09",
+   "title": "Fuchsbejagung - DJZ",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE12REFtdWJDTXJjakU4dllzd0ZOeE5zdmFRVXZQclR1VGJRNkxCdDkyMWVTc2FDNVB5a0Q2dnRzbkVXUVE?oc=5"
+  },
+  {
    "date": "2026-12-08",
    "title": "Adventskalender 2026 Tür 9 – Gewinnen Sie heute das Buch \"Jagdliche Messer\"! - DJZ",
    "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82Vm1obHN5eS1Qd0c2dXhCczc0RWhyMmtoVFVIVXVGMWN4a0NVNnExZ0M4NGdQcDdrMDhSYS1HTzdqa2dvdjl4Si1VTVE2dXFOaU9yYTZlMmVFZ25lRWpyTzl0QmtnMWxfVTRn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzS1dWSzZyamE5TWVGRVhfdEo4U3Z2Z2VxZnNFdV9oTERIOWZ6ZGdXZTBabXNSZ3FmTmdSV0l5cFAtWXctbkZ6NzNBYW5KcDZwdHZidk9YRmRyNkJOWm0xa1BBMA?oc=5"
   },
   {
    "date": "2026-12-07",
@@ -23,6 +53,18 @@ window.DJZ = {
   {
    "date": "2026-12-07",
    "title": "Adventskalender 2026 Tür 8 – Gewinnen Sie heute ein exklusives Geschenk-Set von Birkenhof! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSE5zTmMwMWNIX01TY1pOYlpqQjRjcU9yUXE5TWtNQTVoaTBWd01DTjFWUHYzRFIwNGZGY2xfV2hjX2Q5ZmdHZkRCTEdlYzd0STl3bkxkQzVfenFQZm9WVw?oc=5"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "40 Jahre JAGEN UND FISCHEN: Jubiläumsmesse im Januar 2027",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84QTlkMTA1VnFzcUdtN05ScEt5S2FVa2pBcjI3X2xKcW15TUR1Y0ZEVzl1ZjZvMWhNQndYdl93eDlHbnExcVBSNmtpUDZEdHdSZ2hkajFoZVdFT2pIUDV6QlJkMGkxVlFkeU02T2Z0bVNzclBLd2FEMi1qbFdBZw?oc=5"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Adventskalender 2026 Tür 8 – Gewinnen Sie heute ein exklusives Geschenk-Set von Birkenhof!",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSE5zTmMwMWNIX01TY1pOYlpqQjRjcU9yUXE5TWtNQTVoaTBWd01DTjFWUHYzRFIwNGZGY2xfV2hjX2Q5ZmdHZkRCTEdlYzd0STl3bkxkQzVfenFQZm9WVw?oc=5"
   },
@@ -139,48 +181,6 @@ window.DJZ = {
    "title": "DJZ-Heftvorschau 12/2026",
    "tag": "Heft",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DRkFaN0hnVVVpX2lCSk45SUxMeHk2UC1YcHhfZGlsbzFmR2hCWno5SUdWNm1CSDljUmxGNnd2Q1NLeUxtZHNFT0J6Yk91clJsSXc?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Sonnen- und Mondzeiten",
-   "tag": "Service",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFA2aTJzbnRZNVJYZUJFUmtQdHdkcldMZTRkYkEyZW84YVNOOWFKZjBiVFY2dVRSVEkwMGlVV215Zw?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Wildschwein auf Stadttour: Polizei und Feuerwehr rücken an",
-   "tag": "Recht",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkN3N0eXRwdExaQzF2VlRoeVZZT2VFcFZOX0ZtcGhwa1BxWjFVc0E0Q25QYk83ajF2NVpISHBmeHpLMEJaX1haSWx6bTJ6eVctSmFRT1I3WnJkazN5cV9UM2J0YmpLUGl1VmxmWlRBLTFrc0M2Q1Nrb0ltR1R2SWM?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "DJZ Adventskalender",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84ZUZsd0liYU9GT1ctVHVVR1dWcDNYbTgzNG5RLVg0RWtmN1VjUEZfVDVIRmYyUTV6dmQ0MlF3R3dJR1Jxemc?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Adventskalender - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84ZUZsd0liYU9GT1ctVHVVR1dWcDNYbTgzNG5RLVg0RWtmN1VjUEZfVDVIRmYyUTV6dmQ0MlF3R3dJR1Jxemc?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Klavinius-Weihnachts-Gewinnspiel 2026 - DJZ",
-   "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oN3ZJT1kxd2RUTE5FSWlHa1NURllwNGJsM2J2Zy1pQXlBTjhiRGo5bm10dkZSbVUwR2xJNlFxMU9TalZZVk95cHQ1MFFSbjNWLW54NEVWYkY4R1JWZ1FFVUVmOA?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Sonnen- und Mondzeiten - DJZ",
-   "tag": "Service",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFA2aTJzbnRZNVJYZUJFUmtQdHdkcldMZTRkYkEyZW84YVNOOWFKZjBiVFY2dVRSVEkwMGlVV215Zw?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Wildschwein auf Stadttour: Polizei und Feuerwehr rücken an - DJZ",
-   "tag": "Recht",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkN3N0eXRwdExaQzF2VlRoeVZZT2VFcFZOX0ZtcGhwa1BxWjFVc0E0Q25QYk83ajF2NVpISHBmeHpLMEJaX1haSWx6bTJ6eVctSmFRT1I3WnJkazN5cV9UM2J0YmpLUGl1VmxmWlRBLTFrc0M2Q1Nrb0ltR1R2SWM?oc=5"
   }
  ]
 };
