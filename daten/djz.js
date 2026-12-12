@@ -1,7 +1,13 @@
 window.DJZ = {
- "stand": "2026-12-11T06:30",
+ "stand": "2026-12-12T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-11",
+   "title": "Adventskalender 2026 Tür 12 – Gewinnen Sie heute ein hochwertiges NOBLEX Fernglas NF 8×56 advanced!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENnAzUnRjb3NseURvTFI5MjVlYlhCT0NwejM3dkh0YlN4SzNnZXFqSTh0T0RXRkdkeDNXVGhNN1dwYm10TW54b3Jya2U5bnJtT0tSakdGVWYzVE9sV2c?oc=5"
+  },
   {
    "date": "2026-12-10",
    "title": "Schießkinos in Deutschland",
@@ -175,12 +181,6 @@ window.DJZ = {
    "title": "Klavinius-Weihnachts-Gewinnspiel 2026",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oN3ZJT1kxd2RUTE5FSWlHa1NURllwNGJsM2J2Zy1pQXlBTjhiRGo5bm10dkZSbVUwR2xJNlFxMU9TalZZVk95cHQ1MFFSbjNWLW54NEVWYkY4R1JWZ1FFVUVmOA?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "DJZ-Heftvorschau 12/2026",
-   "tag": "Heft",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DRkFaN0hnVVVpX2lCSk45SUxMeHk2UC1YcHhfZGlsbzFmR2hCWno5SUdWNm1CSDljUmxGNnd2Q1NLeUxtZHNFT0J6Yk91clJsSXc?oc=5"
   }
  ]
 };
