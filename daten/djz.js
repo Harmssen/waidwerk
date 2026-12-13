@@ -1,10 +1,22 @@
 window.DJZ = {
- "stand": "2026-12-12T06:30",
+ "stand": "2026-12-13T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
   {
+   "date": "2026-12-12",
+   "title": "Adventskalender 2026 Tür 13 – Gewinnen Sie heute ein Paar des beliebten Galway Outdoor-Stiefels von Dubarry of Ireland! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdElvRnJhdjluMF9rU0RTX1E3dFBESnNXRnJ3Rm9zRnpndjlUX281T3lpT2IwemFqejFCM0prWHZCUWc0bEZFMnd4VTFRSlBsYm9BYVFwSTh2LUxJVGhz?oc=5"
+  },
+  {
    "date": "2026-12-11",
    "title": "Adventskalender 2026 Tür 12 – Gewinnen Sie heute ein hochwertiges NOBLEX Fernglas NF 8×56 advanced!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENnAzUnRjb3NseURvTFI5MjVlYlhCT0NwejM3dkh0YlN4SzNnZXFqSTh0T0RXRkdkeDNXVGhNN1dwYm10TW54b3Jya2U5bnJtT0tSakdGVWYzVE9sV2c?oc=5"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Adventskalender 2026 Tür 12 – Gewinnen Sie heute ein hochwertiges NOBLEX Fernglas NF 8×56 advanced! - DJZ",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENnAzUnRjb3NseURvTFI5MjVlYlhCT0NwejM3dkh0YlN4SzNnZXFqSTh0T0RXRkdkeDNXVGhNN1dwYm10TW54b3Jya2U5bnJtT0tSakdGVWYzVE9sV2c?oc=5"
   },
@@ -29,6 +41,30 @@ window.DJZ = {
   {
    "date": "2026-12-10",
    "title": "Treibjagd in Rossatz: Hund verliert rechte Vorderpfote",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16NkVEQWFjT3ozRUpadHd5TnRWOEVZU3EwTU9GYXFLZG91dUFJUk85djRPUEI2X1dOZzA4bUl4WmhRbTRURWRKdHNYdkZOcklLWW9CVnoycUhUNW41MlFEOVRKbm1VSk9Ra2RtSjY2SXRPaDB2c1NtQQ?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Schießkinos in Deutschland - DJZ",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03NHFPYTAycjFSV3JCUkVGam1SaEtZV0N3V1F6TXp2QXFiLXJhdFAwejVvbm5VVGxwWk1lOFdRN1oyMzlSLTdBYg?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Österreich: Jäger stürzt mit Auto 30 Meter in die Tiefe – Hund eingeschlossen - DJZ",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzEyV0NzOWNEWHFOVkl6UU5VSFl2RGNienlBUFotZDZXdTV4ekRmLWt0U25CdDVnM1IxTGdaeG5xUl92YmlJV1NOMHQ5R3NRbG1qT2tRa1VmLUNRZWpBWDlQV05IajNGNjJ6bHFROUNvMjRoYnl0U2V6cTZzSHlGdVRtY3FhWVVvYk54TUEzYXd0N0VzTmExMg?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Adventskalender 2026 Tür 11 – Gewinnen Sie heute ein original Dentler-Set! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iSm1KbVY3cmlkZHR5dG96cDY2YUthb3k1S19GQndqNFpUTjJDQ1RxZ3dsb3lpbjVkekJOQnBURDZNZ2FldnpBTHdOUkxkN3BVREdZS2hidExVeUhLRUhF?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Treibjagd in Rossatz: Hund verliert rechte Vorderpfote - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16NkVEQWFjT3ozRUpadHd5TnRWOEVZU3EwTU9GYXFLZG91dUFJUk85djRPUEI2X1dOZzA4bUl4WmhRbTRURWRKdHNYdkZOcklLWW9CVnoycUhUNW41MlFEOVRKbm1VSk9Ra2RtSjY2SXRPaDB2c1NtQQ?oc=5"
   },
@@ -145,42 +181,6 @@ window.DJZ = {
    "title": "Jagd- und Schonzeiten - DJZ",
    "tag": "Service",
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "BW: Drückjagdstand bei Rheinau gestohlen",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5odGkxVzF4bXFsbGlhblF3eFRJelJsY1FtNVJabGhzcHNyUFNpZWFtQ19Kai1kNXNqTlFITHVjVk9sUjQ2b1lobjVBdDk4blJBcFk0UFJKc3lPZ0VXRVFPM3VHRkdnMXc?oc=5"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "RWS Adventskalender 2026 – 24 Tage. 24 Chancen. Jede Menge Highlights.",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3R1bTlrZ0dRRkZjdE5NeXNOTkpEal9yRmVDUjN1VWpRWGg3ekVFX2U5WjJkQzZOTkROR0lJM1VGYll5cFN4d01rVGxnUGhHaVN4ZllxcTlraGthX1dXMkpYZDRjZWRfdEVvanc5Q2NGb1lkZV9XSVRBZ2JLZUk3dVExdFAzZkc4?oc=5"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Adventskalender 2026 Tür 1 – Gewinnen Sie heute ein RWS Merchpaket!",
-   "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVems5SU5WNmVZOTRLalgwM2hFT1lwcmFQVVBHeTRDVXVKTi1RNURqMk9OWjVsdGRaN25pX3lEaFpvajdJbzU4Vl9xLWZnOWVPakxLaGtJSTM?oc=5"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "RWS Adventskalender 2026 – 24 Tage. 24 Chancen. Jede Menge Highlights. - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3R1bTlrZ0dRRkZjdE5NeXNOTkpEal9yRmVDUjN1VWpRWGg3ekVFX2U5WjJkQzZOTkROR0lJM1VGYll5cFN4d01rVGxnUGhHaVN4ZllxcTlraGthX1dXMkpYZDRjZWRfdEVvanc5Q2NGb1lkZV9XSVRBZ2JLZUk3dVExdFAzZkc4?oc=5"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Schweiz: Wolf illegal als Hund eingeführt und im Garten gehalten",
-   "tag": "Wolf",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXVsd0JVSG5vVExFaGlhNDBRSUQtd29UTkhlVFNaajVwbVVBOUVhR2pEeGN3YTVDa3JUb1lYV3dOVGREZUR1SFY5dVRFcmYwRWVNdG9LZTFiZllEOHB4LU1hb3VicWRmenpfcGV1RWozX1lySGVIb0JsS19VVVJ2dzZTR2xnWlE?oc=5"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Klavinius-Weihnachts-Gewinnspiel 2026",
-   "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oN3ZJT1kxd2RUTE5FSWlHa1NURllwNGJsM2J2Zy1pQXlBTjhiRGo5bm10dkZSbVUwR2xJNlFxMU9TalZZVk95cHQ1MFFSbjNWLW54NEVWYkY4R1JWZ1FFVUVmOA?oc=5"
   }
  ]
 };
