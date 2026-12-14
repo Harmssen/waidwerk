@@ -1,7 +1,13 @@
 window.DJZ = {
- "stand": "2026-12-13T06:30",
+ "stand": "2026-12-14T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-13",
+   "title": "Adventskalender 2026 Tür 14 – Gewinnen Sie heute ein original Puma Gekrösemesser! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOSDdyS21rVmQzNFVrS3hMaVZjVDVKTFZuQlFMdHVSRC1LVE1DYklGZjBmMVR5bXhOSk9Vam5WLXhPMThLZl80WVNuMUpFd29tdlQxTUZaV0NXa296?oc=5"
+  },
   {
    "date": "2026-12-12",
    "title": "Adventskalender 2026 Tür 13 – Gewinnen Sie heute ein Paar des beliebten Galway Outdoor-Stiefels von Dubarry of Ireland! - DJZ",
@@ -175,12 +181,6 @@ window.DJZ = {
    "title": "Adventskalender 2026 Tür 2 – Gewinnen Sie heute ein Tactical Flinten-Futteral von Bulldog Cases zu gewinnen!",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaWpnTmt2ZUFOZ2NseURwS0V1TUN1Vy1NNXQ1ZUlObm5DWnFBTFBCSkk5M0RsZmRJM2lNbGwxV0FFLWNLWXFwT0RmekRuRDBSOXJZUUx1WndyeHNpdTNlUDJUWDllUHhvMzkxMHlR?oc=5"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Jagd- und Schonzeiten - DJZ",
-   "tag": "Service",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
   }
  ]
 };
