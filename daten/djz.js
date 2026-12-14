@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-14T06:30",
+ "stand": "2026-12-14T16:31",
  "quelle": "https://www.djz.de/",
  "meldungen": [
   {
@@ -9,8 +9,20 @@ window.DJZ = {
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOSDdyS21rVmQzNFVrS3hMaVZjVDVKTFZuQlFMdHVSRC1LVE1DYklGZjBmMVR5bXhOSk9Vam5WLXhPMThLZl80WVNuMUpFd29tdlQxTUZaV0NXa296?oc=5"
   },
   {
+   "date": "2026-12-13",
+   "title": "Adventskalender 2026 Tür 14 – Gewinnen Sie heute ein original Puma Gekrösemesser!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOSDdyS21rVmQzNFVrS3hMaVZjVDVKTFZuQlFMdHVSRC1LVE1DYklGZjBmMVR5bXhOSk9Vam5WLXhPMThLZl80WVNuMUpFd29tdlQxTUZaV0NXa296?oc=5"
+  },
+  {
    "date": "2026-12-12",
    "title": "Adventskalender 2026 Tür 13 – Gewinnen Sie heute ein Paar des beliebten Galway Outdoor-Stiefels von Dubarry of Ireland! - DJZ",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdElvRnJhdjluMF9rU0RTX1E3dFBESnNXRnJ3Rm9zRnpndjlUX281T3lpT2IwemFqejFCM0prWHZCUWc0bEZFMnd4VTFRSlBsYm9BYVFwSTh2LUxJVGhz?oc=5"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Adventskalender 2026 Tür 13 – Gewinnen Sie heute ein Paar des beliebten Galway Outdoor-Stiefels von Dubarry of Ireland!",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdElvRnJhdjluMF9rU0RTX1E3dFBESnNXRnJ3Rm9zRnpndjlUX281T3lpT2IwemFqejFCM0prWHZCUWc0bEZFMnd4VTFRSlBsYm9BYVFwSTh2LUxJVGhz?oc=5"
   },
@@ -85,6 +97,12 @@ window.DJZ = {
    "title": "Fuchsbejagung - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE12REFtdWJDTXJjakU4dllzd0ZOeE5zdmFRVXZQclR1VGJRNkxCdDkyMWVTc2FDNVB5a0Q2dnRzbkVXUVE?oc=5"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Deutsche Jagdzeitung",
+   "tag": "Jagd",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENnAzUnRjb3NseURvTFI5MjVlYlhCT0NwejM3dkh0YlN4SzNnZXFqSTh0T0RXRkdkeDNXVGhNN1dwYm10TW54b3Jya2U5bnJtT0tSakdGVWYzVE9sV2c?oc=5"
   },
   {
    "date": "2026-12-08",
@@ -163,24 +181,6 @@ window.DJZ = {
    "title": "Brandenburg setzt Wolfsmanagementplan vorerst aus - DJZ",
    "tag": "Wolf",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrNDlZMFRZZEluZld0QWtWcVVMcUdxdkkzdkhQcmEtNDcxbUZqN0hfWWcyUUdsSnFRY1Zyd0RfNm1XUFFJWGhuOWFBQ3l6VGxSam1yVlVXQVZOQ1NCMHhwS3BiWFdiUFY0bW9TLTQyc1RDZkE?oc=5"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Adventskalender 2026 Tür 3 – Gewinnen Sie heute ein original Rottumtaler Mauspfeifchen!",
-   "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92OVlXcEhkUHFlODc2Ujg1SDVkY3o3NmFXZ1NxcUlXaVdVRlJTOEtobF9lMTU2dW9mSXJVSmt1elIybVBiNEFHNFc5V3F4QTNfSGhOci1aT2wwcWc?oc=5"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Jagd- und Schonzeiten",
-   "tag": "Service",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB6ZVhLX1JobEstVGd5UXFqcG9lVVBkV1h5YXpMTWhvdzVHb3FtQU9XOEpPbU5VM2NUb2JoMVJSZWY?oc=5"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Adventskalender 2026 Tür 2 – Gewinnen Sie heute ein Tactical Flinten-Futteral von Bulldog Cases zu gewinnen!",
-   "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaWpnTmt2ZUFOZ2NseURwS0V1TUN1Vy1NNXQ1ZUlObm5DWnFBTFBCSkk5M0RsZmRJM2lNbGwxV0FFLWNLWXFwT0RmekRuRDBSOXJZUUx1WndyeHNpdTNlUDJUWDllUHhvMzkxMHlR?oc=5"
   }
  ]
 };

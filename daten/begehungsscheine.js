@@ -1,6 +1,24 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-14T06:32",
+ "stand": "2026-12-14T16:32",
  "angebote": [
+  {
+   "titel": "jagdgelegenheit Jungjäger",
+   "art": "Mitjäger gesucht",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "19246 Zarrentin",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Privat",
+   "quelle": "kleinanzeigen.de",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/jagdgelegenheit-jungjaeger/3592658217-242-807",
+   "datum": "2026-12-07",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Suche ( Jungjäger.in)zur Unterstützung in meinem Revier Nähe Brahlsdorf.",
+   "zuerst_gesehen": "2026-12-14",
+   "zuletzt_gesehen": "2026-12-14"
+  },
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
    "art": "Drückjagd",
@@ -42,7 +60,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "",
    "beschreibung": "Die Forstamtsseite ist online. Sie reicht von Jagderlaubnisscheinen bis zur Jagdpacht. Anfragen laufen über das Forstamt.",
    "zuerst_gesehen": "2026-12-13",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Landesforst MV: Jagdbeteiligung – Jahres- und befristete Jagderlaubnisscheine, Gesellschaftsjagden, Einzelabschüsse",
@@ -50,7 +68,7 @@ window.BEGEHUNGSSCHEINE = {
    "region": "Mecklenburg-Vorpommern (West)",
    "ort": "Verwaltungsjagdbezirke der Landesforst MV (Forstämter)",
    "entgelt": "entgeltlich",
-   "preis": "Jahresschein ab 600 € (Kat. A) bzw. ab 800 € (Kat. B); befristet 150 € bzw. 250 ",
+   "preis": "Jahresschein ab 600 € (Kat. A) bzw. ab 800 € (Kat. B); befristet 150 € bzw. 250",
    "wildarten": [
     "Rehwild",
     "Schwarzwild",
@@ -68,7 +86,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Die Seite nennt keine Wildbretpreise. Im Standgeld ist der Erlegungsaufwand für freigegebenes weibliches Wild und männliches Wild der AK 0 und 1 sowie Raubwild enthalten. Verwendet werden darf nur ble",
    "beschreibung": "Jahresjagderlaubnisscheine für Pirschbezirke, befristete Scheine für einen Tag bis mehrere Wochen und Teilnahme an Gesellschaftsjagden. Der formlose Antrag geht an das jeweilige Forstamt. Für Rot- und Damwild der AK 3/4 gibt es Einzelabschüsse mit Zulassungsentgelt von 1.500 € zzgl. USt. Ein Schießnachweis ist Pflicht.",
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Klosterforsten: Jagderlaubnisscheine, Kurzjagd, Einzeljagd, Drückjagd-Teilnahme",
@@ -90,7 +108,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Die Seite sagt nur, dass Wildfleisch in den Herkunftsregionen vermarktet wird. Eine Regel für Jagdgäste nennt sie nicht.",
    "beschreibung": "Jagderlaubnisscheine für festgelegte Bezirke gelten für ein Jagdjahr (1. April bis 31. März). Dazu kommen Kurzjagderlaubnis für den Ansitz und Einzeljagd auf Trophäenträger. Zu den Drückjagden sind Hundeführer mit geprüften Jagdhunden und Nachsuchengespanne zugelassen. Regionale Jäger werden bevorzugt.",
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Forstamt Oerrel: Gemeinschaftsjagden und Jagderlaubnisscheine",
@@ -112,7 +130,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "",
    "beschreibung": "Die Forstamtsseite ist online. Anfragen laufen über das Forstamt.",
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Forstamt Fuhrberg: Jagderlaubnisscheine und Gemeinschaftsjagden",
@@ -133,7 +151,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "",
    "beschreibung": "Die Forstamtsseite ist online. Anfragen laufen über das Forstamt.",
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "SHLF: Jagdbeteiligung und Preisliste für Jagdgäste in den Betriebsjagdbezirken",
@@ -171,7 +189,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Die Seite sagt nur: „Wildbret kann übernommen werden“. Konditionen und Preis fehlen.",
    "beschreibung": "Die Seite eines Ferienhauses nennt Jagdmöglichkeiten auf den umliegenden Flächen des rund 3.000 ha großen Waldgebiets Kaarzer Holz, verwaltet durch den Bundesforst. Details dort.",
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -193,7 +211,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Laut Seite kann das Wildbret übernommen werden; ein Preis ist nicht genannt.",
    "beschreibung": "Einzeljagd und Drückjagden in den Flächen um das Kaarzer Holz über einen Jagdvertrag nach aktueller Entgeltliste.",
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-12"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "SHLF-Preisliste: Jagderlaubnisscheine, Kurzjagd, Standgeld bei Bewegungsjagden",
@@ -216,7 +234,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Das PDF ist abrufbar. Ich konnte es hier nicht auslesen und habe die Wildbretregel nicht geprüft.",
    "beschreibung": "Preisliste (PDF) für Jagderlaubnisscheine, Kurzjagd und Standgeld bei Bewegungsjagden.",
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Jagdmöglichkeit im Hochwildrevier Heidekreis (ca. 600 ha, Fallingbostel)",
@@ -234,7 +252,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "",
    "beschreibung": "Feld-Wald-Revier mit Kühlmöglichkeit, rund 30 Minuten von Hamburg. Gesucht wird ein waidgerechter Jäger. Bewerbung ausführlich über das Inserat.",
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Landesforst MV: Einzelabschüsse Rot-/Damhirsch (AK 3/4) und Muffelwild",
@@ -279,7 +297,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Die Seite nennt keine Wildbretpreise. Pflicht sind bleifreie Büchsenmunition, der Status als kundige Person und ein Schießübungsnachweis.",
    "beschreibung": "Bewegungsjagden im Winterhalbjahr und Jagderlaubnisscheine mit Laufzeiten von drei Tagen bis zu drei Jahren. Etwa 75 % der Strecke werden laut Seite von Mitjägern erlegt. Die Anfrage geht an das Forstamt vor Ort.",
    "zuerst_gesehen": "2026-11-09",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Forstamt Karbow: Begehungsscheine, Einzel- und Gesellschaftsjagden",
@@ -338,7 +356,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Die Seite nennt keine Wildbretpreise. Im Standgeld ist der Erlegungsaufwand für freigegebenes Wild enthalten.",
    "beschreibung": "Gesellschaftsjagd mit freien Plätzen für Jagdgäste. Die Anmeldung läuft über das Forstamt, ein Rechtsanspruch besteht nicht. Die Seite selbst nennt diesen Termin nicht mehr eindeutig; er stammt aus der bisherigen Liste.",
    "zuerst_gesehen": "2026-10-29",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Forstamt Nossentiner Heide: Begehungsscheine, Einzel- und Gesellschaftsjagden",
@@ -535,7 +553,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Die Seite nennt keine Regel für Jagdgäste. Das Wildbret wird unter der Marke FeinWild vermarktet, die Preisliste habe ich nicht auswerten können.",
    "beschreibung": "Jagdbeteiligung in den Betriebsjagdbezirken, Preise laut Preisliste für Jagdgäste. Die Anfrage geht an die Landesforsten.",
    "zuerst_gesehen": "2026-10-09",
-   "zuletzt_gesehen": "2026-12-13"
+   "zuletzt_gesehen": "2026-12-14"
   },
   {
    "titel": "Hamburg: Bewerbung auf einen Jagderlaubnisschein (BUKEA)",
@@ -1006,69 +1024,49 @@ window.BEGEHUNGSSCHEINE = {
  ],
  "quellen": [
   {
-   "name": "wald-mv.de (Jagdbeteiligung, Verpachtung, 10 Forstämter)",
-   "url": "https://www.wald-mv.de/walderlebnis/jagd/Jagdbeteiligung/",
-   "ergebnis": "erreichbar, Preise nur auf der Jagdbeteiligungs-Seite; keine Drückjagd-Termine 2026/27, keine Wildbretpreise"
+   "name": "Bestand (bekannte Seiten erneut geprüft)",
+   "url": "",
+   "ergebnis": "46 von 48 Seiten weiter erreichbar; nicht mehr erreichbar: Zwei Begehungsscheine in knapp 300 ha Eigenjagd, K, Mitjäger für Hochwildrevier zwischen Ratzeburg und"
   },
   {
-   "name": "alteshaus-mv.de (Kaarzer Holz)",
-   "url": "https://www.alteshaus-mv.de/jagd",
-   "ergebnis": "erreichbar, keine Termine/Preise"
+   "name": "Waidscout (begehungsschein)",
+   "url": "https://waidscout.de/begehungsschein",
+   "ergebnis": "2 Angebote in den Regionen"
   },
   {
-   "name": "LJV MV Junge Jäger",
-   "url": "https://www.ljv-mecklenburg-vorpommern.de/Der-Verband/Regionale-Jagdverb%C3%A4nde-Arbeitsgruppen/Arbeitsgruppen/Junge-J%C3%A4ger/",
-   "ergebnis": "erreichbar, Lehrprinzen-Plattform"
+   "name": "Waidscout (jagdpacht)",
+   "url": "https://waidscout.de/jagdpacht",
+   "ergebnis": "2 Angebote in den Regionen"
   },
   {
-   "name": "Niedersächsische Landesforsten (Jagdangebote, Forstämter)",
-   "url": "https://www.landesforsten.de/bewirtschaften/jagd-und-wild/jagdangebote/",
-   "ergebnis": "erreichbar; Neuhaus-Termine abgelaufen; Wildbretpreise nur bei Neuenburg"
+   "name": "kleinanzeigen.de („begehungsschein“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/begehungsschein/k0",
+   "ergebnis": "0 Angebote in den Regionen"
   },
   {
-   "name": "Klosterkammer Klosterforsten",
-   "url": "https://www.klosterkammer.de/klosterforsten/wild-jagd/",
-   "ergebnis": "erreichbar; AGB-PDF nicht lesbar auswertbar"
+   "name": "kleinanzeigen.de („mitjaeger“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/mitjaeger/k0",
+   "ergebnis": "keine Anzeigen"
   },
   {
-   "name": "Bundesimmobilien (BImA)",
-   "url": "https://www.bundesimmobilien.de/11e0cc232675eab7",
-   "ergebnis": "erreichbar, keine Preise"
+   "name": "kleinanzeigen.de („jagdgelegenheit“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/jagdgelegenheit/k0",
+   "ergebnis": "1 Angebote in den Regionen"
   },
   {
-   "name": "Waidscout",
-   "url": "https://waidscout.de/begehungsschein/",
-   "ergebnis": "4 Inserate bestätigt (Heidekreis, Rotenburg, Uelzen, Bad Segeberg)"
+   "name": "kleinanzeigen.de („pirschbezirk“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/pirschbezirk/k0",
+   "ergebnis": "keine Anzeigen"
   },
   {
-   "name": "SHLF forst-sh.de",
-   "url": "https://www.forst-sh.de/werte/jagd-wild/",
-   "ergebnis": "erreichbar; Preisliste-PDF nicht lesbar auswertbar"
+   "name": "Google News (Regionen)",
+   "url": "https://news.google.com/rss/search?q=%28Begehungsschein%20OR%20Pirschbezirk%20OR%20Jagderlaubnis%20OR%20%22J%C3%A4ger%20gesucht%22%20OR%20Jagdbeteiligung%29%20%28Schleswig-Holstein%20OR%20Hamburg%20OR%20Niedersachsen%20OR%20Mecklenburg%29%20when%3A90d&hl=de&gl=DE&ceid=DE:de",
+   "ergebnis": "0 passende Meldungen"
   },
   {
    "name": "Deutsches Jagdportal",
    "url": "https://www.deutsches-jagdportal.de/",
-   "ergebnis": "1 Eintrag bestätigt (Rendsburg-Eckernförde); Segeberg-Seite HTTP 500"
-  },
-  {
-   "name": "kleinanzeigen.de",
-   "url": "https://www.kleinanzeigen.de/",
-   "ergebnis": "Mitjäger-Inserat Ratzeburg/Bad Oldesloe nicht mehr auffindbar, weggelassen"
-  },
-  {
-   "name": "Hamburg BUKEA",
-   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/agrarwirtschaft/jagd",
-   "ergebnis": "erreichbar, nur Informationsseite"
-  },
-  {
-   "name": "Kreis Herzogtum Lauenburg / KJS",
-   "url": "https://kjs-herzogtum-lauenburg.de/kreisjagerschaft/lehrrevier/",
-   "ergebnis": "erreichbar"
-  },
-  {
-   "name": "Allgemeine Websuche (SH, NI, MV)",
-   "url": "",
-   "ergebnis": "nichts Neues; Zeitschriften-Kleinanzeigen und Foren nicht gezielt durchsucht"
+   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 500)"
   }
  ]
 };
