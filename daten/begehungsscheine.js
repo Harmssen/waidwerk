@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-14T16:40",
+ "stand": "2026-12-14T16:47",
  "angebote": [
   {
    "titel": "jagdgelegenheit Jungjäger",
@@ -1026,7 +1026,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Bestand (bekannte Seiten erneut geprüft)",
    "url": "",
-   "ergebnis": "47 von 49 Seiten weiter erreichbar; nicht mehr erreichbar: Zwei Begehungsscheine in knapp 300 ha Eigenjagd, K, Mitjäger für Hochwildrevier zwischen Ratzeburg und"
+   "ergebnis": "46 von 49 Seiten weiter erreichbar; nicht mehr erreichbar: Zwei Begehungsscheine in knapp 300 ha Eigenjagd, K, Hamburg: Bewerbung auf einen Jagderlaubnisschein (, Mitjäger für Hochwildrevier zwischen Ratzeburg und"
   },
   {
    "name": "Waidscout (begehungsschein)",
@@ -1061,7 +1061,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Google News (Regionen)",
    "url": "https://news.google.com/rss/search?q=%28Begehungsschein%20OR%20Pirschbezirk%20OR%20Jagderlaubnis%20OR%20%22J%C3%A4ger%20gesucht%22%20OR%20Jagdbeteiligung%29%20%28Schleswig-Holstein%20OR%20Hamburg%20OR%20Niedersachsen%20OR%20Mecklenburg%29%20when%3A90d&hl=de&gl=DE&ceid=DE:de",
-   "ergebnis": "nicht abrufbar (HTTP 503)"
+   "ergebnis": "0 passende Meldungen"
   },
   {
    "name": "Deutsches Jagdportal",
