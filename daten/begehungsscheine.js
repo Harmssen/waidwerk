@@ -1,6 +1,24 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T13:49",
+ "stand": "2026-12-15T14:32",
  "angebote": [
+  {
+   "titel": "Jungjäger-Schießen 2026: Jetzt anmelden",
+   "art": "Jungjägerbörse",
+   "region": "Schleswig-Holstein",
+   "ort": "Schießstand Heede",
+   "entgelt": "entgeltlich",
+   "preis": "45,00 € pro Teilnehmer (inkl. Mittagessen)",
+   "wildarten": [],
+   "anbieter": "Landesjagdverband Schleswig-Holstein e.V.",
+   "quelle": "ljv-sh.de",
+   "url": "https://ljv-sh.de/jungjaeger-schiessen-2026-jetzt-anmelden/",
+   "datum": "2026-05-27",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Der Landesjagdverband Schleswig-Holstein lädt Jungjäger:innen am 22. August 2026 zu einem Schießtraining mit jagdnahen Parcours und Preisen ein. Teilnahme nur mit gültigem Jahresjagdschein und LJV-Mitgliedsausweis.",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
    "art": "Einzelabschuss",
@@ -1095,7 +1113,17 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Websuche (Brave)",
    "url": "",
-   "ergebnis": "nur mit lokaler KI – in diesem Lauf übersprungen (Kontingent geschont)"
+   "ergebnis": "20 Abfragen (Jagdgelegenheit vergeben, Einzelabschuss Jagdgast, Drückjagd Jagdgäste gesucht, Jagdbeteiligung angeboten, Jungjägerbörse Begehungsschein), 386 Treffer, 192 neue Seiten, 8 geholt, 5 von der KI gelesen, 1 Angebote; 20 Anfragen heute, 44 im Monat 2026-12 (Limit 900)"
+  },
+  {
+   "name": "KI – bekannte Seiten frisch gelesen",
+   "url": "",
+   "ergebnis": "0 Seiten, 0 mit neuen Angaben"
+  },
+  {
+   "name": "Lokale KI (Ollama)",
+   "url": "",
+   "ergebnis": "ministral-3:8b: 5 Anfragen in 1419 s, 1 Fehler"
   },
   {
    "name": "Deutsches Jagdportal",
