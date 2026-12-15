@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T12:41",
+ "stand": "2026-12-15T13:27",
  "angebote": [
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -1096,16 +1096,6 @@ window.BEGEHUNGSSCHEINE = {
    "name": "Websuche (Brave)",
    "url": "",
    "ergebnis": "kein Schlüssel (Secret BRAVE_API_KEY fehlt)"
-  },
-  {
-   "name": "KI – bekannte Seiten frisch gelesen",
-   "url": "",
-   "ergebnis": "4 Seiten, 2 mit neuen Angaben"
-  },
-  {
-   "name": "Lokale KI (Ollama)",
-   "url": "",
-   "ergebnis": "ministral-3:8b: 4 Anfragen in 670 s"
   },
   {
    "name": "Deutsches Jagdportal",
