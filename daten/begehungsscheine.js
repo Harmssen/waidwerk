@@ -1,24 +1,6 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T14:32",
+ "stand": "2026-12-15T14:45",
  "angebote": [
-  {
-   "titel": "Jungjäger-Schießen 2026: Jetzt anmelden",
-   "art": "Jungjägerbörse",
-   "region": "Schleswig-Holstein",
-   "ort": "Schießstand Heede",
-   "entgelt": "entgeltlich",
-   "preis": "45,00 € pro Teilnehmer (inkl. Mittagessen)",
-   "wildarten": [],
-   "anbieter": "Landesjagdverband Schleswig-Holstein e.V.",
-   "quelle": "ljv-sh.de",
-   "url": "https://ljv-sh.de/jungjaeger-schiessen-2026-jetzt-anmelden/",
-   "datum": "2026-05-27",
-   "wildbret": "unbekannt",
-   "wildbret_info": "",
-   "beschreibung": "Der Landesjagdverband Schleswig-Holstein lädt Jungjäger:innen am 22. August 2026 zu einem Schießtraining mit jagdnahen Parcours und Preisen ein. Teilnahme nur mit gültigem Jahresjagdschein und LJV-Mitgliedsausweis.",
-   "zuerst_gesehen": "2026-12-15",
-   "zuletzt_gesehen": "2026-12-15"
-  },
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
    "art": "Einzelabschuss",
