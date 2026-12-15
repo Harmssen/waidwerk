@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T13:49",
+ "stand": "2026-12-15T13:48",
  "angebote": [
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -1065,7 +1065,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Waidscout (jagdpacht)",
    "url": "https://waidscout.de/jagdpacht",
-   "ergebnis": "0 Angebote in den Regionen"
+   "ergebnis": "2 Angebote in den Regionen"
   },
   {
    "name": "kleinanzeigen.de („begehungsschein“)",
@@ -1093,14 +1093,14 @@ window.BEGEHUNGSSCHEINE = {
    "ergebnis": "0 passende Meldungen"
   },
   {
-   "name": "Websuche (Brave)",
-   "url": "",
-   "ergebnis": "nur mit lokaler KI – in diesem Lauf übersprungen (Kontingent geschont)"
-  },
-  {
    "name": "Deutsches Jagdportal",
    "url": "https://www.deutsches-jagdportal.de/",
    "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 500)"
+  },
+  {
+   "name": "Websuche (Brave)",
+   "url": "",
+   "ergebnis": "ungeprüfte Treffer des Laufs 13:45 entfernt – Websuche nur noch zusammen mit der lokalen KI"
   }
  ]
 };
