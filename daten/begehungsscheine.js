@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T14:45",
+ "stand": "2026-12-15T14:47",
  "angebote": [
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -1095,17 +1095,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Websuche (Brave)",
    "url": "",
-   "ergebnis": "20 Abfragen (Jagdgelegenheit vergeben, Einzelabschuss Jagdgast, Drückjagd Jagdgäste gesucht, Jagdbeteiligung angeboten, Jungjägerbörse Begehungsschein), 386 Treffer, 192 neue Seiten, 8 geholt, 5 von der KI gelesen, 1 Angebote; 20 Anfragen heute, 44 im Monat 2026-12 (Limit 900)"
-  },
-  {
-   "name": "KI – bekannte Seiten frisch gelesen",
-   "url": "",
-   "ergebnis": "0 Seiten, 0 mit neuen Angaben"
-  },
-  {
-   "name": "Lokale KI (Ollama)",
-   "url": "",
-   "ergebnis": "ministral-3:8b: 5 Anfragen in 1419 s, 1 Fehler"
+   "ergebnis": "nur mit lokaler KI – in diesem Lauf übersprungen (Kontingent geschont)"
   },
   {
    "name": "Deutsches Jagdportal",
