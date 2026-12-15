@@ -1,6 +1,83 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T14:45",
+ "stand": "2026-12-15T16:59",
  "angebote": [
+  {
+   "titel": "Lehrprinz bietet Jungjäger Jagdmöglichkeit gegen Mithilfe, Schneverdingen (500 ha)",
+   "art": "Jungjägerbörse",
+   "region": "Niedersachsen (Nord)",
+   "ort": "Schneverdingen, Heidekreis",
+   "entgelt": "unentgeltlich",
+   "preis": "kostenlos, Mithilfe im Revier",
+   "wildarten": [
+    "Rehwild"
+   ],
+   "anbieter": "Privat (Revierinhaber)",
+   "quelle": "Revier-Markt",
+   "url": "https://revier-markt.de/angebot/einzeljagd-rehwild-schneverdingen-6b1d596d",
+   "datum": "2026-12-12",
+   "wildbret": "zu_kaufen",
+   "wildbret_info": "Wildbret laut Inserat nicht inklusive.",
+   "beschreibung": "Revierinhaber bietet einem Jungjäger bis etwa 30 Jahre die Möglichkeit, in einem 500 ha großen Wald- und Feldrevier im Heidekreis die Jagd zu erlernen (gemeinsames Jagen und Revierarbeit, Waffe und Fernglas können in Begleitung gestellt werden, später eigenständiges Jagen möglich). Keine finanzielle Beteiligung, verfügbar bis 31.05.2028; Anfrage nach Registrierung bei Revier-Markt, Bewerber aus de",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jungjäger für eigenen Revierteil gesucht (PLZ-Gebiet 21***, Raum Hamburg-Süd bis Lüneburg)",
+   "art": "Jungjägerbörse",
+   "region": "Niedersachsen (Nord)",
+   "ort": "PLZ-Gebiet 21*** (Hamburg-Süd, Landkreise Harburg, Stade, Lüneburg); genaue Lage auf Anfrage",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Privat",
+   "quelle": "Jagdschulatlas Kleinanzeigen",
+   "url": "https://www.jagdschulatlas.de/kleinanzeigen/clad13388.html",
+   "datum": "2026-12-07",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Revierinhaber sucht einen engagierten Jungjäger oder eine Jungjägerin, die einen Revierteil weitgehend selbstständig betreut und jagdlich nutzt. Weitere Angaben (Lage, Bedingungen) nur per Nachricht über das Kontaktformular der Anzeige; die Anzeige nennt nur das PLZ-Gebiet 21***.",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Langfristige Jagdmöglichkeit im Niederwildrevier, Landkreis Lüneburg (Hegebeitrag)",
+   "art": "Begehungsschein",
+   "region": "Niedersachsen (Nord)",
+   "ort": "Landkreis Lüneburg, Lüneburger Heide (Umkreis ca. 50 km um Lüneburg)",
+   "entgelt": "entgeltlich",
+   "preis": "Hegebeitrag (Höhe auf Anfrage)",
+   "wildarten": [
+    "Schwarzwild",
+    "Raubwild"
+   ],
+   "anbieter": "Privat",
+   "quelle": "Jagdschulatlas Kleinanzeigen",
+   "url": "https://www.jagdschulatlas.de/kleinanzeigen/clad13433.html",
+   "datum": "2026-11-29",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Langfristige Jagdmöglichkeit in einem Niederwildrevier im Landkreis Lüneburg gegen Hegebeitrag; Schwarzwild gut vorhanden, Raubwild- und Fallenjagd werden erwartet, gelegentliche Revierarbeit erwünscht. Anfragen mit aussagekräftiger Vorstellung über das Kontaktformular der Anzeige, bevorzugt aus dem Umkreis von etwa 50 km.",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Begehungsjäger für Revier bei Plau am See gesucht (PLZ 19395)",
+   "art": "Mitjäger gesucht",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "PLZ 19395 (Raum Plau am See, Landkreis Ludwigslust-Parchim)",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Privat",
+   "quelle": "Jagdschulatlas Kleinanzeigen",
+   "url": "https://www.jagdschulatlas.de/kleinanzeigen/clad13395.html",
+   "datum": "2026-11-19",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Revierinhaber sucht einen Begehungsjäger oder eine Begehungsjägerin zur jagdlichen Unterstützung im eigenen Revier; Wert gelegt wird auf Verantwortungsbewusstsein und Waidgerechtigkeit, Bewerber sollten aus der Nähe kommen. Kontakt über das Formular der Anzeige.",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
    "art": "Einzelabschuss",
@@ -1053,64 +1130,39 @@ window.BEGEHUNGSSCHEINE = {
  ],
  "quellen": [
   {
-   "name": "Bestand (bekannte Seiten erneut geprüft)",
+   "name": "Websuche (Claude, von Hand)",
    "url": "",
-   "ergebnis": "49 von 50 Seiten weiter erreichbar; nicht mehr erreichbar: Mitjäger für Hochwildrevier zwischen Ratzeburg und"
+   "ergebnis": "20 Tagesabfragen + 10 vertiefende Abfragen; allgemeine Begriffe liefern fast nur Gesetzestexte und Behördenseiten, 4 neue Angebote über Anzeigenportale"
   },
   {
-   "name": "Waidscout (begehungsschein)",
-   "url": "https://waidscout.de/begehungsschein",
-   "ergebnis": "2 Angebote in den Regionen"
+   "name": "Jagdschulatlas Kleinanzeigen",
+   "url": "https://www.jagdschulatlas.de/kleinanzeigen/jagdgelegenheit-jagdpacht-begehungsschein-1.html",
+   "ergebnis": "3 Angebote im Gebiet (LK Lüneburg, PLZ 21***, PLZ 19395); weitere Angebote außerhalb (Salzwedel, Lehrte, Emsland)"
   },
   {
-   "name": "Waidscout (jagdpacht)",
-   "url": "https://waidscout.de/jagdpacht",
-   "ergebnis": "0 Angebote in den Regionen"
+   "name": "Revier-Markt",
+   "url": "https://revier-markt.de/angebote",
+   "ergebnis": "1 Angebot (Lehrprinz Schneverdingen); Lübeck 300 ha und Hamburg-Bergedorf Niederwild pausiert, Edewecht vergeben, Holthusen Treibjagd vorbei"
   },
   {
-   "name": "kleinanzeigen.de („begehungsschein“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/begehungsschein/k0",
-   "ergebnis": "0 Angebote in den Regionen"
+   "name": "Deutsches Jagdportal",
+   "url": "https://www.deutsches-jagdportal.de/hunting_db/search/index.php?view=results&Provajder=14,15,16,",
+   "ergebnis": "Datenbank: nur die bekannten Angebote Eckernförde und Fallingbostel; Regionalgruppe SH: Stormarn/Rendsburg/Segeberg/Lauenburg 10–12 Monate alt (Jagdjahr 2026/27), nicht übernommen"
   },
   {
-   "name": "kleinanzeigen.de („mitjaeger“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/mitjaeger/k0",
-   "ergebnis": "keine Anzeigen"
+   "name": "Jagdanzeigen.de",
+   "url": "https://www.jagdanzeigen.de/Jagdreviere_Jagdgelegenheiten",
+   "ergebnis": "nur ein Angebot bei Wismar von 01/2024 (zu alt), sonst Gesuche"
   },
   {
-   "name": "kleinanzeigen.de („jagdgelegenheit“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/jagdgelegenheit/k0",
-   "ergebnis": "1 Angebote in den Regionen"
-  },
-  {
-   "name": "kleinanzeigen.de („pirschbezirk“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/pirschbezirk/k0",
-   "ergebnis": "keine Anzeigen"
-  },
-  {
-   "name": "Google News (Regionen)",
-   "url": "https://news.google.com/rss/search?q=%28Begehungsschein%20OR%20Pirschbezirk%20OR%20Jagderlaubnis%20OR%20%22J%C3%A4ger%20gesucht%22%20OR%20Jagdbeteiligung%29%20%28Schleswig-Holstein%20OR%20Hamburg%20OR%20Niedersachsen%20OR%20Mecklenburg%29%20when%3A90d&hl=de&gl=DE&ceid=DE:de",
-   "ergebnis": "0 passende Meldungen"
-  },
-  {
-   "name": "Websuche (Brave)",
-   "url": "",
-   "ergebnis": "20 Abfragen (Jagdgelegenheit vergeben, Einzelabschuss Jagdgast, Drückjagd Jagdgäste gesucht, Jagdbeteiligung angeboten, Jungjägerbörse Begehungsschein), 386 Treffer, 192 neue Seiten, 8 geholt, 5 von der KI gelesen, 1 Angebote; 20 Anfragen heute, 44 im Monat 2026-12 (Limit 900)"
-  },
-  {
-   "name": "KI – bekannte Seiten frisch gelesen",
-   "url": "",
-   "ergebnis": "0 Seiten, 0 mit neuen Angaben"
-  },
-  {
-   "name": "Lokale KI (Ollama)",
-   "url": "",
-   "ergebnis": "ministral-3:8b: 5 Anfragen in 1419 s, 1 Fehler"
+   "name": "BUKEA Hamburg",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/agrarwirtschaft/jagd",
+   "ergebnis": "keine aktuelle Ausschreibung von Jagderlaubnisscheinen (Stand 15.12.2026)"
   },
   {
    "name": "Deutsches Jagdportal",
    "url": "https://www.deutsches-jagdportal.de/",
-   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 500)"
+   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 429/500)"
   }
  ]
 };

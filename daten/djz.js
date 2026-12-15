@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-15T14:07",
+ "stand": "2026-12-15T14:46",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
