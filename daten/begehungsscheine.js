@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T10:33",
+ "stand": "2026-12-15T11:08",
  "angebote": [
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -1048,7 +1048,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Bestand (bekannte Seiten erneut geprüft)",
    "url": "",
-   "ergebnis": "48 von 50 Seiten weiter erreichbar; nicht mehr erreichbar: Zwei Begehungsscheine in knapp 300 ha Eigenjagd, B, Mitjäger für Hochwildrevier zwischen Ratzeburg und"
+   "ergebnis": "49 von 50 Seiten weiter erreichbar; nicht mehr erreichbar: Mitjäger für Hochwildrevier zwischen Ratzeburg und"
   },
   {
    "name": "Waidscout (begehungsschein)",
@@ -1089,16 +1089,6 @@ window.BEGEHUNGSSCHEINE = {
    "name": "Websuche (Brave)",
    "url": "",
    "ergebnis": "kein Schlüssel (Secret BRAVE_API_KEY fehlt)"
-  },
-  {
-   "name": "KI – bekannte Seiten frisch gelesen",
-   "url": "",
-   "ergebnis": "4 Seiten, 0 mit neuen Angaben"
-  },
-  {
-   "name": "Lokale KI (Ollama)",
-   "url": "",
-   "ergebnis": "ministral-3:8b: 4 Anfragen in 474 s"
   },
   {
    "name": "Deutsches Jagdportal",
