@@ -1,6 +1,13 @@
 window.NEWS_FEED = {
- "stand": "2026-12-15T14:46",
+ "stand": "2026-12-15T17:22",
  "ljv": [
+  {
+   "date": "2026-12-15",
+   "tag": "Jagd",
+   "title": "Landeshaushalt 2027: 200.000 Euro für Jagd und Naturschutz",
+   "text": "Landesjagdverband Schleswig-Holstein begrüßt Investitionen in jagdliche Infrastruktur und das Management invasiver Arten Flintbek, 15.12.2026 – Der Schleswig-Holsteinische Landtag hat am 9.",
+   "url": "https://ljv-sh.de/landeshaushalt-2027-200-000-euro-fuer-jagd-und-naturschutz/"
+  },
   {
    "date": "2026-12-14",
    "tag": "Jagdliches Schießen",
@@ -56,13 +63,6 @@ window.NEWS_FEED = {
    "title": "Seit 48 Jahren im Einsatz für den Naturschutz: Christoph Keller erhält Ehrennadel des Landes",
    "text": "Ministerpräsident Daniel Günther zeichnet Christoph Keller aus Giekau anlässlich des Internationalen Tages des Ehrenamtes mit der Ehrennadel des Landes Schleswig-Holstein aus.",
    "url": "https://ljv-sh.de/seit-48-jahren-im-einsatz-fuer-den-naturschutz-christoph-keller-erhaelt-ehrennadel-des-landes/"
-  },
-  {
-   "date": "2026-11-30",
-   "tag": "Jagd",
-   "title": "Akademie für die Ländlichen Räume: ‚Gröön Dörp‘ gesucht",
-   "text": "„Gröön Dörp“ sucht Modellgemeinden – jetzt Artenvielfalt vor Ort mitgestalten Schleswig-Holstein sucht fünf weitere Modellgemeinden für das Projekt „Gröön Dörp“.",
-   "url": "https://ljv-sh.de/akademie-fuer-die-laendlichen-raeume-groeoen-doerp-gesucht/"
   }
  ],
  "kjs": [

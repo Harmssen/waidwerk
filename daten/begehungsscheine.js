@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T16:59",
+ "stand": "2026-12-15T17:23",
  "angebote": [
   {
    "titel": "Lehrprinz bietet Jungjäger Jagdmöglichkeit gegen Mithilfe, Schneverdingen (500 ha)",
@@ -1130,39 +1130,54 @@ window.BEGEHUNGSSCHEINE = {
  ],
  "quellen": [
   {
-   "name": "Websuche (Claude, von Hand)",
+   "name": "Bestand (bekannte Seiten erneut geprüft)",
    "url": "",
-   "ergebnis": "20 Tagesabfragen + 10 vertiefende Abfragen; allgemeine Begriffe liefern fast nur Gesetzestexte und Behördenseiten, 4 neue Angebote über Anzeigenportale"
+   "ergebnis": "53 von 54 Seiten weiter erreichbar; nicht mehr erreichbar: Mitjäger für Hochwildrevier zwischen Ratzeburg und"
   },
   {
-   "name": "Jagdschulatlas Kleinanzeigen",
-   "url": "https://www.jagdschulatlas.de/kleinanzeigen/jagdgelegenheit-jagdpacht-begehungsschein-1.html",
-   "ergebnis": "3 Angebote im Gebiet (LK Lüneburg, PLZ 21***, PLZ 19395); weitere Angebote außerhalb (Salzwedel, Lehrte, Emsland)"
+   "name": "Waidscout (begehungsschein)",
+   "url": "https://waidscout.de/begehungsschein",
+   "ergebnis": "2 Angebote in den Regionen"
   },
   {
-   "name": "Revier-Markt",
-   "url": "https://revier-markt.de/angebote",
-   "ergebnis": "1 Angebot (Lehrprinz Schneverdingen); Lübeck 300 ha und Hamburg-Bergedorf Niederwild pausiert, Edewecht vergeben, Holthusen Treibjagd vorbei"
+   "name": "Waidscout (jagdpacht)",
+   "url": "https://waidscout.de/jagdpacht",
+   "ergebnis": "0 Angebote in den Regionen"
   },
   {
-   "name": "Deutsches Jagdportal",
-   "url": "https://www.deutsches-jagdportal.de/hunting_db/search/index.php?view=results&Provajder=14,15,16,",
-   "ergebnis": "Datenbank: nur die bekannten Angebote Eckernförde und Fallingbostel; Regionalgruppe SH: Stormarn/Rendsburg/Segeberg/Lauenburg 10–12 Monate alt (Jagdjahr 2026/27), nicht übernommen"
+   "name": "kleinanzeigen.de („begehungsschein“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/begehungsschein/k0",
+   "ergebnis": "0 Angebote in den Regionen"
   },
   {
-   "name": "Jagdanzeigen.de",
-   "url": "https://www.jagdanzeigen.de/Jagdreviere_Jagdgelegenheiten",
-   "ergebnis": "nur ein Angebot bei Wismar von 01/2024 (zu alt), sonst Gesuche"
+   "name": "kleinanzeigen.de („mitjaeger“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/mitjaeger/k0",
+   "ergebnis": "keine Anzeigen"
   },
   {
-   "name": "BUKEA Hamburg",
-   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/agrarwirtschaft/jagd",
-   "ergebnis": "keine aktuelle Ausschreibung von Jagderlaubnisscheinen (Stand 15.12.2026)"
+   "name": "kleinanzeigen.de („jagdgelegenheit“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/jagdgelegenheit/k0",
+   "ergebnis": "1 Angebote in den Regionen"
+  },
+  {
+   "name": "kleinanzeigen.de („pirschbezirk“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/pirschbezirk/k0",
+   "ergebnis": "keine Anzeigen"
+  },
+  {
+   "name": "Google News (Regionen)",
+   "url": "https://news.google.com/rss/search?q=%28Begehungsschein%20OR%20Pirschbezirk%20OR%20Jagderlaubnis%20OR%20%22J%C3%A4ger%20gesucht%22%20OR%20Jagdbeteiligung%29%20%28Schleswig-Holstein%20OR%20Hamburg%20OR%20Niedersachsen%20OR%20Mecklenburg%29%20when%3A90d&hl=de&gl=DE&ceid=DE:de",
+   "ergebnis": "0 passende Meldungen"
+  },
+  {
+   "name": "Websuche (Brave)",
+   "url": "",
+   "ergebnis": "nur mit lokaler KI – in diesem Lauf übersprungen (Kontingent geschont)"
   },
   {
    "name": "Deutsches Jagdportal",
    "url": "https://www.deutsches-jagdportal.de/",
-   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 429/500)"
+   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 500)"
   }
  ]
 };
