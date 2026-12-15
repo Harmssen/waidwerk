@@ -1,7 +1,13 @@
 window.DJZ = {
- "stand": "2026-12-14T16:46",
+ "stand": "2026-12-15T06:30",
  "quelle": "https://www.djz.de/",
  "meldungen": [
+  {
+   "date": "2026-12-14",
+   "title": "Adventskalender 2026 Tür 15 – Gewinnen Sie heute ein AKAH Jagdscheinetui Neopren Orange!",
+   "tag": "Gewinnspiel",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QcDBKaHZCellIbmNEVmxnWkZHS1VPRVhXV2lNZ2hFM1pzOGdRa2tja2FHTU5pSWZRNUJNUER2LUpLMnpGZHpsV25mUFU0UE11VHlKaHNmanBINWtH?oc=5"
+  },
   {
    "date": "2026-12-13",
    "title": "Adventskalender 2026 Tür 14 – Gewinnen Sie heute ein original Puma Gekrösemesser! - DJZ",
@@ -90,7 +96,7 @@ window.DJZ = {
    "date": "2026-12-09",
    "title": "Adventskalender 2026 Tür 10 – Gewinnen Sie heute ein Loden Cape! - DJZ",
    "tag": "Gewinnspiel",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kakZsSHhjOTVEczk0YWFwcDFSUHUwTHA1bGdDWkx2dlI5bUlvT3pBNXhlUkZFQm0tN3NEQmpsQWM5Si1Ud3M4MWNIODB2MVNpaWVNQVk3eDgtTmZYSkJPLTJLSEFKWTVhcVhZZEpR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9udjV2dGhnaUVZOC10cW55amFmYkp0SlJ0MndRMDF5c1R5dE1RNGJocnZHanl0a3JIQ0N5YjBqZzd2aHFCQWxud0Vxbm1WMUlRaGNZc1ZyVjI0YjVUZ0VXSWd5eVFpdw?oc=5"
   },
   {
    "date": "2026-12-09",
@@ -175,12 +181,6 @@ window.DJZ = {
    "title": "Adventskalender 2026 Tür 4 – Gewinnen Sie heute ein Black Fire Secret Spray Anis!",
    "tag": "Gewinnspiel",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LY1lKbWN3RU5XZDhrZFg4eGVmV1ZtRk9UWDZCajA3QnlzQVVWZ2VCNFB6UDl5bjFNT3IxdEZHeS02aWIzSS1ROU50SlVCSTFfNXpkT096S1JBOE0?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Brandenburg setzt Wolfsmanagementplan vorerst aus - DJZ",
-   "tag": "Wolf",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrNDlZMFRZZEluZld0QWtWcVVMcUdxdkkzdkhQcmEtNDcxbUZqN0hfWWcyUUdsSnFRY1Zyd0RfNm1XUFFJWGhuOWFBQ3l6VGxSam1yVlVXQVZOQ1NCMHhwS3BiWFdiUFY0bW9TLTQyc1RDZkE?oc=5"
   }
  ]
 };
