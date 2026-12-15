@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T12:18",
+ "stand": "2026-12-15T12:41",
  "angebote": [
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -100,15 +100,18 @@ window.BEGEHUNGSSCHEINE = {
     "Damwild",
     "Schwarzwild",
     "Rehwild",
-    "Muffelwild"
+    "Muffelwild",
+    "Niederwild",
+    "Raubwild"
    ],
    "anbieter": "Landesforst Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/walderlebnis/jagd/Jagdbeteiligung/",
    "datum": "",
-   "wildbret": "unbekannt",
+   "wildbret": "behalten",
    "wildbret_info": "Auf der Seite nicht geregelt.",
-   "beschreibung": "Jahresschein formlos beim gewünschten Forstamt beantragen. Befristete Scheine und Einzelabschüsse vergeben die Forstämter direkt. Voraussetzung sind Schießnachweis und bleifreie Munition. Die Seite nennt kein Gültigkeitsjahr.",
+   "beschreibung": "Der Landesforst MV bietet Jagdbeteiligungen in Form von Jahresjagderlaubnisscheinen (ab 600 € oder 800 € je nach Wildarten) und zeitlich befristeten Jagderlaubnisscheinen für Pirschbezirke an. Die Jagdausübung erfolgt in verschiedenen Verwaltungsjagdbezirken mit unterschiedlichen Wildarten wie Rehwild, Schwarzwild, Rotwild, Damwild, Niederwild, Raubwild und Muffelwild.",
+   "ki_stand": "2026-12-15",
    "zuerst_gesehen": "2026-12-02",
    "zuletzt_gesehen": "2026-12-15"
   },
@@ -131,6 +134,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret": "unbekannt",
    "wildbret_info": "Die Seite sagt nur, dass Wildfleisch in den Herkunftsregionen vermarktet wird. Eine Regel für Jagdgäste nennt sie nicht.",
    "beschreibung": "Jagderlaubnisscheine für festgelegte Bezirke gelten für ein Jagdjahr (1. April bis 31. März). Dazu kommen Kurzjagderlaubnis für den Ansitz und Einzeljagd auf Trophäenträger. Zu den Drückjagden sind Hundeführer mit geprüften Jagdhunden und Nachsuchengespanne zugelassen. Regionale Jäger werden bevorzugt.",
+   "ki_stand": "2026-12-15",
    "zuerst_gesehen": "2026-12-02",
    "zuletzt_gesehen": "2026-12-15"
   },
@@ -153,6 +157,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret": "unbekannt",
    "wildbret_info": "",
    "beschreibung": "Die Forstamtsseite ist online. Anfragen laufen über das Forstamt.",
+   "ki_stand": "2026-12-15",
    "zuerst_gesehen": "2026-12-02",
    "zuletzt_gesehen": "2026-12-15"
   },
@@ -165,7 +170,8 @@ window.BEGEHUNGSSCHEINE = {
    "preis": "",
    "wildarten": [
     "Rehwild",
-    "Schwarzwild"
+    "Schwarzwild",
+    "Rotwild"
    ],
    "anbieter": "Niedersächsische Landesforsten",
    "quelle": "landesforsten.de",
@@ -174,6 +180,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret": "unbekannt",
    "wildbret_info": "",
    "beschreibung": "Die Forstamtsseite ist online. Anfragen laufen über das Forstamt.",
+   "ki_stand": "2026-12-15",
    "zuerst_gesehen": "2026-12-02",
    "zuletzt_gesehen": "2026-12-15"
   },
@@ -1089,6 +1096,16 @@ window.BEGEHUNGSSCHEINE = {
    "name": "Websuche (Brave)",
    "url": "",
    "ergebnis": "kein Schlüssel (Secret BRAVE_API_KEY fehlt)"
+  },
+  {
+   "name": "KI – bekannte Seiten frisch gelesen",
+   "url": "",
+   "ergebnis": "4 Seiten, 2 mit neuen Angaben"
+  },
+  {
+   "name": "Lokale KI (Ollama)",
+   "url": "",
+   "ergebnis": "ministral-3:8b: 4 Anfragen in 670 s"
   },
   {
    "name": "Deutsches Jagdportal",
