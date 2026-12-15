@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-15T12:41",
+ "stand": "2026-12-15T13:38",
  "angebote": [
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -21,6 +21,326 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Laut Seite kann Wildbret übernommen werden; Konditionen und Preis nicht genannt.",
    "beschreibung": "Einzeljagd und Drückjagden auf Grundlage eines Jagdvertrags mit dem Bundesforst. Es gibt Waffenschrank und Nachsuche-Hunde. Die Seite hat kein Datum, ist aber online (Copyright 2026).",
    "ki_stand": "2026-12-15",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jungjäger-Schießen 2026: Jetzt anmelden",
+   "art": "Jungjägerbörse",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "entgeltlich",
+   "preis": "45,00 Euro pro",
+   "wildarten": [
+    "Schwarzwild",
+    "Rotwild",
+    "Niederwild",
+    "Raubwild"
+   ],
+   "anbieter": "ljv-sh.de",
+   "quelle": "ljv-sh.de",
+   "url": "https://ljv-sh.de/jungjaeger-schiessen-2026-jetzt-anmelden/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Ein besonderes Highlight sind die attraktiven Preise: Die Preise werden nicht ergebnisorientiert vergeben, sondern unter allen Jungjägern… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Die Rechtsnatur der Jagderlaubnisscheine",
+   "art": "Drückjagd",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Niederwild"
+   ],
+   "anbieter": "waffen-schrum.de",
+   "quelle": "waffen-schrum.de",
+   "url": "https://www.waffen-schrum.de/blog/2026/01/12/die-rechtsnatur-der-jagderlaubnisscheine/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "2 S.1 LJagd SH der Jagdausübungsberechtigte den Jagdgast persönlich begleiten oder zumindest erreichbar sein. (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagdschein ohne jagen: Kein Gesetz verlangt e… | Jagdkompass",
+   "art": "Begehungsschein",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "entgeltlich",
+   "preis": "500.000 Euro",
+   "wildarten": [],
+   "anbieter": "jagdkompass.com",
+   "quelle": "jagdkompass.com",
+   "url": "https://jagdkompass.com/magazin/pruefungsvorbereitung/jagdschein-ohne-jagen",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Die Jägerprüfung verpflichtet zu keiner Jagd. Was Falknerjagdschein, Begehungsschein und Jahresjagdschein ohne eigenen Schuss bringen –… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagderlaubnisschein und Begehungsschein | Anwalt.org",
+   "art": "Begehungsschein",
+   "region": "Niedersachsen (Nord)",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Rehwild",
+    "Schwarzwild"
+   ],
+   "anbieter": "anwalt.org",
+   "quelle": "anwalt.org",
+   "url": "https://www.anwalt.org/jagderlaubnisschein/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Diese Jagderlaubnis gilt gewöhnlich für ein Jagdjahr. Bei ausreichenden Abschusszahlen wird sie jedoch verlängert. (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagdschutz - Wissen für die Jägerprüfung",
+   "art": "Mitjäger gesucht",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "waidwissen.com",
+   "quelle": "waidwissen.com",
+   "url": "https://waidwissen.com/jagdschutz",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Jagdgast / unbestätigter Jagdaufseher: Nur Jedermannsrecht. Schriftliche Übertragung durch den Revierinhaber für Schutz vor Tieren… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagdmöglichkeiten - Drückjagd",
+   "art": "Drückjagd",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Niederwild",
+    "Raubwild"
+   ],
+   "anbieter": "jagdschule-sanitz.com",
+   "quelle": "jagdschule-sanitz.com",
+   "url": "https://www.jagdschule-sanitz.com/jagdschule-sanitz/drueckjagd.html",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Zwei- oder Drei-Tages-Drückjagd im Forstamt Billenhagen für passionierte Jägerinnen und Jäger. (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagd- und Waffenrecht: 6 Fakten, die Jäger unbedingt kennen sollten!",
+   "art": "Pacht",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Rehwild",
+    "Schwarzwild",
+    "Rotwild",
+    "Niederwild"
+   ],
+   "anbieter": "anwaltssuche.de",
+   "quelle": "anwaltssuche.de",
+   "url": "https://www.anwaltssuche.de/aws/jagd-_und_waffenrecht_was_jaeger_wissen_muessen_3314.artikel",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Drückjagd Jagdhunde einsetzt, die dafür nicht zu gebrauchen sind und daher keine fachgerechte Nachsuche stattfinden kann, so das VG… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Nachsuchengespanne - Deutsche Jagdzeitung",
+   "art": "Begehungsschein",
+   "region": "Niedersachsen (Nord)",
+   "ort": "",
+   "entgelt": "entgeltlich",
+   "preis": "50 Euro",
+   "wildarten": [
+    "Rehwild",
+    "Schwarzwild",
+    "Rotwild",
+    "Niederwild",
+    "Raubwild"
+   ],
+   "anbieter": "djz.de",
+   "quelle": "djz.de",
+   "url": "https://djz.de/nachsuchengespanne-kontaktdaten-2636/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "…bestätigter Schweißhundeführer, Nachsuchen auch nach Drückjagden (Teilnahme an Drückjagd keine Bedingung) Aktionsradius: 150 km… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jungjäger in Schleswig-Holstein: Erstes Praxisseminar gestartet",
+   "art": "Begehungsschein",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "entgeltlich",
+   "preis": "2.500 Euro",
+   "wildarten": [
+    "Rehwild"
+   ],
+   "anbieter": "ndr.de",
+   "quelle": "ndr.de",
+   "url": "https://www.ndr.de/nachrichten/schleswig-holstein/jungjaeger-in-schleswig-holstein-erstes-praxisseminar-gestartet,jaegerseminar-100.html",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Genau daraus ist ein neues Format entstanden: Erstmals bieten die Schleswig-Holsteinischen Landesforsten gemeinsam mit dem… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "► Begehungsschein: Jagderlaubnis ohne eigenes Revier",
+   "art": "Pacht",
+   "region": "Niedersachsen (Nord)",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Schwarzwild",
+    "Rotwild",
+    "Niederwild"
+   ],
+   "anbieter": "jagdschein-jagdschulen.de",
+   "quelle": "jagdschein-jagdschulen.de",
+   "url": "https://jagdschein-jagdschulen.de/ratgeber/erstes-revier-begehungsschein-jagderlaubnis/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Für Jungjäger ist die unentgeltliche Variante der Regelfall, oft gegen Mitarbeit im Revier. (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagderlaubnisschein 2026 — Revier statt Behörde",
+   "art": "Drückjagd",
+   "region": "Niedersachsen (Nord)",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Niederwild"
+   ],
+   "anbieter": "amtsdeutschland.de",
+   "quelle": "amtsdeutschland.de",
+   "url": "https://amtsdeutschland.de/jagdbehoerde/jagderlaubnis/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Jagderlaubnisschein 2026: Ab 600 EUR/Jahr. Berechtigt zur Jagd in einem bestimmten Revier. Durch Jagdpächter erteilt. (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagdschein Kosten: Ausgaben & Spartipps für Jäger",
+   "art": "Begehungsschein",
+   "region": "Niedersachsen (Nord)",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Niederwild"
+   ],
+   "anbieter": "jagdschule-hartl.de",
+   "quelle": "jagdschule-hartl.de",
+   "url": "https://jagdschule-hartl.de/wie-viel-kostet-ein-jagdschein/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Kostenpflichtiger Begehungsschein: In begehrten Lagen (z. B. stadtnah) kann eine Jagderlaubnis aber auch 1.000 € bis 3.000 € jährlich… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "[Hamburg]",
+   "art": "Jagdbeteiligung",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [
+    "Rehwild",
+    "Niederwild",
+    "Raubwild",
+    "Muffelwild"
+   ],
+   "anbieter": "forum.wildundhund.de",
+   "quelle": "forum.wildundhund.de",
+   "url": "https://forum.wildundhund.de/threads/suche-anschluss-jungjaeger-aus-hamburg-ost.148212/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Jagdgelegenheiten habe ich daraus so gut wie nie generieren können. Wenn Hamburg sowieso jagdlich schwierig ist, wird sich die Lage durch Rehkitzrettung nicht signifikant… (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Jagdunfall: Ein Toter und ein Schwerverletzter bei Drückjagd",
+   "art": "Drückjagd",
+   "region": "Schleswig-Holstein",
+   "ort": "",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Rehwild",
+    "Schwarzwild",
+    "Rotwild",
+    "Damwild",
+    "Raubwild"
+   ],
+   "anbieter": "jaegermagazin.de",
+   "quelle": "jaegermagazin.de",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/jagdunfall-ein-toter-und-ein-schwerverletzter-bei-drueckjagd/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Die Drückjagd nahe Trippstadt endete mit dem Einsatz von Polizei und Rettungskräften. (automatisch gefunden, Einordnung ohne Prüfung)",
+   "zuerst_gesehen": "2026-12-15",
+   "zuletzt_gesehen": "2026-12-15"
+  },
+  {
+   "titel": "Hundebesitzer und Spaziergänger müssen aufpassen, hier wird scharf geschossen",
+   "art": "Drückjagd",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [
+    "Rehwild",
+    "Schwarzwild",
+    "Damwild",
+    "Niederwild"
+   ],
+   "anbieter": "nordkurier.de",
+   "quelle": "nordkurier.de",
+   "url": "https://www.nordkurier.de/regional/parchim/crivitz/hundebesitzer-und-spaziergaenger-muessen-aufpassen-hier-wird-scharf-geschossen-5014762",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Auf großen Bannern werden aktuell die Verkehrsteilnehmer gebeten, vorsichtig zu fahren. Denn dort finden Drückjagden statt. (automatisch gefunden, Einordnung ohne Prüfung)",
    "zuerst_gesehen": "2026-12-15",
    "zuletzt_gesehen": "2026-12-15"
   },
@@ -1095,17 +1415,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Websuche (Brave)",
    "url": "",
-   "ergebnis": "kein Schlüssel (Secret BRAVE_API_KEY fehlt)"
-  },
-  {
-   "name": "KI – bekannte Seiten frisch gelesen",
-   "url": "",
-   "ergebnis": "4 Seiten, 2 mit neuen Angaben"
-  },
-  {
-   "name": "Lokale KI (Ollama)",
-   "url": "",
-   "ergebnis": "ministral-3:8b: 4 Anfragen in 670 s"
+   "ergebnis": "20 Abfragen (Jagdgelegenheit vergeben, Einzelabschuss Jagdgast, Drückjagd Jagdgäste gesucht, Jagdbeteiligung angeboten, Jungjägerbörse Begehungsschein), 386 Treffer, 194 neue Seiten, 40 geholt, ohne KI grob eingeordnet, 15 Angebote; 20 Anfragen heute, 20 im Monat 2026-12 (Limit 900)"
   },
   {
    "name": "Deutsches Jagdportal",
