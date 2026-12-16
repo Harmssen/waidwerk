@@ -1,6 +1,13 @@
 window.NEWS_FEED = {
- "stand": "2026-12-16T01:41",
+ "stand": "2026-12-16T16:36",
  "ljv": [
+  {
+   "date": "2026-12-16",
+   "tag": "Jagdhornblasen",
+   "title": "Bläserwesen: Termine für 2027",
+   "text": "Das Jagdhornblasen ist ein wesentlicher Bestandteil des Jagdlichen Brauchtums. Früher wurde sich auf der Jagd mit Hilfe der Jagdhornsignale verständigt.",
+   "url": "https://ljv-sh.de/blaeserwesen-termine-fuer-2027/"
+  },
   {
    "date": "2026-12-15",
    "tag": "Jagd",
@@ -56,13 +63,6 @@ window.NEWS_FEED = {
    "title": "Geflügelpest: Aufruf zur Untersuchung von Raubwild",
    "text": "Aufruf zur Untersuchung von Raubwild im Rahmen der Überwachung der Aviären Influenza Die Aviäre Influenza (HPAI, Geflügelpest, „Vogelgrippe“) ist in der Wildvogelpopulation inzwischen dauerhaft präsent.",
    "url": "https://ljv-sh.de/raubwild-gefluegelpest/"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "ehrenamt",
-   "title": "Seit 48 Jahren im Einsatz für den Naturschutz: Christoph Keller erhält Ehrennadel des Landes",
-   "text": "Ministerpräsident Daniel Günther zeichnet Christoph Keller aus Giekau anlässlich des Internationalen Tages des Ehrenamtes mit der Ehrennadel des Landes Schleswig-Holstein aus.",
-   "url": "https://ljv-sh.de/seit-48-jahren-im-einsatz-fuer-den-naturschutz-christoph-keller-erhaelt-ehrennadel-des-landes/"
   }
  ],
  "kjs": [

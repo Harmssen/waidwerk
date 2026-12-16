@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-16T06:33",
+ "stand": "2026-12-16T16:59",
  "angebote": [
   {
    "titel": "Jungjäger für eigenen Revierteil gesucht (PLZ 21***)",
@@ -16,6 +16,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret": "unbekannt",
    "wildbret_info": "",
    "beschreibung": "Ein Revierinhaber sucht einen Jungjäger bzw. eine Jungjägerin für einen eigenen Revierteil. Kontaktaufnahme über die Anzeige.",
+   "ki_stand": "2026-12-16",
    "zuerst_gesehen": "2026-12-16",
    "zuletzt_gesehen": "2026-12-16"
   },
@@ -37,6 +38,51 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret": "unbekannt",
    "wildbret_info": "",
    "beschreibung": "Langfristige Jagdmöglichkeit gegen Hegebeitrag. Erwartet werden Raubwild- und Fallenjagd, Bewerber sollen aus ca. 50 km Umkreis kommen. Kontakt über die Anzeige.",
+   "zuerst_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-16"
+  },
+  {
+   "titel": "Begehungsschein zu vergeben – wildreiches Hochwildrevier bei Wittenburg (Mvp)",
+   "art": "Begehungsschein",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Mecklenburg-Vorpommern, Landkreis Ludwigslust-Parchim, Wittenburg",
+   "entgelt": "entgeltlich",
+   "preis": "5.000 € Inkl. Wildbret",
+   "wildarten": [
+    "Rehwild",
+    "Schwarzwild",
+    "Rotwild",
+    "Damwild"
+   ],
+   "anbieter": "Privat",
+   "quelle": "deutsches-jagdportal.de",
+   "url": "https://www.deutsches-jagdportal.de/portal/index.php/community-home/groups/viewgroup/55-aktuelle-begehungsscheinangebote-und-jagdpachtangebote?actid=32577",
+   "datum": "",
+   "wildbret": "behalten",
+   "wildbret_info": "",
+   "beschreibung": "Ein Begehungsschein für ein 600 Hektar großes Feld-/Waldrevier mit sehr gutem Wildbestand (Rot-, Dam-, Schwarzwild und Rehwild) wird in der Nähe von Wittenburg angeboten. Reine Ansitzjagd, keine Pirschjagd.",
+   "zuerst_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-16"
+  },
+  {
+   "titel": "Jagdmöglichkeiten | Hessen Forst",
+   "art": "Jagdbeteiligung",
+   "region": "Niedersachsen (Nord)",
+   "ort": "Hessens Wälder (verschiedene Regionen)",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Schwarzwild",
+    "Rotwild",
+    "Muffelwild"
+   ],
+   "anbieter": "hessen-forst.de",
+   "quelle": "hessen-forst.de",
+   "url": "https://www.hessen-forst.de/jagd/jagen-bei-hessenforst",
+   "datum": "",
+   "wildbret": "zu_kaufen",
+   "wildbret_info": "",
+   "beschreibung": "Gesellschaftsjagden mit über 100 Teilnehmern auf verschiedene Schalenwildarten, ein- oder zweitägig, mit Voraussetzung gültiger Jagdschein, Schulung in Wildbrethygiene und Schießnachweis für Bewegungsjagden. Details in der Buchungsübersicht.",
    "zuerst_gesehen": "2026-12-16",
    "zuletzt_gesehen": "2026-12-16"
   },
@@ -1163,54 +1209,64 @@ window.BEGEHUNGSSCHEINE = {
  ],
  "quellen": [
   {
-   "name": "WebSearch (Begehungsschein SH, Mitjäger Nord-NDS, Drückjagd NDS, Begehungsschein MV-West)",
+   "name": "Bestand (bekannte Seiten erneut geprüft)",
    "url": "",
-   "ergebnis": "keine neuen Angebote"
+   "ergebnis": "55 von 56 Seiten weiter erreichbar; nicht mehr erreichbar: Mitjäger für Hochwildrevier zwischen Ratzeburg und"
   },
   {
-   "name": "revier-markt.de (Schneverdingen)",
-   "url": "https://revier-markt.de/angebot/einzeljagd-rehwild-schneverdingen-6b1d596d",
-   "ergebnis": "Inhalt nicht abrufbar, nicht aufgenommen"
+   "name": "Waidscout (begehungsschein)",
+   "url": "https://waidscout.de/begehungsschein",
+   "ergebnis": "2 Angebote in den Regionen"
   },
   {
-   "name": "kleinanzeigen.de (Mitjäger Ratzeburg/Bad Oldesloe)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mitjaeger-fuer-aktives-jagdrevier-in-sh-gesucht-zwischen-rz-und-od/3518553315-242-811",
-   "ergebnis": "Anzeige offenbar entfernt, nicht aufgenommen"
+   "name": "Waidscout (jagdpacht)",
+   "url": "https://waidscout.de/jagdpacht",
+   "ergebnis": "0 Angebote in den Regionen"
   },
   {
-   "name": "Deutsches Jagdportal (Eckernförde)",
-   "url": "https://www.deutsches-jagdportal.de/hunting_db/search/index.php?view=article&country=Deutschland&state=Alle&county=Alle&town=Alle&Provajder=14,15,16,&&id=19763",
-   "ergebnis": "läuft vermutlich heute ab, nicht aufgenommen"
+   "name": "kleinanzeigen.de („begehungsschein“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/begehungsschein/k0",
+   "ergebnis": "0 Angebote in den Regionen"
   },
   {
-   "name": "Forstamt Karbow (Landesforst MV)",
-   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/karbow/",
-   "ergebnis": "Seite online, Jagdhinweis veraltet (2023/24), nicht aufgenommen"
+   "name": "kleinanzeigen.de („mitjaeger“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/mitjaeger/k0",
+   "ergebnis": "keine Anzeigen"
   },
   {
-   "name": "Landesforst MV Jagdbeteiligung",
-   "url": "https://www.wald-mv.de/walderlebnis/jagd/Jagdbeteiligung/",
-   "ergebnis": "2 Angebote mit Preisen; kein Drückjagd-Termin (09.01.2027 nicht bestätigt)"
+   "name": "kleinanzeigen.de („jagdgelegenheit“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/jagdgelegenheit/k0",
+   "ergebnis": "1 Angebote in den Regionen"
   },
   {
-   "name": "Niedersächsische Landesforsten",
-   "url": "https://www.landesforsten.de/bewirtschaften/jagd-und-wild/jagdangebote/",
-   "ergebnis": "erreichbar; Ansitz-Termine 2026 abgelaufen, keine freien Drückjagdplätze"
+   "name": "kleinanzeigen.de („pirschbezirk“)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/pirschbezirk/k0",
+   "ergebnis": "keine Anzeigen"
   },
   {
-   "name": "SHLF Preisliste (PDF)",
-   "url": "https://www.forst-sh.de/fileadmin/Redaktion/Downloads/Service/Jagd_und_Wild/Anlage_1_Preisliste.pdf",
-   "ergebnis": "online, Inhalt nicht auslesbar"
+   "name": "Google News (Regionen)",
+   "url": "https://news.google.com/rss/search?q=%28Begehungsschein%20OR%20Pirschbezirk%20OR%20Jagderlaubnis%20OR%20%22J%C3%A4ger%20gesucht%22%20OR%20Jagdbeteiligung%29%20%28Schleswig-Holstein%20OR%20Hamburg%20OR%20Niedersachsen%20OR%20Mecklenburg%29%20when%3A90d&hl=de&gl=DE&ceid=DE:de",
+   "ergebnis": "0 passende Meldungen"
   },
   {
-   "name": "Jagdschulatlas / WaidScout / Deutsches Jagdportal",
-   "url": "https://www.jagdschulatlas.de/",
-   "ergebnis": "bekannte Anzeigen bestätigt, keine neuen gesucht"
-  },
-  {
-   "name": "Zeitschriften-Jagdmärkte, markt.de, Foren, Hegeringe, Kreisjägerschaften (außer Lauenburg)",
+   "name": "Websuche (Brave)",
    "url": "",
-   "ergebnis": "heute nicht gezielt abgefragt"
+   "ergebnis": "20 Abfragen (Begehungsschein zu vergeben, Begehungsschein, Jagderlaubnisschein Forstamt, Pirschbezirk zu vergeben, Mitjäger gesucht Revier), 383 Treffer, 233 neue Seiten, 10 geholt, 5 von der KI gelesen, 2 Angebote; 20 Anfragen heute, 94 im Monat 2026-12 (Limit 900)"
+  },
+  {
+   "name": "KI – bekannte Seiten frisch gelesen",
+   "url": "",
+   "ergebnis": "1 Seiten, 0 mit neuen Angaben"
+  },
+  {
+   "name": "Lokale KI (Ollama)",
+   "url": "",
+   "ergebnis": "ministral-3:8b: 6 Anfragen in 1203 s"
+  },
+  {
+   "name": "Deutsches Jagdportal",
+   "url": "https://www.deutsches-jagdportal.de/",
+   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 500)"
   }
  ]
 };
