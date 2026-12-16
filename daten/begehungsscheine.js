@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-16T11:52",
+ "stand": "2026-12-16T06:33",
  "angebote": [
   {
    "titel": "Jungjäger für eigenen Revierteil gesucht (PLZ 21***)",
@@ -1163,54 +1163,54 @@ window.BEGEHUNGSSCHEINE = {
  ],
  "quellen": [
   {
-   "name": "Bestand (bekannte Seiten erneut geprüft)",
+   "name": "WebSearch (Begehungsschein SH, Mitjäger Nord-NDS, Drückjagd NDS, Begehungsschein MV-West)",
    "url": "",
-   "ergebnis": "55 von 56 Seiten weiter erreichbar; nicht mehr erreichbar: Mitjäger für Hochwildrevier zwischen Ratzeburg und"
+   "ergebnis": "keine neuen Angebote"
   },
   {
-   "name": "Waidscout (begehungsschein)",
-   "url": "https://waidscout.de/begehungsschein",
-   "ergebnis": "2 Angebote in den Regionen"
+   "name": "revier-markt.de (Schneverdingen)",
+   "url": "https://revier-markt.de/angebot/einzeljagd-rehwild-schneverdingen-6b1d596d",
+   "ergebnis": "Inhalt nicht abrufbar, nicht aufgenommen"
   },
   {
-   "name": "Waidscout (jagdpacht)",
-   "url": "https://waidscout.de/jagdpacht",
-   "ergebnis": "0 Angebote in den Regionen"
+   "name": "kleinanzeigen.de (Mitjäger Ratzeburg/Bad Oldesloe)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mitjaeger-fuer-aktives-jagdrevier-in-sh-gesucht-zwischen-rz-und-od/3518553315-242-811",
+   "ergebnis": "Anzeige offenbar entfernt, nicht aufgenommen"
   },
   {
-   "name": "kleinanzeigen.de („begehungsschein“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/begehungsschein/k0",
-   "ergebnis": "0 Angebote in den Regionen"
+   "name": "Deutsches Jagdportal (Eckernförde)",
+   "url": "https://www.deutsches-jagdportal.de/hunting_db/search/index.php?view=article&country=Deutschland&state=Alle&county=Alle&town=Alle&Provajder=14,15,16,&&id=19763",
+   "ergebnis": "läuft vermutlich heute ab, nicht aufgenommen"
   },
   {
-   "name": "kleinanzeigen.de („mitjaeger“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/mitjaeger/k0",
-   "ergebnis": "keine Anzeigen"
+   "name": "Forstamt Karbow (Landesforst MV)",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/karbow/",
+   "ergebnis": "Seite online, Jagdhinweis veraltet (2023/24), nicht aufgenommen"
   },
   {
-   "name": "kleinanzeigen.de („jagdgelegenheit“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/jagdgelegenheit/k0",
-   "ergebnis": "1 Angebote in den Regionen"
+   "name": "Landesforst MV Jagdbeteiligung",
+   "url": "https://www.wald-mv.de/walderlebnis/jagd/Jagdbeteiligung/",
+   "ergebnis": "2 Angebote mit Preisen; kein Drückjagd-Termin (09.01.2027 nicht bestätigt)"
   },
   {
-   "name": "kleinanzeigen.de („pirschbezirk“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/pirschbezirk/k0",
-   "ergebnis": "keine Anzeigen"
+   "name": "Niedersächsische Landesforsten",
+   "url": "https://www.landesforsten.de/bewirtschaften/jagd-und-wild/jagdangebote/",
+   "ergebnis": "erreichbar; Ansitz-Termine 2026 abgelaufen, keine freien Drückjagdplätze"
   },
   {
-   "name": "Google News (Regionen)",
-   "url": "https://news.google.com/rss/search?q=%28Begehungsschein%20OR%20Pirschbezirk%20OR%20Jagderlaubnis%20OR%20%22J%C3%A4ger%20gesucht%22%20OR%20Jagdbeteiligung%29%20%28Schleswig-Holstein%20OR%20Hamburg%20OR%20Niedersachsen%20OR%20Mecklenburg%29%20when%3A90d&hl=de&gl=DE&ceid=DE:de",
-   "ergebnis": "0 passende Meldungen"
+   "name": "SHLF Preisliste (PDF)",
+   "url": "https://www.forst-sh.de/fileadmin/Redaktion/Downloads/Service/Jagd_und_Wild/Anlage_1_Preisliste.pdf",
+   "ergebnis": "online, Inhalt nicht auslesbar"
   },
   {
-   "name": "Websuche (Brave)",
+   "name": "Jagdschulatlas / WaidScout / Deutsches Jagdportal",
+   "url": "https://www.jagdschulatlas.de/",
+   "ergebnis": "bekannte Anzeigen bestätigt, keine neuen gesucht"
+  },
+  {
+   "name": "Zeitschriften-Jagdmärkte, markt.de, Foren, Hegeringe, Kreisjägerschaften (außer Lauenburg)",
    "url": "",
-   "ergebnis": "nur mit lokaler KI – in diesem Lauf übersprungen (Kontingent geschont)"
-  },
-  {
-   "name": "Deutsches Jagdportal",
-   "url": "https://www.deutsches-jagdportal.de/",
-   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 500)"
+   "ergebnis": "heute nicht gezielt abgefragt"
   }
  ]
 };

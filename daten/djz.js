@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-16T11:51",
+ "stand": "2026-12-16T01:41",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,13 +7,6 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
-  {
-   "date": "2026-12-16",
-   "title": "Wildrücken zubereiten: Rezept für Rehrücken, Dam-, Rot- oder Schwarzwildrücken",
-   "tag": "Wildbret",
-   "url": "https://www.jaegermagazin.de/jaeger-praxis/wildrezepte/wildruecken-zubereiten-rezept-fuer-rehruecken-dam-rot-oder-schwarzwildruecken/",
-   "quelle": "Jägermagazin"
-  },
   {
    "date": "2026-12-15",
    "title": "Lavendel gegen Wildschweine: Rentner droht Ordnungsgeld",
