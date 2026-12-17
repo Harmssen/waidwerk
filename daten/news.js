@@ -1,6 +1,13 @@
 window.NEWS_FEED = {
- "stand": "2026-12-17T06:30",
+ "stand": "2026-12-17T12:13",
  "ljv": [
+  {
+   "date": "2026-12-17",
+   "tag": "Jagdhornblasen",
+   "title": "Rückblick: Jugendbläserfreizeit 2026",
+   "text": "Zur 13. Jugend-Bläser-Freizeit vom 25.-27. September 2026 konnte die Landesbläserobfrau, Mandi-Rose Wargenau-Hahn, über 30 Kinder und Jugendliche bei bestem Wetter im Wildpark Eekholt begrüßen.",
+   "url": "https://ljv-sh.de/rueckblick-jugendblaeserfreizeit-2026/"
+  },
   {
    "date": "2026-12-16",
    "tag": "Jagdhornblasen",
@@ -56,13 +63,6 @@ window.NEWS_FEED = {
    "title": "Junge Jäger Schleswig-Holstein: Einladung zur digitalen Jugendversammlung",
    "text": "Am Montag, den 21. Dezember 2026 um 19.00 Uhr, findet die diesjährige Jugendversammlung der Jungen Jäger Schleswig-Holstein in digitaler Form statt.",
    "url": "https://ljv-sh.de/junge-jaeger-schleswig-holstein-einladung-zur-digitalen-jugendversammlung/"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "Tiergesundheit",
-   "title": "Geflügelpest: Aufruf zur Untersuchung von Raubwild",
-   "text": "Aufruf zur Untersuchung von Raubwild im Rahmen der Überwachung der Aviären Influenza Die Aviäre Influenza (HPAI, Geflügelpest, „Vogelgrippe“) ist in der Wildvogelpopulation inzwischen dauerhaft präsent.",
-   "url": "https://ljv-sh.de/raubwild-gefluegelpest/"
   }
  ],
  "kjs": [
