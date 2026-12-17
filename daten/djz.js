@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-16T16:36",
+ "stand": "2026-12-17T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-17",
+   "title": "Wolf jagt Katze und landet in Kebab-Restaurant",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolf-jagt-katze-und-landet-in-kebab-restaurant/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-16",
    "title": "Wildrücken zubereiten: Rezept für Rehrücken, Dam-, Rot- oder Schwarzwildrücken",
@@ -258,13 +265,6 @@ window.DJZ = {
    "tag": "Recht",
    "url": "https://www.jagdverband.de/blog/article/gerichtsurteil-keine-obergrenze-fuer-jagdgewehre/",
    "quelle": "DJV"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "Zivilcouragepreis für vier Jäger nach erfolgreicher Fahndung",
-   "tag": "Jagd",
-   "url": "https://djz.de/zivilcouragepreis-fuer-vier-jaeger-nach-erfolgreicher-fahndung/",
-   "quelle": "DJZ"
   }
  ]
 };
