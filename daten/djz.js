@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-17T12:13",
+ "stand": "2026-12-18T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -8,11 +8,39 @@ window.DJZ = {
  ],
  "meldungen": [
   {
+   "date": "2026-12-18",
+   "title": "Wildschadensfonds Kärnten: Wolf verursacht die meisten Schäden",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wildschadensfonds-kaernten-wolf-verursacht-die-meisten-schaeden/",
+   "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Johanna Clermont: Ermittlungen nach Jagd in der Ukraine",
+   "tag": "Recht",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/johanna-clermont-ermittlungen-nach-jagd-in-der-ukraine/",
+   "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Wolfsjagd: Hornisgrinde-Wolf greift Hund an",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolfsjagd-hornisgrinde-wolf-greift-hund-an/",
+   "quelle": "Jägermagazin"
+  },
+  {
    "date": "2026-12-17",
    "title": "Wolf jagt Katze und landet in Kebab-Restaurant",
    "tag": "Wolf",
    "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolf-jagt-katze-und-landet-in-kebab-restaurant/",
    "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Risiko von verwaisten Rotwildkälbern senken",
+   "tag": "Jagd",
+   "url": "https://www.jagdverband.de/blog/article/risiko-von-verwaisten-rotwildkaelbern-senken/",
+   "quelle": "DJV"
   },
   {
    "date": "2026-12-16",
@@ -244,27 +272,6 @@ window.DJZ = {
    "tag": "Recht",
    "url": "https://djz.de/bw-wildschwein-nach-wildunfall-gestohlen-polizei-sucht-zeugen/",
    "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Tirol: Junge Gams gewildert – Täter nimmt Haupt und Blatt mit",
-   "tag": "Jagd",
-   "url": "https://djz.de/tirol-junge-gams-gewildert-taeter-nimmt-haupt-und-blatt-mit/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Europaweites Bleischrotverbot ab 7. Dezember 2033",
-   "tag": "Recht",
-   "url": "https://www.jagdverband.de/blog/article/europaweites-bleischrotverbot-ab-7-dezember-2033/",
-   "quelle": "DJV"
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Gerichtsurteil: keine Obergrenze für Jagdgewehre",
-   "tag": "Recht",
-   "url": "https://www.jagdverband.de/blog/article/gerichtsurteil-keine-obergrenze-fuer-jagdgewehre/",
-   "quelle": "DJV"
   }
  ]
 };
