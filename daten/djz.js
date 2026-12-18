@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-18T11:32",
+ "stand": "2026-12-18T13:28",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-18",
+   "title": "Bedürfnisprüfung für Jäger: VG-Urteil ist rechtskräftig",
+   "tag": "Recht",
+   "url": "https://www.jaegermagazin.de/artikel/beduerfnispruefung-fuer-jaeger-vg-urteil-ist-rechtskraeftig/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-18",
    "title": "Wildschadensfonds Kärnten: Wolf verursacht die meisten Schäden",

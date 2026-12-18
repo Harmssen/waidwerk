@@ -1,6 +1,29 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-18T11:33",
+ "stand": "2026-12-18T13:51",
  "angebote": [
+  {
+   "titel": "Begehungsscheine im Fürstlichen Forst (Südwestfalen)",
+   "art": "Begehungsschein",
+   "region": "Schleswig-Holstein",
+   "ort": "Sauerland (Hagen, Iserlohn, Letmathe, Schwerte, Wetter, Herdecke, Witten, Dortmund, Holzwickede, Castrop-Rauxel, Lünen,",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Rehwild",
+    "Schwarzwild",
+    "Damwild",
+    "Raubwild"
+   ],
+   "anbieter": "Fürstlich zu Bentheim-Tecklenburgische Forstverwaltung",
+   "quelle": "fuerstlichesforstamt.de",
+   "url": "https://fuerstlichesforstamt.de/begehungsscheine-revier-suedwestfalen/",
+   "datum": "",
+   "wildbret": "teilweise",
+   "wildbret_info": "",
+   "beschreibung": "Das Fürstliche Forstamt bietet Begehungsscheine für drei Jagdreviere im Sauerland an, die an bestimmte Revierbereiche gebunden sind. Es werden Schwarzwild, Rehwild, Damwild und Raubwild gejagt, mit unbegrenzten Abschüssen bei Frischlingen, Kitzen und Überläufern. Die Reviere liegen zentral und sind gut über die Autobahnen A45 und A46 erreichbar.",
+   "zuerst_gesehen": "2026-12-18",
+   "zuletzt_gesehen": "2026-12-18"
+  },
   {
    "titel": "Jungjäger für eigenen Revierteil gesucht (PLZ 21***, Raum Hamburg-Süd bis Lüneburg)",
    "art": "Jagdbeteiligung",
@@ -1320,7 +1343,17 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Websuche (Brave)",
    "url": "",
-   "ergebnis": "nur mit lokaler KI – in diesem Lauf übersprungen (Kontingent geschont)"
+   "ergebnis": "20 Abfragen (Begehungsschein zu vergeben, Begehungsschein, Jagderlaubnisschein Forstamt, Pirschbezirk zu vergeben, Mitjäger gesucht Revier), 379 Treffer, 216 neue Seiten, 4 geholt, 2 von der KI gelesen, 1 Angebote; 20 Anfragen heute, 140 im Monat 2026-12 (Limit 900)"
+  },
+  {
+   "name": "KI – bekannte Seiten frisch gelesen",
+   "url": "",
+   "ergebnis": "0 Seiten, 0 mit neuen Angaben"
+  },
+  {
+   "name": "Lokale KI (Ollama)",
+   "url": "",
+   "ergebnis": "ministral-3:8b: 2 Anfragen in 1239 s"
   },
   {
    "name": "Deutsches Jagdportal",
