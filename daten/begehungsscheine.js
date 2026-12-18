@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-18T14:08",
+ "stand": "2026-12-18T13:51",
  "angebote": [
   {
    "titel": "Begehungsscheine im Fürstlichen Forst (Südwestfalen)",
@@ -1303,7 +1303,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Bestand (bekannte Seiten erneut geprüft)",
    "url": "",
-   "ergebnis": "58 von 62 Seiten weiter erreichbar; nicht mehr erreichbar: Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Jungjäger für eigenen Revierteil gesucht (PLZ-Gebi, Mitjäger für Hochwildrevier zwischen Ratzeburg und"
+   "ergebnis": "57 von 61 Seiten weiter erreichbar; nicht mehr erreichbar: Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Jungjäger für eigenen Revierteil gesucht (PLZ-Gebi, Mitjäger für Hochwildrevier zwischen Ratzeburg und"
   },
   {
    "name": "Waidscout (begehungsschein)",
@@ -1343,7 +1343,17 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Websuche (Brave)",
    "url": "",
-   "ergebnis": "nur mit lokaler KI – in diesem Lauf übersprungen (Kontingent geschont)"
+   "ergebnis": "20 Abfragen (Begehungsschein zu vergeben, Begehungsschein, Jagderlaubnisschein Forstamt, Pirschbezirk zu vergeben, Mitjäger gesucht Revier), 379 Treffer, 216 neue Seiten, 4 geholt, 2 von der KI gelesen, 1 Angebote; 20 Anfragen heute, 140 im Monat 2026-12 (Limit 900)"
+  },
+  {
+   "name": "KI – bekannte Seiten frisch gelesen",
+   "url": "",
+   "ergebnis": "0 Seiten, 0 mit neuen Angaben"
+  },
+  {
+   "name": "Lokale KI (Ollama)",
+   "url": "",
+   "ergebnis": "ministral-3:8b: 2 Anfragen in 1239 s"
   },
   {
    "name": "Deutsches Jagdportal",
