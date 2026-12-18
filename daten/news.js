@@ -1,6 +1,13 @@
 window.NEWS_FEED = {
- "stand": "2026-12-18T06:30",
+ "stand": "2026-12-18T11:32",
  "ljv": [
+  {
+   "date": "2026-12-18",
+   "tag": "Tiergesundheit",
+   "title": "Geflügelpest: Aktives Wildvogelmonitoring",
+   "text": "Aktives Wildvogelmonitoring auf Geflügelpest – Hinweise zu Federwild Die hochpathogene aviäre Influenza (HPAI, Geflügelpest, „Vogelgrippe“) ist in der Wildvogelpopulation inzwischen dauerhaft präsent.",
+   "url": "https://ljv-sh.de/gefluegelpest-aktives-wildvogelmonitoring/"
+  },
   {
    "date": "2026-12-17",
    "tag": "Jagdhornblasen",

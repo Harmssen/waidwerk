@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-18T06:30",
+ "stand": "2026-12-18T11:32",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -13,6 +13,13 @@ window.DJZ = {
    "tag": "Wolf",
    "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wildschadensfonds-kaernten-wolf-verursacht-die-meisten-schaeden/",
    "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Wildtierfreundlich ins neue Jahr starten",
+   "tag": "Naturschutz",
+   "url": "https://www.jagdverband.de/blog/article/wildtierfreundlich-ins-neue-jahr-starten/",
+   "quelle": "DJV"
   },
   {
    "date": "2026-12-17",
