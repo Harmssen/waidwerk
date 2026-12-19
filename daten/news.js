@@ -1,6 +1,13 @@
 window.NEWS_FEED = {
- "stand": "2026-12-18T13:28",
+ "stand": "2026-12-19T06:30",
  "ljv": [
+  {
+   "date": "2026-12-18",
+   "tag": "Naturschutz",
+   "title": "Rehkitzrettung: LJV begrüßt Fortsetzung der Drohnenförderung",
+   "text": "Bundesministerium stellt 1,8 Millionen Euro für den Tierschutz bereit Flintbek, 18.12.2026 – Das Bundesministerium für Landwirtschaft, Ernährung und Heimat (BMLEH) setzt die Förderung von Drohnen zur Wildtier- und Rehkitzrettung auch im Jahr 2027 fort.",
+   "url": "https://ljv-sh.de/rehkitzrettung-ljv-begruesst-fortsetzung-der-drohnenfoerderung/"
+  },
   {
    "date": "2026-12-18",
    "tag": "Tiergesundheit",
@@ -63,13 +70,6 @@ window.NEWS_FEED = {
    "title": "Liste der anerkannten Nachsuchengespanne",
    "text": "Unsere anerkannten Nachsuchenführerinnen und -führer leisten gemeinsam mit ihren ausgebildeten Schweißhunden eine unverzichtbare Arbeit im Sinne des Tierschutzes.",
    "url": "https://ljv-sh.de/nachsuche/"
-  },
-  {
-   "date": "2026-12-04",
-   "tag": "Junge Jäger SH",
-   "title": "Junge Jäger Schleswig-Holstein: Einladung zur digitalen Jugendversammlung",
-   "text": "Am Montag, den 21. Dezember 2026 um 19.00 Uhr, findet die diesjährige Jugendversammlung der Jungen Jäger Schleswig-Holstein in digitaler Form statt.",
-   "url": "https://ljv-sh.de/junge-jaeger-schleswig-holstein-einladung-zur-digitalen-jugendversammlung/"
   }
  ],
  "kjs": [

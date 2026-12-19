@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-18T13:28",
+ "stand": "2026-12-19T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-19",
+   "title": "Neue Repetierbüchse: PEACE ORS-1 Forest im Test",
+   "tag": "Ausrüstung",
+   "url": "https://www.jaegermagazin.de/jagdausruestung/neue-repetierbuechse-peace-ors-1-forest-im-test/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-18",
    "title": "Bedürfnisprüfung für Jäger: VG-Urteil ist rechtskräftig",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "Jagdtragödie in Italien: Geschoss traf Neffen",
    "tag": "Jagd",
    "url": "https://djz.de/jagdtragoedie-in-italien-geschoss-traf-neffen/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-18",
-   "title": "BW: Wildschwein nach Wildunfall gestohlen – Polizei sucht Zeugen",
-   "tag": "Recht",
-   "url": "https://djz.de/bw-wildschwein-nach-wildunfall-gestohlen-polizei-sucht-zeugen/",
    "quelle": "DJZ"
   }
  ]
