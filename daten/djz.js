@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-19T11:24",
+ "stand": "2026-12-20T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,20 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-20",
+   "title": "Fasan zum Fest – speckummaltelt auf Obst-Gemüse-Bett",
+   "tag": "Wildbret",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/wildrezepte/fasan-auf-obst-gemuese-bett/",
+   "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Jagdstrecke Bayern: Rekord bei Gänsen, Reh und Sau",
+   "tag": "Jagd",
+   "url": "https://www.jaegermagazin.de/artikel/jagdstrecke-bayern-rekord-bei-gaensen-reh-und-sau/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-19",
    "title": "Neue Repetierbüchse: PEACE ORS-1 Forest im Test",
@@ -271,20 +285,6 @@ window.DJZ = {
    "title": "Noblex: jetzt 1000€ gespart bis zum 30.11.2026!",
    "tag": "Jagd",
    "url": "https://djz.de/black-week-bei-noblex-hybrid-zielfernrohr-fuer-699-statt-1699/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Jagdhund bei Drückjagd erschossen – Polizei ermittelt",
-   "tag": "Recht",
-   "url": "https://djz.de/jagdhund-bei-drueckjagd-erschossen-polizei-ermittelt/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "Jagdtragödie in Italien: Geschoss traf Neffen",
-   "tag": "Jagd",
-   "url": "https://djz.de/jagdtragoedie-in-italien-geschoss-traf-neffen/",
    "quelle": "DJZ"
   }
  ]
