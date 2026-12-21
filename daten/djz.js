@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-21T06:30",
+ "stand": "2026-12-21T13:25",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -13,6 +13,20 @@ window.DJZ = {
    "tag": "Wolf",
    "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolfsabschuss-streit-um-brief-der-eu-kommission/",
    "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "1,8 Millionen Euro für Rehkitzrettung: BMLEH setzt Drohnenförderung fort",
+   "tag": "Ausrüstung",
+   "url": "https://www.jagdverband.de/blog/article/18-millionen-euro-fuer-rehkitzrettung-bmleh-setzt-drohnenfoerderung-fort/",
+   "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "DJV und JGHV veröffentlichen Leitfaden zur Jagdhundeausbildung",
+   "tag": "Jagdhunde",
+   "url": "https://www.jagdverband.de/blog/article/djv-und-jghv-veroeffentlichen-leitfaden-zur-jagdhundeausbildung/",
+   "quelle": "DJV"
   },
   {
    "date": "2026-12-20",
@@ -271,20 +285,6 @@ window.DJZ = {
    "title": "Geflügelpest: DJV ruft zu erhöhter Wachsamkeit auf",
    "tag": "Tiergesundheit",
    "url": "https://www.jagdverband.de/blog/article/gefluegelpest-djv-ruft-zu-erhoehter-wachsamkeit-auf/",
-   "quelle": "DJV"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Wildschwein auf Stadttour: Polizei und Feuerwehr rücken an",
-   "tag": "Recht",
-   "url": "https://djz.de/wildschwein-auf-stadttour-polizei-und-feuerwehr-ruecken-an/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Politik soll den Waffen‑Schwarzmarkt ins Visier nehmen",
-   "tag": "Ausrüstung",
-   "url": "https://www.jagdverband.de/blog/article/politik-soll-den-waffen-schwarzmarkt-ins-visier-nehmen/",
    "quelle": "DJV"
   }
  ]

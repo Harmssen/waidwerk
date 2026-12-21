@@ -1,6 +1,13 @@
 window.NEWS_FEED = {
- "stand": "2026-12-21T06:30",
+ "stand": "2026-12-21T13:25",
  "ljv": [
+  {
+   "date": "2026-12-21",
+   "tag": "Jagd",
+   "title": "Geschäftsstelle: Erreichbarkeit über die Weihnachtsfeiertage und den Jahreswechsel",
+   "text": "Die Geschäftsstelle des Landesjagdverbandes Schleswig-Holstein e. V. bleibt vom 24. Dezember 2026 bis einschließlich 3. Januar 2027 geschlossen. Ab Montag, dem 4.",
+   "url": "https://ljv-sh.de/ljv-geschaeftsstelle-ist-zwischen-den-jahren-geschlossen/"
+  },
   {
    "date": "2026-12-18",
    "tag": "Naturschutz",
@@ -63,13 +70,6 @@ window.NEWS_FEED = {
    "title": "JagdSH: Die neue Mitglieder-App des Landesjagdverbandes ist da!",
    "text": "Der Landesjagdverband Schleswig-Holstein (LJV) wird noch digitaler!",
    "url": "https://ljv-sh.de/jagdsh-die-neue-mitglieder-app-des-landesjagdverbandes-ist-da/"
-  },
-  {
-   "date": "2026-12-08",
-   "tag": "Jagdhundewesen",
-   "title": "Liste der anerkannten Nachsuchengespanne",
-   "text": "Unsere anerkannten Nachsuchenführerinnen und -führer leisten gemeinsam mit ihren ausgebildeten Schweißhunden eine unverzichtbare Arbeit im Sinne des Tierschutzes.",
-   "url": "https://ljv-sh.de/nachsuche/"
   }
  ],
  "kjs": [
