@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-22T06:46",
+ "stand": "2026-12-22T13:13",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -13,6 +13,13 @@ window.DJZ = {
    "tag": "Schwarzwild",
    "url": "https://www.jaegermagazin.de/jaeger-praxis/praxistipps/die-bache-im-visier-wann-ist-ein-bachenabschuss-sinnvoll/",
    "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "IUCN-Analyse: Artenschutz durch verantwortungsvolle Auslandsjagd",
+   "tag": "Ausrüstung",
+   "url": "https://www.jagdverband.de/blog/article/iucn-analyse-artenschutz-durch-verantwortungsvolle-auslandsjagd/",
+   "quelle": "DJV"
   },
   {
    "date": "2026-12-21",
@@ -279,13 +286,6 @@ window.DJZ = {
    "tag": "Jagd",
    "url": "https://djz.de/bw-drueckjagdstand-bei-rheinau-gestohlen/",
    "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Adventszeit wird wild: Rezepte und Tipps für die Festtage",
-   "tag": "Wildbret",
-   "url": "https://www.jagdverband.de/blog/article/adventszeit-wird-wild-rezepte-und-tipps-fuer-die-festtage/",
-   "quelle": "DJV"
   }
  ]
 };
