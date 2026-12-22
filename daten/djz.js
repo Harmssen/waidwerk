@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-21T13:25",
+ "stand": "2026-12-22T06:46",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -8,11 +8,25 @@ window.DJZ = {
  ],
  "meldungen": [
   {
+   "date": "2026-12-22",
+   "title": "Die Bache im Visier: Wann ist ein Bachenabschuss sinnvoll?",
+   "tag": "Schwarzwild",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/praxistipps/die-bache-im-visier-wann-ist-ein-bachenabschuss-sinnvoll/",
+   "quelle": "Jägermagazin"
+  },
+  {
    "date": "2026-12-21",
    "title": "Wolfsabschuss: Streit um Brief der EU-Kommission",
    "tag": "Wolf",
    "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolfsabschuss-streit-um-brief-der-eu-kommission/",
    "quelle": "Jägermagazin"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Erst zwei Bundesländer mit Managementplan für Wolf",
+   "tag": "Wolf",
+   "url": "https://www.jagdverband.de/blog/article/erst-zwei-bundeslaender-mit-managementplan-fuer-wolf/",
+   "quelle": "DJV"
   },
   {
    "date": "2026-12-21",
@@ -271,20 +285,6 @@ window.DJZ = {
    "title": "Adventszeit wird wild: Rezepte und Tipps für die Festtage",
    "tag": "Wildbret",
    "url": "https://www.jagdverband.de/blog/article/adventszeit-wird-wild-rezepte-und-tipps-fuer-die-festtage/",
-   "quelle": "DJV"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Schweiz: Wolf illegal als Hund eingeführt und im Garten gehalten",
-   "tag": "Wolf",
-   "url": "https://djz.de/schweiz-wolf-illegal-als-hund-eingefuehrt-und-im-garten-gehalten/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Geflügelpest: DJV ruft zu erhöhter Wachsamkeit auf",
-   "tag": "Tiergesundheit",
-   "url": "https://www.jagdverband.de/blog/article/gefluegelpest-djv-ruft-zu-erhoehter-wachsamkeit-auf/",
    "quelle": "DJV"
   }
  ]
