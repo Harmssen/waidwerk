@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-22T13:13",
+ "stand": "2026-12-23T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-23",
+   "title": "Butterweiche Wildschweinrippchen mit gebratenem Grünkohl und Quetschkartoffeln",
+   "tag": "Wildbret",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/wildrezepte/wildschweinrippchen-mit-gruenkohl-und-quetschkartoffeln/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-22",
    "title": "Die Bache im Visier: Wann ist ein Bachenabschuss sinnvoll?",
@@ -107,17 +114,17 @@ window.DJZ = {
   },
   {
    "date": "2026-12-17",
-   "title": "Wolf jagt Katze und landet in Kebab-Restaurant",
-   "tag": "Wolf",
-   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolf-jagt-katze-und-landet-in-kebab-restaurant/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-17",
    "title": "Risiko von verwaisten Rotwildkälbern senken",
    "tag": "Jagd",
    "url": "https://www.jagdverband.de/blog/article/risiko-von-verwaisten-rotwildkaelbern-senken/",
    "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Wolf jagt Katze und landet in Kebab-Restaurant",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolf-jagt-katze-und-landet-in-kebab-restaurant/",
+   "quelle": "Jägermagazin"
   },
   {
    "date": "2026-12-16",
@@ -279,13 +286,6 @@ window.DJZ = {
    "tag": "Ausrüstung",
    "url": "https://www.jagdverband.de/blog/article/innenministerkonferenz-djv-und-bzl-fordern-fokus-auf-kampf-gegen-illegale-waffen/",
    "quelle": "DJV"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "BW: Drückjagdstand bei Rheinau gestohlen",
-   "tag": "Jagd",
-   "url": "https://djz.de/bw-drueckjagdstand-bei-rheinau-gestohlen/",
-   "quelle": "DJZ"
   }
  ]
 };
