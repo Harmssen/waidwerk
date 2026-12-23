@@ -1,6 +1,13 @@
 window.NEWS_FEED = {
- "stand": "2026-12-23T06:30",
+ "stand": "2026-12-23T12:54",
  "ljv": [
+  {
+   "date": "2026-12-23",
+   "tag": "schwingenmonitoring",
+   "title": "Video-Tutorial: Enten dokumentieren für die Wissenschaft",
+   "text": "Mit dem Schwingenmonitoring können Jägerinnen und Jäger einen wichtigen Beitrag zur wissenschaftlichen Erfassung unserer heimischen Entenbesätze leisten.",
+   "url": "https://ljv-sh.de/video-tutorial-enten-dokumentieren-fuer-die-wissenschaft/"
+  },
   {
    "date": "2026-12-21",
    "tag": "Jagd",
@@ -63,13 +70,6 @@ window.NEWS_FEED = {
    "title": "Schwarzwildgatter: Wechsel in der Gatterleitung",
    "text": "Nach vielen Jahren engagierter Arbeit gibt Hans-Günter Ehlers sein Amt als Gattermeister des Schwarzwildgatters Segeberger Heide ab.",
    "url": "https://ljv-sh.de/schwarzwildgatter-wechsel-in-der-gatterleitung/"
-  },
-  {
-   "date": "2026-12-09",
-   "tag": "Verband",
-   "title": "JagdSH: Die neue Mitglieder-App des Landesjagdverbandes ist da!",
-   "text": "Der Landesjagdverband Schleswig-Holstein (LJV) wird noch digitaler!",
-   "url": "https://ljv-sh.de/jagdsh-die-neue-mitglieder-app-des-landesjagdverbandes-ist-da/"
   }
  ],
  "kjs": [
