@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-23T12:54",
+ "stand": "2026-12-24T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-24",
+   "title": "Kehrt der Elch nach Deutschland zurück?",
+   "tag": "Naturschutz",
+   "url": "https://www.jaegermagazin.de/wildarten/kehrt-der-elch-nach-deutschland-zurueck/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-23",
    "title": "Butterweiche Wildschweinrippchen mit gebratenem Grünkohl und Quetschkartoffeln",
@@ -107,17 +114,17 @@ window.DJZ = {
   },
   {
    "date": "2026-12-17",
-   "title": "Wolfsjagd: Hornisgrinde-Wolf greift Hund an",
-   "tag": "Wolf",
-   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolfsjagd-hornisgrinde-wolf-greift-hund-an/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-17",
    "title": "Risiko von verwaisten Rotwildkälbern senken",
    "tag": "Jagd",
    "url": "https://www.jagdverband.de/blog/article/risiko-von-verwaisten-rotwildkaelbern-senken/",
    "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Wolfsjagd: Hornisgrinde-Wolf greift Hund an",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolfsjagd-hornisgrinde-wolf-greift-hund-an/",
+   "quelle": "Jägermagazin"
   },
   {
    "date": "2026-12-17",
@@ -279,13 +286,6 @@ window.DJZ = {
    "tag": "Wolf",
    "url": "https://djz.de/brandenburg-setzt-wolfsmanagementplan-vorerst-aus/",
    "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Innenministerkonferenz: DJV und BZL fordern Fokus auf Kampf gegen illegale Waffen",
-   "tag": "Ausrüstung",
-   "url": "https://www.jagdverband.de/blog/article/innenministerkonferenz-djv-und-bzl-fordern-fokus-auf-kampf-gegen-illegale-waffen/",
-   "quelle": "DJV"
   }
  ]
 };
