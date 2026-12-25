@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-24T13:01",
+ "stand": "2026-12-25T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-25",
+   "title": "Mediterraner Nutria-Burger: Rezept und Tipps zur Zubereitung",
+   "tag": "Wildbret",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/wildrezepte/mediterraner-nutria-burger/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-24",
    "title": "Kehrt der Elch nach Deutschland zurück?",
@@ -107,17 +114,17 @@ window.DJZ = {
   },
   {
    "date": "2026-12-17",
-   "title": "Johanna Clermont: Ermittlungen nach Jagd in der Ukraine",
-   "tag": "Recht",
-   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/johanna-clermont-ermittlungen-nach-jagd-in-der-ukraine/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-17",
    "title": "Risiko von verwaisten Rotwildkälbern senken",
    "tag": "Jagd",
    "url": "https://www.jagdverband.de/blog/article/risiko-von-verwaisten-rotwildkaelbern-senken/",
    "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Johanna Clermont: Ermittlungen nach Jagd in der Ukraine",
+   "tag": "Recht",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/johanna-clermont-ermittlungen-nach-jagd-in-der-ukraine/",
+   "quelle": "Jägermagazin"
   },
   {
    "date": "2026-12-17",
@@ -279,13 +286,6 @@ window.DJZ = {
    "tag": "Wildbret",
    "url": "https://www.jagdverband.de/blog/article/neue-rezepte-fuer-wild-aus-dem-topf/",
    "quelle": "DJV"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Brandenburg setzt Wolfsmanagementplan vorerst aus",
-   "tag": "Wolf",
-   "url": "https://djz.de/brandenburg-setzt-wolfsmanagementplan-vorerst-aus/",
-   "quelle": "DJZ"
   }
  ]
 };
