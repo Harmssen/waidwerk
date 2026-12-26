@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-25T12:52",
+ "stand": "2026-12-26T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-26",
+   "title": "Kipplaufbüchse: Verschlüsse, Kaliber, Vor- und Nachteile",
+   "tag": "Ausrüstung",
+   "url": "https://www.jaegermagazin.de/jagdausruestung/kipplaufbuechse-verschluesse-kaliber-vor-und-nachteile/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-25",
    "title": "Mediterraner Nutria-Burger: Rezept und Tipps zur Zubereitung",
@@ -100,17 +107,17 @@ window.DJZ = {
   },
   {
    "date": "2026-12-18",
-   "title": "Wildschadensfonds Kärnten: Wolf verursacht die meisten Schäden",
-   "tag": "Wolf",
-   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wildschadensfonds-kaernten-wolf-verursacht-die-meisten-schaeden/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-18",
    "title": "Wildtierfreundlich ins neue Jahr starten",
    "tag": "Naturschutz",
    "url": "https://www.jagdverband.de/blog/article/wildtierfreundlich-ins-neue-jahr-starten/",
    "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Wildschadensfonds Kärnten: Wolf verursacht die meisten Schäden",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wildschadensfonds-kaernten-wolf-verursacht-die-meisten-schaeden/",
+   "quelle": "Jägermagazin"
   },
   {
    "date": "2026-12-17",
@@ -279,13 +286,6 @@ window.DJZ = {
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84QTlkMTA1VnFzcUdtN05ScEt5S2FVa2pBcjI3X2xKcW15TUR1Y0ZEVzl1ZjZvMWhNQndYdl93eDlHbnExcVBSNmtpUDZEdHdSZ2hkajFoZVdFT2pIUDV6QlJkMGkxVlFkeU02T2Z0bVNzclBLd2FEMi1qbFdBZw?oc=5",
    "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Neue Rezepte für Wild aus dem Topf",
-   "tag": "Wildbret",
-   "url": "https://www.jagdverband.de/blog/article/neue-rezepte-fuer-wild-aus-dem-topf/",
-   "quelle": "DJV"
   }
  ]
 };
