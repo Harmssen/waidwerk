@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-26T06:30",
+ "stand": "2026-12-26T12:20",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-26",
+   "title": "Gänsejagd: Polizei stoppt angetrunkenen Jäger",
+   "tag": "Recht",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/gaensejagd-polizei-stoppt-angetrunkenen-jaeger/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-26",
    "title": "Kipplaufbüchse: Verschlüsse, Kaliber, Vor- und Nachteile",
@@ -100,17 +107,17 @@ window.DJZ = {
   },
   {
    "date": "2026-12-18",
-   "title": "Bedürfnisprüfung für Jäger: VG-Urteil ist rechtskräftig",
-   "tag": "Recht",
-   "url": "https://www.jaegermagazin.de/artikel/beduerfnispruefung-fuer-jaeger-vg-urteil-ist-rechtskraeftig/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-18",
    "title": "Wildtierfreundlich ins neue Jahr starten",
    "tag": "Naturschutz",
    "url": "https://www.jagdverband.de/blog/article/wildtierfreundlich-ins-neue-jahr-starten/",
    "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Bedürfnisprüfung für Jäger: VG-Urteil ist rechtskräftig",
+   "tag": "Recht",
+   "url": "https://www.jaegermagazin.de/artikel/beduerfnispruefung-fuer-jaeger-vg-urteil-ist-rechtskraeftig/",
+   "quelle": "Jägermagazin"
   },
   {
    "date": "2026-12-18",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "40 Jahre JAGEN UND FISCHEN: Jubiläumsmesse im Januar 2027",
    "tag": "Brauchtum",
    "url": "https://djz.de/40-jahre-jagen-und-fischen-jubilaeumsmesse-im-januar-2027/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "40 Jahre JAGEN UND FISCHEN: Jubiläumsmesse im Januar 2027 - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84QTlkMTA1VnFzcUdtN05ScEt5S2FVa2pBcjI3X2xKcW15TUR1Y0ZEVzl1ZjZvMWhNQndYdl93eDlHbnExcVBSNmtpUDZEdHdSZ2hkajFoZVdFT2pIUDV6QlJkMGkxVlFkeU02T2Z0bVNzclBLd2FEMi1qbFdBZw?oc=5",
    "quelle": "DJZ"
   }
  ]
