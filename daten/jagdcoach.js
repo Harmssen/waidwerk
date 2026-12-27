@@ -3,7 +3,7 @@
    und sind in der Tablet-Einzeldatei eingebettet (window.JC_PDF, tablet_bauen.py).
    "lokal": false würde nur die Inhaltsübersicht ohne PDF-Links zeigen. */
 window.JAGDCOACH = {
-  "stand": "2026-11-27",
+  "stand": "2026-12-27",
   "lokal": true,
   "quelle": "Jagdcoach Club",
   "ordner": "dokumente/jagdcoach/",
@@ -11,7 +11,8 @@ window.JAGDCOACH = {
     { "id": "treib", "titel": "Treibjagd · Basics", "sub": "Flinte, Niederwild, Gesellschaftsjagd – Blatt für Blatt", "farbe": "#A0CE4E" },
     { "id": "druck", "titel": "Drückjagd · Jungjäger-Serie", "sub": "Büchse, Schalenwild – Teil 1 bis 6 in der Reihenfolge des Jagdtags", "farbe": "#E7A33C" },
     { "id": "spick", "titel": "Spickzettel & Merkblätter", "sub": "Zum Ausdrucken und Mitnehmen auf den Stand", "farbe": "#5BA9D6" },
-    { "id": "recht", "titel": "Recht, Verträge & Reisen", "sub": "Muster, Formulare, Waffe im Ausland", "farbe": "#C95D63" }
+    { "id": "recht", "titel": "Recht, Verträge & Reisen", "sub": "Muster, Formulare, Waffe im Ausland", "farbe": "#C95D63" },
+    { "id": "argumente", "titel": "Jagd erklären", "sub": "Argumente mit Belegen für Gespräche mit Kritikern – von Waidwerk Steinburg", "farbe": "#7DA23B" }
   ],
   "dokumente": [
     { "g": "treib", "nr": "Blatt 02", "titel": "Vorbereitung & Packliste", "seiten": 1, "datei": "Treibjagd-Basics_02_Vorbereitung-und-Packliste.pdf",
@@ -56,6 +57,9 @@ window.JAGDCOACH = {
     { "g": "recht", "nr": "Muster", "titel": "Jagderlaubnisvertrag (entgeltlich)", "seiten": 3, "datei": "Muster_Jagderlaubnisvertrag.pdf",
       "kurz": "Rechtlicher Leitfaden zur Wildbretübernahme plus Übersicht zum entgeltlichen Begehungsschein.", "phase": "Recht", "tags": "jagderlaubnis vertrag entgeltlich wildbret aneignung muster" },
     { "g": "recht", "nr": "Leitfaden", "titel": "Mit der Waffe zur Jagd ins Ausland", "seiten": 2, "datei": "Feuerwaffenpass_Jagdcoach.pdf",
-      "kurz": "Der Europäische Feuerwaffenpass: was er ist, wie man ihn bekommt, was vor jeder Jagdreise zu beachten ist.", "phase": "Recht", "tags": "feuerwaffenpass ausland jagdreise waffe europa" }
+      "kurz": "Der Europäische Feuerwaffenpass: was er ist, wie man ihn bekommt, was vor jeder Jagdreise zu beachten ist.", "phase": "Recht", "tags": "feuerwaffenpass ausland jagdreise waffe europa" },
+
+    { "g": "argumente", "nr": "Waidwerk", "titel": "Warum wir jagen", "seiten": 11, "datei": "Warum-wir-jagen_Waidwerk.pdf",
+      "kurz": "Schalen-, Nieder-, Raub- und Federwild einfach erklärt: Wald, Seuchen, Artenschutz, Bauern, Tierschutz – mit Studien, Zahlen aller Bundesländer und Schwerpunkt Schleswig-Holstein, dazu Pro und Contra aus einem WDR-Bericht und Antworten auf häufige Einwände.", "phase": "Wissen", "tags": "argumente kritiker hater jagdgegner warum jagd notwendig hege tierschutz wald verbiss asp waschbär marderhund fuchs gänse rebhuhn schleswig-holstein bundesländer studien quellen wdr" }
   ]
 };
