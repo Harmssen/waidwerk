@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-27T06:30",
+ "stand": "2026-12-27T12:31",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-27",
+   "title": "Pseudowut: Siebter Jagdhund in Rheinland-Pfalz gestorben",
+   "tag": "Jagdhunde",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/pseudowut-siebter-jagdhund-in-rheinland-pfalz-gestorben/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-27",
    "title": "Taubensuppe mit Kräuterfrittaten",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "Fuchsbejagung - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE12REFtdWJDTXJjakU4dllzd0ZOeE5zdmFRVXZQclR1VGJRNkxCdDkyMWVTc2FDNVB5a0Q2dnRzbkVXUVE?oc=5",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Deutsche Jagdzeitung",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENnAzUnRjb3NseURvTFI5MjVlYlhCT0NwejM3dkh0YlN4SzNnZXFqSTh0T0RXRkdkeDNXVGhNN1dwYm10TW54b3Jya2U5bnJtT0tSakdGVWYzVE9sV2c?oc=5",
    "quelle": "DJZ"
   }
  ]
