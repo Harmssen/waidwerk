@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-26T12:20",
+ "stand": "2026-12-27T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-27",
+   "title": "Taubensuppe mit Kräuterfrittaten",
+   "tag": "Wildbret",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/wildrezepte/taubensuppe-mit-kraeuterfrittaten/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-26",
    "title": "Gänsejagd: Polizei stoppt angetrunkenen Jäger",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "Deutsche Jagdzeitung",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENnAzUnRjb3NseURvTFI5MjVlYlhCT0NwejM3dkh0YlN4SzNnZXFqSTh0T0RXRkdkeDNXVGhNN1dwYm10TW54b3Jya2U5bnJtT0tSakdGVWYzVE9sV2c?oc=5",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "40 Jahre JAGEN UND FISCHEN: Jubiläumsmesse im Januar 2027",
-   "tag": "Brauchtum",
-   "url": "https://djz.de/40-jahre-jagen-und-fischen-jubilaeumsmesse-im-januar-2027/",
    "quelle": "DJZ"
   }
  ]
