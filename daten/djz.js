@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-27T12:31",
+ "stand": "2026-12-28T06:42",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-28",
+   "title": "Ein unvergesslicher Winterabend am Ententümpel",
+   "tag": "Jagd",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/praxistipps/ein-unvergesslicher-winterabend-am-ententumpel/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-27",
    "title": "Pseudowut: Siebter Jagdhund in Rheinland-Pfalz gestorben",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "Treibjagd in Rossatz: Hund verliert rechte Vorderpfote - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16NkVEQWFjT3ozRUpadHd5TnRWOEVZU3EwTU9GYXFLZG91dUFJUk85djRPUEI2X1dOZzA4bUl4WmhRbTRURWRKdHNYdkZOcklLWW9CVnoycUhUNW41MlFEOVRKbm1VSk9Ra2RtSjY2SXRPaDB2c1NtQQ?oc=5",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Fuchsbejagung - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE12REFtdWJDTXJjakU4dllzd0ZOeE5zdmFRVXZQclR1VGJRNkxCdDkyMWVTc2FDNVB5a0Q2dnRzbkVXUVE?oc=5",
    "quelle": "DJZ"
   }
  ]
