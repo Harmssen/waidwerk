@@ -1,52 +1,111 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2026-12-28T15:10",
+ "stand": "2026-12-29T06:39",
  "angebote": [
+  {
+   "titel": "Begehungsschein im Hochwildrevier bei Faßberg (Südheide)",
+   "art": "Begehungsschein",
+   "region": "Niedersachsen (Nord)",
+   "ort": "LK Celle / Faßberg (Südheide)",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Privat",
+   "quelle": "kleinanzeigen.de",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bgs-jagdmoeglichkeit/3607438234-242-2947",
+   "datum": "2026-12-25",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Privatanbieter vergibt einen Begehungsschein für ein Hochwildrevier in der Südheide (PLZ-Bereich 293..). Bewerbung mit kurzer Vorstellung über die Nachrichtenfunktion, Details dann telefonisch.",
+   "zuerst_gesehen": "2026-12-29",
+   "zuletzt_gesehen": "2026-12-29"
+  },
   {
    "titel": "Langfristige Jagdmöglichkeit im Raum Lüneburg gegen Hegebeitrag",
    "art": "Begehungsschein",
    "region": "Niedersachsen (Nord)",
-   "ort": "PLZ 213**, Raum Lüneburg",
+   "ort": "LK Lüneburg (PLZ 213xx)",
    "entgelt": "entgeltlich",
-   "preis": "Hegebeitrag (Betrag nicht genannt)",
+   "preis": "Hegebeitrag (Höhe nicht genannt)",
    "wildarten": [
-    "Niederwild",
     "Schwarzwild",
-    "Rehwild"
+    "Rehwild",
+    "Raubwild"
    ],
    "anbieter": "Privat",
-   "quelle": "jagdschulatlas.de",
+   "quelle": "Jagdschulatlas Kleinanzeigen",
    "url": "https://www.jagdschulatlas.de/kleinanzeigen/clad13525.html",
    "datum": "2026-12-27",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Langfristige Jagdmöglichkeit im Raum Lüneburg für eine ruhige, erfahrene Jägerin oder einen erfahrenen Jäger gegen Hegebeitrag. Kontakt über das Anzeigenformular.",
+   "beschreibung": "Niederwildrevier mit gutem Schwarz- und Rehwildbestand. Gesucht wird ein ruhiger, erfahrener Ansitzjäger, Raubwild- und Fallenjagd werden erwartet, Pirsch mit Wärmebild ist nicht erlaubt. Anfragen mit Vorstellung (Wohnort max. 50 km um PLZ 213xx) über das Kontaktformular.",
    "zuerst_gesehen": "2026-12-28",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
-   "titel": "Landesforst MV: Jahres- und Wochen-Jagderlaubnisscheine, Standgeld Gesellschaftsjagden",
+   "titel": "Klosterforsten: Jagderlaubnisscheine, Kurzjagd, Einzeljagd, Drückjagd für Hundeführer",
    "art": "Pirschbezirk",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstämter der Landesforst MV",
+   "region": "Niedersachsen (Nord)",
+   "ort": "Klosterforsten Niedersachsen",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Klosterkammer Hannover",
+   "quelle": "klosterkammer.de",
+   "url": "https://www.klosterkammer.de/klosterforsten/wild-jagd/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Die Klosterforsten vergeben vorrangig an regionale Jäger Jagderlaubnisscheine für festgelegte Bezirke. Daneben gibt es Kurzjagderlaubnisse, Einzeljagd auf Trophäenträger und die Drückjagd-Teilnahme für Hundeführer und Nachsuchengespanne. Bewerbung schriftlich über das Jagdportal der Klosterforsten.",
+   "zuerst_gesehen": "2026-12-27",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "SHLF: Jagdbeteiligung und Jagdverpachtung in den Betriebsjagdbezirken",
+   "art": "Pirschbezirk",
+   "region": "Schleswig-Holstein",
+   "ort": "Schleswig-Holsteinische Landesforsten (landesweit)",
    "entgelt": "entgeltlich",
-   "preis": "Jahres-JES ab 600 € (Kat. A) bzw. ab 800 € (Kat. B mit Rot-/Damwild); Wochen-JES",
+   "preis": "siehe Preisliste",
    "wildarten": [
-    "Rehwild",
-    "Schwarzwild",
-    "Muffelwild",
     "Rotwild",
     "Damwild",
-    "Niederwild"
+    "Sikawild",
+    "Schwarzwild",
+    "Rehwild"
    ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
+   "anbieter": "Schleswig-Holsteinische Landesforsten (AöR)",
+   "quelle": "forst-sh.de",
+   "url": "https://www.forst-sh.de/werte/jagd-wild/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Die SHLF beteiligen private Jäger über Jagderlaubnisscheine und Bewegungsjagden und verpachten einzelne Jagdbezirke. Hinweise und Preise stehen im Downloadbereich „Jagd & Wild“.",
+   "zuerst_gesehen": "2026-12-27",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Landesforst MV: Jahres- und Kurzzeit-Jagderlaubnisscheine, Einzelabschüsse, Gesellschaftsjagden",
+   "art": "Pirschbezirk",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Landesforst MV (alle Forstämter)",
+   "entgelt": "entgeltlich",
+   "preis": "Wochenschein 150 € (Reh-, Muffel-, Schwarzwild) bzw. 250 € (mit Dam-/Rotwild) zz",
+   "wildarten": [
+    "Rotwild",
+    "Damwild",
+    "Muffelwild",
+    "Schwarzwild",
+    "Rehwild"
+   ],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/walderlebnis/jagd/Jagdbeteiligung/",
    "datum": "",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Jahres-Jagderlaubnisscheine für Pirschbezirke (Abschlag bis 50 % bei hoher Strecke, Studierende und BFD bis 25 Jahre frei), Wochenscheine und Gesellschaftsjagden. Formloser Antrag beim gewünschten Forstamt.",
+   "beschreibung": "Jahresjagderlaubnisscheine in Pirschbezirken (vorrangig für revierlose Jäger), befristete Scheine von einem Tag bis zu mehreren Wochen, Einzelabschüsse auf Rot- und Damhirsche der AK 3/4 sowie Gesellschaftsjagden gegen Standgeld. Antrag formlos beim jeweiligen Forstamt.",
    "zuerst_gesehen": "2026-12-27",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Niedersächsische Landesforsten: Jagdangebote (Jagderlaubnisscheine 3 Tage bis 3 Jahre, Bewegungsjagden)",
@@ -156,42 +215,6 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret": "unbekannt",
    "wildbret_info": "",
    "beschreibung": "Jagderlaubnisscheine von einem Tag bis zu mehreren Jahren und Teilnahme an herbstlichen Gemeinschaftsjagden. Auskunft beim Forstamt oder bei den Revierförstereien.",
-   "zuerst_gesehen": "2026-12-27",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Klosterforsten: Jagderlaubnisscheine, Kurzjagd, Einzeljagd, Drückjagd für Hundeführer",
-   "art": "Pirschbezirk",
-   "region": "Niedersachsen (Nord)",
-   "ort": "Klosterforsten (Niedersachsen)",
-   "entgelt": "unbekannt",
-   "preis": "",
-   "wildarten": [],
-   "anbieter": "Klosterkammer Hannover",
-   "quelle": "klosterkammer.de",
-   "url": "https://www.klosterkammer.de/klosterforsten/wild-jagd/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "Laut Seite wird Wildfleisch in den Herkunftsregionen vermarktet; keine Regel für Jäger.",
-   "beschreibung": "Jagderlaubnisscheine für feste Bezirke (je Jagdjahr), Kurzjagd, Einzeljagd auf Trophäenträger; Drückjagden nur für Hundeführer und Nachsuchengespanne. Schriftliche Bewerbung über das Klosterforsten-Jagdportal (klosterforsten.jagdportal-online.de).",
-   "zuerst_gesehen": "2026-12-27",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "SHLF: Jagdbeteiligung und Jagdverpachtung in den Betriebsjagdbezirken",
-   "art": "Pirschbezirk",
-   "region": "Schleswig-Holstein",
-   "ort": "Landesweit / Schleswig-Holsteinische Landesforsten",
-   "entgelt": "entgeltlich",
-   "preis": "laut Preisliste (PDF ‚Anlage 1 Preisliste‘)",
-   "wildarten": [],
-   "anbieter": "Schleswig-Holsteinische Landesforsten",
-   "quelle": "forst-sh.de",
-   "url": "https://www.forst-sh.de/werte/jagd-wild/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "Wildbret wird als ‚FeinWild‘ über Vertragshändler vermarktet; keine Regel für Jäger.",
-   "beschreibung": "Jagdbeteiligung (Jagderlaubnisscheine, Kurzjagd, Gemeinschaftsjagden) und Jagdverpachtung, Hinweise und Preise im Downloadbereich ‚Jagd & Wild‘. Die Preisliste (Stand 03/2023) liegt als PDF vor: https://www.forst-sh.de/fileadmin/Redaktion/Downloads/Service/Jagd_und_Wild/Anlage_1_Preisliste.pdf",
    "zuerst_gesehen": "2026-12-27",
    "zuletzt_gesehen": "2026-12-28"
   },
@@ -397,7 +420,7 @@ window.BEGEHUNGSSCHEINE = {
    "titel": "Entgeltlicher Begehungsschein ab 04/2027, südlicher Heidekreis",
    "art": "Begehungsschein",
    "region": "Niedersachsen (Nord)",
-   "ort": "PLZ 296**, südlicher Heidekreis",
+   "ort": "Heidekreis (südlich, PLZ 296xx)",
    "entgelt": "entgeltlich",
    "preis": "",
    "wildarten": [
@@ -406,14 +429,14 @@ window.BEGEHUNGSSCHEINE = {
     "Schwarzwild"
    ],
    "anbieter": "Privat",
-   "quelle": "jagdschulatlas.de",
+   "quelle": "Jagdschulatlas Kleinanzeigen",
    "url": "https://www.jagdschulatlas.de/kleinanzeigen/clad13493.html",
    "datum": "2026-12-16",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Ab April 2027 wird im Heidekreis noch ein entgeltlicher Begehungsschein vergeben. Kontakt über das Anzeigenformular.",
+   "beschreibung": "Ab April 2027 ist ein entgeltlicher Begehungsschein frei. Kleines Team, wenig Jagddruck, autarke Jagdhütte mit Aufbrechplatz. Anfragen mit kurzer Vorstellung über das Kontaktformular.",
    "zuerst_gesehen": "2026-12-22",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Jagdmöglichkeiten bei Sachsenforst",
@@ -726,31 +749,27 @@ window.BEGEHUNGSSCHEINE = {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
    "art": "Einzelabschuss",
    "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Kaarzer Holz bei Brüel (LK Ludwigslust-Parchim)",
+   "ort": "Kaarzer Holz (LK Ludwigslust-Parchim)",
    "entgelt": "entgeltlich",
-   "preis": "nach aktueller Entgeltliste",
-   "wildarten": [
-    "Rotwild",
-    "Rehwild",
-    "Schwarzwild"
-   ],
-   "anbieter": "Privat (Gästehaus) in Kooperation mit Bundesforstbetrieb Trave",
+   "preis": "nach Entgeltliste",
+   "wildarten": [],
+   "anbieter": "Privat (Ferienhaus) in Kooperation mit Bundesforstbetrieb Trave",
    "quelle": "alteshaus-mv.de",
    "url": "https://www.alteshaus-mv.de/jagd",
    "datum": "",
    "wildbret": "behalten",
    "wildbret_info": "„Wildbret kann übernommen werden“; ein Preis steht nicht auf der Seite.",
-   "beschreibung": "Einzeljagd und Drückjagden auf der vom Bundesforstbetrieb Trave verwalteten Fläche, Vertrag nach aktueller Entgeltliste. Anfrage über den Anbieter.",
+   "beschreibung": "Einzeljagd und Drückjagden im rund 3.000 ha großen Kaarzer Holz, abgerechnet nach Entgeltliste. Waffenschrank und geprüfte Nachsuchenhunde sind vorhanden, Anfrage über die Website.",
    "ki_stand": "2026-12-15",
    "zuerst_gesehen": "2026-12-15",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Revierinhaber sucht Jungjäger/in zur Unterstützung, Nähe Brahlsdorf (Zarrentin)",
    "art": "Mitjäger gesucht",
    "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "19246 Zarrentin / Brahlsdorf (LK Ludwigslust-Parchim)",
-   "entgelt": "unentgeltlich",
+   "ort": "LK Ludwigslust-Parchim / Brahlsdorf, Zarrentin",
+   "entgelt": "unbekannt",
    "preis": "",
    "wildarten": [],
    "anbieter": "Privat",
@@ -759,10 +778,10 @@ window.BEGEHUNGSSCHEINE = {
    "datum": "2026-12-07",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Ein Revierinhaber sucht eine Jungjägerin oder einen Jungjäger zur Unterstützung in seinem Revier nahe Brahlsdorf (Rubrik 'Zu verschenken'). Kontakt über die Nachrichtenfunktion von Kleinanzeigen.",
+   "beschreibung": "Ein Revierinhaber sucht eine Jungjägerin oder einen Jungjäger zur Unterstützung im Revier bei Brahlsdorf. Kontakt über die Nachrichtenfunktion von Kleinanzeigen.",
    "ki_stand": "2026-12-15",
    "zuerst_gesehen": "2026-12-14",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Jagd im Kaarzer Holz (Bundesforstbetrieb Trave), ca. 3.000 ha",
@@ -1058,36 +1077,36 @@ window.BEGEHUNGSSCHEINE = {
    "entgelt": "entgeltlich",
    "preis": "",
    "wildarten": [],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/karbow/",
    "datum": "",
    "wildbret": "zu_kaufen",
    "wildbret_info": "Das Forstamt verkauft saisonal frisches Wildbret, nur ganze Stücke in der Decke bzw. Schwarte und nicht küchenfertig zerwirkt; ein Preis wird nicht genannt.",
-   "beschreibung": "Freie Begehungsscheine, Einzeljagden und Gesellschaftsjagd-Teilnahme auf Anfrage bei der Sachbearbeitung Jagdwesen. Der Seitenhinweis auf freie Scheine bezieht sich noch auf 2023/24, deshalb direkt nachfragen.",
+   "beschreibung": "Freie Plätze bei Begehungsscheinen, Einzeljagden und Gesellschaftsjagden erfragt man bei den Sachbearbeitern für Jagdwesen. Der Seitentext nennt noch das Jagdjahr 2023/24 und ist teils veraltet.",
    "zuerst_gesehen": "2026-11-04",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
-   "titel": "Landesforst MV: Eigenjagdbezirke zur Verpachtung (u. a. Torfmoorwiesen, Forstamt Friedrichsmoor)",
+   "titel": "Landesforst MV: Eigenjagdbezirk zur Verpachtung (Torfmoorwiesen, Forstamt Friedrichsmoor)",
    "art": "Pacht",
    "region": "Mecklenburg-Vorpommern (West)",
    "ort": "Forstamt Friedrichsmoor (LK Ludwigslust-Parchim)",
    "entgelt": "entgeltlich",
    "preis": "",
    "wildarten": [],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern (AöR)",
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/walderlebnis/jagd/jagdverpachtung/",
    "datum": "",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Die Landesforst bietet jährlich Eigenjagdbezirke zur Verpachtung an; aktuell Exposé 'Torfmoorwiesen' (Forstamt Friedrichsmoor), dazu Verfahrensbeschreibung 2026 und Musterjagdpachtvertrag 2027. Bewerbung über die Sachbearbeitung Jagd.",
+   "beschreibung": "Die Landesforst MV verpachtet jährlich Eigenjagdbezirke. Aktuell steht das Exposé „Torfmoorwiesen“ (Forstamt Friedrichsmoor) online, dazu die Verfahrensbeschreibung 2026 und der Musterpachtvertrag 2027.",
    "zuerst_gesehen": "2026-11-03",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
-   "titel": "Drückjagd Forstamt Nossentiner Heide – freie Plätze (09.01.2027)",
+   "titel": "Drückjagd Forstamt Nossentiner Heide – 5 freie Plätze am 09.01.2027",
    "art": "Drückjagd",
    "region": "Mecklenburg-Vorpommern (West)",
    "ort": "Forstamt Nossentiner Heide",
@@ -1095,19 +1114,19 @@ window.BEGEHUNGSSCHEINE = {
    "preis": "Standgeld mind. 50 € pro Jagdtag (Landesforst-Regel)",
    "wildarten": [
     "Schwarzwild",
-    "Rehwild",
     "Rotwild",
-    "Damwild"
+    "Damwild",
+    "Rehwild"
    ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/walderlebnis/jagd/Jagdbeteiligung/",
    "datum": "2027-01-09",
    "wildbret": "unbekannt",
-   "wildbret_info": "Die Seite nennt keine Wildbretpreise. Im Standgeld ist der Erlegungsaufwand für freigegebenes Wild enthalten.",
-   "beschreibung": "Gesellschaftsjagd mit freien Plätzen für Jagdgäste. Die Anmeldung läuft über das Forstamt, ein Rechtsanspruch besteht nicht. Die Seite selbst nennt diesen Termin nicht mehr eindeutig; er stammt aus der bisherigen Liste.",
+   "wildbret_info": "",
+   "beschreibung": "Für die Drückjagd am 09.01.2027 sind noch 5 Plätze frei. Voraussetzungen: gültiger Jagdschein, Schießnachweis (max. 1 Jahr alt), Nachweis kundige Person, bleifreie Munition. Anmeldung beim Forstamt (Kontakt auf der Seite).",
    "zuerst_gesehen": "2026-10-29",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Forstamt Nossentiner Heide: Begehungsscheine, Einzel- und Gesellschaftsjagden",
@@ -1116,61 +1135,56 @@ window.BEGEHUNGSSCHEINE = {
    "ort": "Forstamt Nossentiner Heide",
    "entgelt": "entgeltlich",
    "preis": "",
-   "wildarten": [
-    "Rotwild",
-    "Damwild",
-    "Schwarzwild",
-    "Rehwild"
-   ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/nossentiner-heide/",
    "datum": "",
    "wildbret": "zu_kaufen",
    "wildbret_info": "Wildfleisch wird saisonal verkauft, ein Preis steht nicht auf der Seite.",
-   "beschreibung": "Begehungsscheine, Einzeljagden und Gesellschaftsjagden auf Anfrage über die Sachbearbeitung Jagd.",
+   "beschreibung": "Freie Plätze bei Begehungsscheinen, Einzeljagden und Gesellschaftsjagden sowie die Zahlungsmodalitäten erfährt man bei den Sachbearbeitern für Jagdwesen.",
    "zuerst_gesehen": "2026-10-29",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
-   "titel": "Zwei Begehungsscheine in knapp 300 ha Waldeigenjagd, Kreis Segeberg",
+   "titel": "Zwei Begehungsscheine in knapp 300 ha Waldeigenjagd, Kreis Segeberg (Waidscout)",
    "art": "Begehungsschein",
    "region": "Schleswig-Holstein",
-   "ort": "23795 Bad Segeberg, Kreis Segeberg",
+   "ort": "Kreis Segeberg / Bad Segeberg",
    "entgelt": "entgeltlich",
-   "preis": "Hegebeitrag (Betrag nicht genannt)",
+   "preis": "Hegebeitrag (Höhe nicht genannt)",
    "wildarten": [
     "Damwild",
     "Schwarzwild",
     "Rehwild"
    ],
    "anbieter": "Privat",
-   "quelle": "waidscout.de / deutsches-jagdportal.de",
+   "quelle": "Waidscout",
    "url": "https://waidscout.de/begehungsschein/inserat-ich-vergebe-fuer-meine-knapp-300-ha-grosse-eigen-f7dm",
-   "datum": "2026-10-21",
+   "datum": "2026-10-27",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Zwei Begehungsscheine gegen Hegebeitrag in einem reinen Waldrevier, Jungjäger willkommen; die Anzeige gilt bis 30.04.2027. Nur aussagekräftige Bewerbungen über das Anzeigenportal.",
+   "beschreibung": "Dasselbe Angebot wie im Deutschen Jagdportal, hier mit Kennzeichnung „Jungjäger willkommen“. Kontakt über Waidscout.",
    "zuerst_gesehen": "2026-10-28",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Jagdmöglichkeit im Hochwildrevier Heidekreis (ca. 600 ha, Fallingbostel)",
    "art": "Begehungsschein",
    "region": "Niedersachsen (Nord)",
-   "ort": "29683 Bad Fallingbostel, Heidekreis",
+   "ort": "Heidekreis / Fallingbostel",
    "entgelt": "entgeltlich",
-   "preis": "Hegebeitrag 3.500 €",
+   "preis": "3.500 € Hegebeitrag",
    "wildarten": [],
    "anbieter": "Privat",
-   "quelle": "waidscout.de",
+   "quelle": "Waidscout",
    "url": "https://waidscout.de/begehungsschein/inserat-jagdmoeglichkeit-im-hochwildrevier-noerdliches-n-ilec",
    "datum": "2026-10-01",
    "wildbret": "unbekannt",
-   "wildbret_info": "Kühlmöglichkeit vorhanden; zur Wildbretverwendung keine Angabe.",
-   "beschreibung": "Begehungsschein in einem ca. 600 ha großen Hochwildrevier gegen einen Hegebeitrag von 3.500 €. Kontakt über Waidscout.",
+   "wildbret_info": "",
+   "beschreibung": "Feld-Wald-Hochwildrevier mit knapp 600 ha, etwa 30 Minuten von Hamburg, Kühlmöglichkeit vorhanden. Gesucht wird ein zuverlässiger, waidgerechter Jäger, Kontakt über Waidscout.",
    "zuerst_gesehen": "2026-10-23",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Zwei Begehungsscheine in knapp 300 ha Waldeigenjagd, Kreis Segeberg",
@@ -1178,67 +1192,57 @@ window.BEGEHUNGSSCHEINE = {
    "region": "Schleswig-Holstein",
    "ort": "Kreis Segeberg / Bad Segeberg",
    "entgelt": "entgeltlich",
-   "preis": "gegen Hegebeitrag (Höhe nicht genannt)",
+   "preis": "Hegebeitrag (Höhe nicht genannt)",
    "wildarten": [
     "Damwild",
     "Schwarzwild",
-    "Rehwild",
-    "Rotwild"
+    "Rehwild"
    ],
    "anbieter": "Privat",
-   "quelle": "Deutsches Jagdportal (auch auf Waidscout)",
+   "quelle": "Deutsches Jagdportal",
    "url": "https://www.deutsches-jagdportal.de/portal/index.php/kleinanzeigenmarkt/ad/b1-begehungsscheine-angebote,123/ich-vergebe-fuer-meine-knapp-300-ha-grosse-eigenjagd-zwei-begehungsscheine-gegen-hegebeitrag,1799",
    "datum": "2026-10-21",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Zwei Begehungsscheine in einer knapp 300 ha großen Wald-Eigenjagd, Jungjäger willkommen, keine Bachenbejagung; Anzeige gültig bis 30.04.2027. Bewerbung über das Kontaktformular des Portals (gleiches Inserat auf waidscout.de).",
+   "beschreibung": "Reines Waldrevier, Rotwild nur als seltenes Wechselwild. Jungjäger willkommen, nur Ansitzjagd, keine Bachen. Anzeige gültig bis 30.04.2027, Bewerbung per E-Mail über das Inserat.",
    "zuerst_gesehen": "2026-10-22",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Forstamt Gädebehn: Begehungsscheine, Einzel- und Gesellschaftsjagden",
    "art": "Begehungsschein",
    "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Gädebehn (LK Ludwigslust-Parchim, Raum Schwerin)",
+   "ort": "Forstamt Gädebehn (LK Ludwigslust-Parchim)",
    "entgelt": "entgeltlich",
    "preis": "",
-   "wildarten": [
-    "Rotwild",
-    "Schwarzwild",
-    "Rehwild"
-   ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/gaedebehn/",
    "datum": "",
    "wildbret": "unbekannt",
-   "wildbret_info": "Forstamt verkauft Wildbret; Regel für Jagdgäste nicht angegeben.",
-   "beschreibung": "Begehungsscheine, Einzeljagden und Gesellschaftsjagden auf Anfrage bei der Sachbearbeitung Jagd.",
+   "wildbret_info": "",
+   "beschreibung": "Freie Plätze bei Begehungsscheinen, Einzeljagden und Gesellschaftsjagden erfragt man bei den Sachbearbeitern für Jagdwesen.",
    "zuerst_gesehen": "2026-10-16",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
-   "titel": "Forstamt Bad Doberan: Begehungsscheine, Einzel-/Gesellschaftsjagden, Jagdverpachtungen",
+   "titel": "Forstamt Bad Doberan: Begehungsscheine, Einzel- und Gesellschaftsjagden",
    "art": "Begehungsschein",
    "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Bad Doberan (westl. LK Rostock)",
+   "ort": "Forstamt Bad Doberan (LK Rostock, westlich)",
    "entgelt": "entgeltlich",
    "preis": "",
-   "wildarten": [
-    "Schwarzwild",
-    "Rehwild",
-    "Rotwild",
-    "Damwild"
-   ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
    "quelle": "wald-mv.de",
    "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/bad-doberan/",
    "datum": "",
    "wildbret": "unbekannt",
-   "wildbret_info": "Wildbret im Hofladen des Forstamts käuflich; Regel für Jagdgäste nicht angegeben.",
-   "beschreibung": "Kapazitäten bei Begehungsscheinen, Einzel- und Gesellschaftsjagden auf Anfrage; die Seite hat eine eigene Rubrik 'Jagdverpachtungen im Forstamt Bad Doberan'.",
+   "wildbret_info": "",
+   "beschreibung": "Begehungsscheine, Einzeljagden und die Teilnahme an Gesellschaftsjagden sind bei den Sachbearbeitern für Jagdwesen zu erfragen.",
    "zuerst_gesehen": "2026-10-16",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Niedersächsische Landesforsten: Jagdangebote (Jagderlaubnisscheine 3 Tage bis 3 Jahre, Bewegungsjagden)",
@@ -1322,9 +1326,9 @@ window.BEGEHUNGSSCHEINE = {
    "datum": "",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Die BUKEA stellt einen Informationsbogen zur Bewerbung auf einen Jagderlaubnisschein in städtischen Jagdbezirken bereit und weist auf aktuelle Ausschreibungen hin.",
+   "beschreibung": "Die BUKEA veröffentlicht aktuelle Ausschreibungen und einen Informationsbogen für die Bewerbung auf einen Jagderlaubnisschein in Hamburger Revieren.",
    "zuerst_gesehen": "2026-10-08",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Klosterforsten: Jagderlaubnisscheine (Bewerbung 01.12.–01.02.), Kurzjagd, Einzeljagd, Drückjagd für Hundeführer",
@@ -1354,44 +1358,44 @@ window.BEGEHUNGSSCHEINE = {
    "titel": "Mischrevier Rotenburg (Wümme), 320 ha – Pacht ab 01.04.2027",
    "art": "Pacht",
    "region": "Niedersachsen (Nord)",
-   "ort": "27356 Rotenburg (Wümme)",
+   "ort": "LK Rotenburg (Wümme)",
    "entgelt": "entgeltlich",
-   "preis": "6.400 € pro Jahr (12 Jahre)",
+   "preis": "6.400 € pro Jahr",
    "wildarten": [
     "Rehwild",
     "Schwarzwild"
    ],
-   "anbieter": "Verpächter (Waidscout-Inserat)",
-   "quelle": "waidscout.de",
+   "anbieter": "Privat",
+   "quelle": "Waidscout",
    "url": "https://waidscout.de/jagdpacht/inserat-mischrevier-rotenburg-wuemme-320-ha-ms504lsv4922",
    "datum": "2026-09-29",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Verpachtung eines 320 ha großen Mischreviers für 12 Jahre ab 01.04.2027, Bewerbung laut Inserat noch möglich. Kontakt über Waidscout.",
+   "beschreibung": "Je 45 % Wald und Grünland, 10 % Moor. Laufzeit 12 Jahre, den Wildschadensersatz trägt der Pächter vollständig. Die Bewerbung ist laut Inserat noch möglich.",
    "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Feldrevier bei Uelzen, 412 ha – Pacht 9 Jahre ab April 2027",
    "art": "Pacht",
    "region": "Niedersachsen (Nord)",
-   "ort": "29525 Uelzen",
+   "ort": "LK Uelzen",
    "entgelt": "entgeltlich",
-   "preis": "9.900 € pro Jahr (9 Jahre)",
+   "preis": "9.900 € pro Jahr",
    "wildarten": [
     "Rehwild",
     "Schwarzwild",
-    "Niederwild"
+    "Hase"
    ],
-   "anbieter": "Verpächter (Waidscout-Inserat)",
-   "quelle": "waidscout.de",
+   "anbieter": "Privat",
+   "quelle": "Waidscout",
    "url": "https://waidscout.de/jagdpacht/inserat-feldrevier-bei-uelzen-9-jahre-ab-april-2-ms504lgy8935",
    "datum": "2026-09-19",
    "wildbret": "unbekannt",
    "wildbret_info": "",
-   "beschreibung": "Verpachtung eines 412 ha großen Feldreviers für 9 Jahre ab April 2027, Bewerbung laut Inserat noch möglich; eine Wildkammer im Nachbarort kann mitgenutzt werden. Kontakt über Waidscout.",
+   "beschreibung": "Feldrevier (70 % Feld, 22 % Wald) mit Schwerpunkt Rehwild und gutem Hasenbesatz. Der bisherige Mitpächter gibt seinen Anteil ab, der Wildschadensersatz ist gedeckelt. Bewerbung laut Inserat noch möglich.",
    "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Begehungsschein im Hochwildrevier, Raum Eckernförde",
@@ -1416,29 +1420,233 @@ window.BEGEHUNGSSCHEINE = {
    "zuletzt_gesehen": "2026-12-28"
   },
   {
+   "titel": "Bundesforst: Jagderlaubnisscheine (Pirschbezirke)",
+   "art": "Pirschbezirk",
+   "region": "Niedersachsen (Nord)",
+   "ort": "Bundesforstbetriebe (u. a. Lüneburger Heide)",
+   "entgelt": "entgeltlich",
+   "preis": "nach Größe des Pirschbezirks und Zahl der Wildarten",
+   "wildarten": [],
+   "anbieter": "Bundesanstalt für Immobilienaufgaben – Bundesforst",
+   "quelle": "bundesimmobilien.de",
+   "url": "https://www.bundesimmobilien.de/jagderlaubnisscheine-6b7490fa03bbd962",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Jeder jagdpachtfähige Jäger kann bei den Bundesforstbetrieben einen Jagderlaubnisschein für einen Pirschbezirk beantragen. Über den Antrag entscheidet die Leitung des Bundesforstbetriebs.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Bundesforstbetrieb Lüneburger Heide: geführte Jagd auf Rothirsch",
+   "art": "Einzelabschuss",
+   "region": "Niedersachsen (Nord)",
+   "ort": "Bundesforstbetrieb Lüneburger Heide",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [
+    "Rotwild"
+   ],
+   "anbieter": "Bundesanstalt für Immobilienaufgaben – Bundesforst",
+   "quelle": "bundesimmobilien.de",
+   "url": "https://www.bundesimmobilien.de/11e0cc232675eab7",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Interessierte Jäger können im Bundesforstbetrieb Lüneburger Heide unter Führung auf Rothirsche jagen. Anfrage an den Bundesforstbetrieb.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
    "titel": "SHLF-Preisliste: Jagderlaubnisscheine, Kurz-/Tagesjagd, Standgeld bei Gemeinschaftsjagden",
    "art": "Begehungsschein",
    "region": "Schleswig-Holstein",
-   "ort": "Schleswig-Holsteinische Landesforsten, landesweit",
+   "ort": "Schleswig-Holsteinische Landesforsten (landesweit)",
    "entgelt": "entgeltlich",
-   "preis": "JES mit Bezirk 7–18 €/ha; ohne Bezirk 400–900 €; Kurzjagd (20 Tage) 90–150 €; Ta",
+   "preis": "Jagderlaubnisschein mit Bezirk 7–18 €/ha, ohne Bezirk 400–900 €; Kurzjagd 90–150",
    "wildarten": [
-    "Rehwild",
     "Rotwild",
     "Damwild",
     "Sikawild",
     "Schwarzwild",
-    "Niederwild"
+    "Rehwild"
    ],
    "anbieter": "Schleswig-Holsteinische Landesforsten (AöR)",
    "quelle": "forst-sh.de (Preisliste, Stand 1.4.2023)",
    "url": "https://www.forst-sh.de/fileadmin/Redaktion/Downloads/Service/Jagd_und_Wild/Anlage_1_Preisliste.pdf",
-   "datum": "2023-04-01",
+   "datum": "",
    "wildbret": "unbekannt",
-   "wildbret_info": "Die Preisliste regelt nur Grund- und Erlegungsentgelte (z. B. Hirsch Kl. II Rotwild 500 €), keine Wildbretregel.",
-   "beschreibung": "Grundentgelte je nach Revierklasse A/B/C für Jagderlaubnisscheine, Kurz- und Tagesjagdscheine sowie Standgeld bei Gemeinschaftsjagden. Kurz- und Tagesscheine stellen die Förstereien direkt aus.",
+   "wildbret_info": "",
+   "beschreibung": "Die Grundentgelte richten sich nach Reviertyp (A/B: Hochwild, C: Reh- und Schwarzwild) und schließen die Freigabe von weiblichem Wild, Jugendklassen und schwachen Hirschen ein. Für Trophäenträger fallen zusätzlich Erlegungsentgelte an. Jagderlaubnisscheine stellt die Zentrale auf Vorschlag der Förstereien aus, Kurz- und Tagesscheine die Förstereien direkt.",
    "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Jagderlaubnis in den Kreisforsten Herzogtum Lauenburg",
+   "art": "Begehungsschein",
+   "region": "Schleswig-Holstein",
+   "ort": "Kreis Herzogtum Lauenburg",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Kreis Herzogtum Lauenburg (Kreisforsten)",
+   "quelle": "Bürgerportal Kreis Herzogtum Lauenburg",
+   "url": "https://kreis-rz.buergerportal.sh/buergerportal/details/dienste/ansicht/jagderlaubnis-in-den-kreisforsten-beantragen-19888",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Jagderlaubnisse für die Kreisforsten werden über das Jagdportal des Kreises Herzogtum Lauenburg online beantragt.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Lehrrevier der KJS Herzogtum Lauenburg für Jungjäger (ca. 180 ha, Fredeburg)",
+   "art": "Jungjägerbörse",
+   "region": "Schleswig-Holstein",
+   "ort": "Kreis Herzogtum Lauenburg / Fredeburg (zwischen Mölln und Ratzeburg)",
+   "entgelt": "unbekannt",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Kreisjägerschaft Herzogtum Lauenburg",
+   "quelle": "kjs-herzogtum-lauenburg.de",
+   "url": "https://kjs-herzogtum-lauenburg.de/kreisjagerschaft/lehrrevier/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Jungjäger ohne jagdlichen Anschluss können in den ersten drei Jagdjahren im Lehrrevier unter Anleitung erfahrener Jäger jagen und Revierarbeit lernen.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Forstamt Grevesmühlen: Begehungsscheine, Einzel- und Gesellschaftsjagden",
+   "art": "Begehungsschein",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Forstamt Grevesmühlen (LK Nordwestmecklenburg)",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
+   "quelle": "wald-mv.de",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/grevesmuehlen/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Freie Plätze bei Begehungsscheinen, Einzeljagden und Gesellschaftsjagden erfragt man bei den Sachbearbeitern für Jagdwesen.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Forstamt Radelübbe: Begehungsscheine, Drückjagd- und Blattzeit-Angebote",
+   "art": "Begehungsschein",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Forstamt Radelübbe (LK Ludwigslust-Parchim)",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
+   "quelle": "wald-mv.de",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/radeluebbe/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Neben Begehungsscheinen und Einzeljagden bietet das Forstamt Angebote zur Drückjagdsaison und zur Blattzeit. Anfrage bei den Sachbearbeitern für Jagdwesen.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Forstamt Schildfeld: Begehungsscheine, Einzel- und Gesellschaftsjagden",
+   "art": "Begehungsschein",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Forstamt Schildfeld (LK Ludwigslust-Parchim)",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
+   "quelle": "wald-mv.de",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/schildfeld/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Freie Plätze bei Begehungsscheinen, Einzeljagden und Gesellschaftsjagden erfragt man bei den Sachbearbeitern für Jagdwesen.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Forstamt Jasnitz: Begehungsscheine, Einzel- und Gesellschaftsjagden",
+   "art": "Begehungsschein",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Forstamt Jasnitz (LK Ludwigslust-Parchim)",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
+   "quelle": "wald-mv.de",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/jasnitz/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Freie Plätze bei Begehungsscheinen, Einzeljagden und Gesellschaftsjagden erfragt man bei den Sachbearbeitern für Jagdwesen.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Forstamt Sandhof: Begehungsscheine, Einzel- und Gesellschaftsjagden",
+   "art": "Begehungsschein",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Forstamt Sandhof",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
+   "quelle": "wald-mv.de",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/sandhof/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Freie Plätze bei Begehungsscheinen, Einzeljagden und Gesellschaftsjagden erfragt man bei den Sachbearbeitern für Jagdwesen.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "Forstamt Grabow: herbstliche Gesellschaftsjagden",
+   "art": "Drückjagd",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Forstamt Grabow (LK Ludwigslust-Parchim)",
+   "entgelt": "entgeltlich",
+   "preis": "",
+   "wildarten": [
+    "Rotwild",
+    "Damwild",
+    "Schwarzwild",
+    "Rehwild"
+   ],
+   "anbieter": "Landesforstanstalt Mecklenburg-Vorpommern",
+   "quelle": "wald-mv.de",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/grabow/",
+   "datum": "",
+   "wildbret": "zu_kaufen",
+   "wildbret_info": "Wildfleisch wird saisonal verkauft, ein Preis steht nicht auf der Seite.",
+   "beschreibung": "Das Forstamt lädt zur Teilnahme an seinen herbstlichen Gesellschaftsjagden auf Rot-, Dam-, Schwarz- und Rehwild ein. Anfrage über die Büroleitung.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
+  },
+  {
+   "titel": "LJV MV – Lehrprinzen-Vermittlung für Jungjäger",
+   "art": "Jungjägerbörse",
+   "region": "Mecklenburg-Vorpommern (West)",
+   "ort": "Mecklenburg-Vorpommern (landesweit)",
+   "entgelt": "unentgeltlich",
+   "preis": "",
+   "wildarten": [],
+   "anbieter": "Landesjagdverband Mecklenburg-Vorpommern (AG Junge Jäger)",
+   "quelle": "ljv-mecklenburg-vorpommern.de",
+   "url": "https://www.ljv-mecklenburg-vorpommern.de/Der-Verband/Regionale-Jagdverb%C3%A4nde-Arbeitsgruppen/Arbeitsgruppen/Junge-J%C3%A4ger/",
+   "datum": "",
+   "wildbret": "unbekannt",
+   "wildbret_info": "",
+   "beschreibung": "Die AG Junge Jäger baut eine Lehrprinzenplattform auf und vermittelt Jungjäger an Lehrprinzen. Im Gegenzug helfen die Jungjäger bei der Revierarbeit. Kontakt über den Landesjagdverband.",
+   "zuerst_gesehen": "2026-10-06",
+   "zuletzt_gesehen": "2026-12-29"
   },
   {
    "titel": "Landesforst MV: Jahres- und Kurzzeit-Jagderlaubnisscheine, Standgeld Gesellschaftsjagden, Einzelabschüsse",
@@ -1462,148 +1670,6 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret": "unbekannt",
    "wildbret_info": "",
    "beschreibung": "Jahres-Jagderlaubnisscheine für Pirschbezirke, Kurzzeit-Scheine bis 7 Tage, Teilnahme an Gesellschaftsjagden und Einzelabschüsse auf männliches Rot-, Dam- und Muffelwild. Antrag formlos beim zuständigen Forstamt (Sachbearbeitung Jagd).",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Forstamt Grevesmühlen: Begehungsscheine, Einzel- und Gesellschaftsjagden",
-   "art": "Begehungsschein",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Grevesmühlen (LK Nordwestmecklenburg)",
-   "entgelt": "entgeltlich",
-   "preis": "",
-   "wildarten": [],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
-   "quelle": "wald-mv.de",
-   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/grevesmuehlen/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "Forstamt verkauft Wildbret; Regel für Jagdgäste nicht angegeben.",
-   "beschreibung": "Begehungsscheine, Einzeljagden und Gesellschaftsjagden auf Anfrage bei der Sachbearbeitung Jagd.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Forstamt Radelübbe: Begehungsscheine, Drückjagd- und Blattzeit-Angebote",
-   "art": "Begehungsschein",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Radelübbe (LK Ludwigslust-Parchim)",
-   "entgelt": "entgeltlich",
-   "preis": "",
-   "wildarten": [
-    "Rotwild",
-    "Damwild",
-    "Schwarzwild",
-    "Rehwild"
-   ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
-   "quelle": "wald-mv.de",
-   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/radeluebbe/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "Forstamt verkauft Wildbret; Regel für Jagdgäste nicht angegeben.",
-   "beschreibung": "Begehungsscheine, Einzel- und Gesellschaftsjagden sowie Angebote zur Drückjagdsaison und Blattzeit auf Anfrage bei der Sachbearbeitung Jagd.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Forstamt Schildfeld: Begehungsscheine, Einzel- und Gesellschaftsjagden",
-   "art": "Begehungsschein",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Schildfeld (LK Ludwigslust-Parchim)",
-   "entgelt": "entgeltlich",
-   "preis": "",
-   "wildarten": [],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
-   "quelle": "wald-mv.de",
-   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/schildfeld/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "Waldladen verkauft Wildbret komplett oder portioniert; Regel für Jagdgäste nicht angegeben.",
-   "beschreibung": "Begehungsscheine, Einzeljagden und Gesellschaftsjagden auf Anfrage bei der Sachbearbeitung Jagd.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Forstamt Jasnitz: Begehungsscheine, Einzel- und Gesellschaftsjagden",
-   "art": "Begehungsschein",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Jasnitz (LK Ludwigslust-Parchim)",
-   "entgelt": "entgeltlich",
-   "preis": "",
-   "wildarten": [],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
-   "quelle": "wald-mv.de",
-   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/jasnitz/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "Forstamt verkauft Wildbret; Regel für Jagdgäste nicht angegeben.",
-   "beschreibung": "Begehungsscheine, Einzeljagden und Gesellschaftsjagden auf Anfrage bei der Sachbearbeitung Jagd.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Forstamt Sandhof: Begehungsscheine, Einzel- und Gesellschaftsjagden",
-   "art": "Begehungsschein",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Sandhof",
-   "entgelt": "entgeltlich",
-   "preis": "",
-   "wildarten": [
-    "Rotwild",
-    "Damwild",
-    "Muffelwild",
-    "Schwarzwild",
-    "Rehwild"
-   ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
-   "quelle": "wald-mv.de",
-   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/sandhof/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "Forstamt verkauft Wildbret; Regel für Jagdgäste nicht angegeben.",
-   "beschreibung": "Begehungsscheine, Einzeljagden und Gesellschaftsjagden auf Anfrage bei der Sachbearbeitung Jagd.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Forstamt Grabow: herbstliche Gesellschaftsjagden",
-   "art": "Drückjagd",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "Forstamt Grabow (LK Ludwigslust-Parchim)",
-   "entgelt": "entgeltlich",
-   "preis": "",
-   "wildarten": [
-    "Rotwild",
-    "Damwild",
-    "Schwarzwild",
-    "Rehwild"
-   ],
-   "anbieter": "Landesforst Mecklenburg-Vorpommern",
-   "quelle": "wald-mv.de",
-   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/grabow/",
-   "datum": "",
-   "wildbret": "zu_kaufen",
-   "wildbret_info": "Wildfleisch wird saisonal verkauft, ein Preis steht nicht auf der Seite.",
-   "beschreibung": "Das Forstamt lädt zur Teilnahme an herbstlichen Gesellschaftsjagden auf Rot-, Dam-, Schwarz- und Rehwild ein; Termine sind nicht genannt, Anfrage beim Forstamt.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "LJV MV – Lehrprinzen-Vermittlung für Jungjäger",
-   "art": "Jungjägerbörse",
-   "region": "Mecklenburg-Vorpommern (West)",
-   "ort": "landesweit (MV)",
-   "entgelt": "unbekannt",
-   "preis": "",
-   "wildarten": [],
-   "anbieter": "Landesjagdverband Mecklenburg-Vorpommern, AG Junge Jäger",
-   "quelle": "ljv-mecklenburg-vorpommern.de",
-   "url": "https://www.ljv-mecklenburg-vorpommern.de/Der-Verband/Regionale-Jagdverb%C3%A4nde-Arbeitsgruppen/Arbeitsgruppen/Junge-J%C3%A4ger/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "",
-   "beschreibung": "Die AG Junge Jäger vermittelt Lehrprinzen an Jungjäger und organisiert ein Camp für junge Jäger. Meldung per E-Mail an die AG.",
    "zuerst_gesehen": "2026-10-06",
    "zuletzt_gesehen": "2026-12-28"
   },
@@ -1691,145 +1757,123 @@ window.BEGEHUNGSSCHEINE = {
    "beschreibung": "Jagdgäste werden jedes Jahr in großem Umfang an herbstlichen und winterlichen Bewegungsjagden beteiligt.",
    "zuerst_gesehen": "2026-10-06",
    "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Bundesforst: Jagderlaubnisscheine (Pirschbezirke)",
-   "art": "Pirschbezirk",
-   "region": "Niedersachsen (Nord)",
-   "ort": "Bundesforstbetriebe (u. a. Lüneburger Heide, Trave)",
-   "entgelt": "entgeltlich",
-   "preis": "nach Größe des Pirschbezirks und Anzahl der Wildarten",
-   "wildarten": [],
-   "anbieter": "Bundesanstalt für Immobilienaufgaben – Bundesforst",
-   "quelle": "bundesimmobilien.de",
-   "url": "https://www.bundesimmobilien.de/jagderlaubnisscheine-6b7490fa03bbd962",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "",
-   "beschreibung": "Jagdpachtfähige Jäger können bei den Bundesforstbetrieben einen Jagderlaubnisschein für ausgewählte Liegenschaften beantragen; es gibt nur wenige Scheine. Antrag an den jeweiligen Bundesforstbetrieb.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Bundesforstbetrieb Lüneburger Heide: geführte Jagd auf Rothirsch",
-   "art": "Einzelabschuss",
-   "region": "Niedersachsen (Nord)",
-   "ort": "Bergen / Munster / Lüneburg (Bundeswehr-Liegenschaften)",
-   "entgelt": "entgeltlich",
-   "preis": "",
-   "wildarten": [
-    "Rotwild"
-   ],
-   "anbieter": "Bundesforstbetrieb Lüneburger Heide",
-   "quelle": "bundesimmobilien.de",
-   "url": "https://www.bundesimmobilien.de/11e0cc232675eab7",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "",
-   "beschreibung": "Geführte Jagd auf den Rothirsch auf Bundeswehrliegenschaften, Vergabe nur auf Antrag. Kontakt über das Formular auf der Seite.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Jagderlaubnis in den Kreisforsten Herzogtum Lauenburg",
-   "art": "Begehungsschein",
-   "region": "Schleswig-Holstein",
-   "ort": "Kreis Herzogtum Lauenburg, Kreisforsten",
-   "entgelt": "unbekannt",
-   "preis": "",
-   "wildarten": [],
-   "anbieter": "Kreis Herzogtum Lauenburg – Kreisforsten",
-   "quelle": "Bürgerportal Kreis Herzogtum Lauenburg",
-   "url": "https://kreis-rz.buergerportal.sh/buergerportal/details/dienste/ansicht/jagderlaubnis-in-den-kreisforsten-beantragen-19888",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "",
-   "beschreibung": "Antrag auf Jagderlaubnis in den Kreisforsten über das Online-Jagdportal; dort laufen auch die Anmeldung zu Beunruhigungsjagden und die Meldung als Hundeführer.",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
-  },
-  {
-   "titel": "Lehrrevier der KJS Herzogtum Lauenburg für Jungjäger (ca. 180 ha, Fredeburg)",
-   "art": "Jungjägerbörse",
-   "region": "Schleswig-Holstein",
-   "ort": "Fredeburg zwischen Mölln und Ratzeburg, Kreis Herzogtum Lauenburg",
-   "entgelt": "unbekannt",
-   "preis": "",
-   "wildarten": [
-    "Schwarzwild",
-    "Rehwild"
-   ],
-   "anbieter": "Kreisjägerschaft Herzogtum Lauenburg",
-   "quelle": "kjs-herzogtum-lauenburg.de",
-   "url": "https://kjs-herzogtum-lauenburg.de/kreisjagerschaft/lehrrevier/",
-   "datum": "",
-   "wildbret": "unbekannt",
-   "wildbret_info": "",
-   "beschreibung": "Jungjäger ohne jagdlichen Anschluss können in den ersten drei Jagdjahren im ca. 180 ha großen Lehrrevier Erfahrung sammeln (Ansprechen, Revierarbeit, Wildbretverwertung).",
-   "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
   }
  ],
  "quellen": [
   {
-   "name": "Bestand (bekannte Seiten erneut geprüft)",
-   "url": "",
-   "ergebnis": "73 von 80 Seiten weiter erreichbar; nicht mehr erreichbar: Begehungsschein im Hochwildrevier, Südwest-Mecklen, Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Langfristige Jagdmöglichkeit im Niederwildrevier, , Jungjäger für eigenen Revierteil gesucht (PLZ-Gebi"
+   "name": "Jagdschulatlas Kleinanzeigen",
+   "url": "https://www.jagdschulatlas.de/kleinanzeigen/",
+   "ergebnis": "2 Angebote (Lüneburg, Heidekreis); clad13512, 13388, 13433, 13395 offline (404); sonst nur Gesuche bzw. Angebote außerhalb der Regionen"
   },
   {
-   "name": "Waidscout (begehungsschein)",
+   "name": "Deutsches Jagdportal – Kleinanzeigenmarkt",
+   "url": "https://www.deutsches-jagdportal.de/portal/index.php/kleinanzeigenmarkt/category/b1-begehungsscheine-angebote,123",
+   "ergebnis": "1 Angebot (Segeberg, gültig bis 30.04.2027); Inserate 1653, 1664, 1713 und 1598 (Wittenburg) gelöscht; Datenbank-Eintrag Raum Eckernförde (ID 19763, sichtbar bis 16.12.2026) weggelassen; neue Pachten nur außerhalb der Regionen"
+  },
+  {
+   "name": "RevierMarkt (Playwright)",
+   "url": "https://revier-markt.de/jagdgelegenheiten/schleswig-holstein",
+   "ergebnis": "SH, HH, HB: keine aktiven Angebote; Hamburger Marsch und Lübeck pausiert, Güstrow abgelaufen (30.11.2026), Schneverdingen gelöscht; NI/MV nur Angebote außerhalb der Regionen oder abgelaufene Termine"
+  },
+  {
+   "name": "Waidscout",
    "url": "https://waidscout.de/begehungsschein",
-   "ergebnis": "2 Angebote in den Regionen"
+   "ergebnis": "4 Angebote (Heidekreis/Fallingbostel, Segeberg, Pacht Rotenburg, Pacht Uelzen); keine neuen im Zielgebiet"
   },
   {
-   "name": "Waidscout (jagdpacht)",
-   "url": "https://waidscout.de/jagdpacht",
-   "ergebnis": "0 Angebote in den Regionen"
+   "name": "jagdgelegenheiten24.de",
+   "url": "https://jagdgelegenheiten24.de/begehungsschein/schleswig-holstein",
+   "ergebnis": "nichts Passendes (SH/HH/NI/MV: keine Angebote im Zielgebiet)"
   },
   {
-   "name": "kleinanzeigen.de („begehungsschein“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/begehungsschein/k0",
-   "ergebnis": "0 Angebote in den Regionen"
+   "name": "jaeger-boerse.de",
+   "url": "https://jaeger-boerse.de/jagdgelegenheit/niedersachsen",
+   "ergebnis": "keine auswertbaren Inserate (Seite ohne Treffer)"
   },
   {
-   "name": "kleinanzeigen.de („mitjaeger“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/mitjaeger/k0",
-   "ergebnis": "0 Angebote in den Regionen"
+   "name": "kleinanzeigen.de",
+   "url": "https://www.kleinanzeigen.de/s-begehungsschein/k0",
+   "ergebnis": "2 Angebote (Faßberg neu, Brahlsdorf); sonst fast nur Gesuche; Sittensen-Anzeige ist ein Gesuch und wurde entfernt"
   },
   {
-   "name": "kleinanzeigen.de („jagdgelegenheit“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/jagdgelegenheit/k0",
-   "ergebnis": "2 Angebote in den Regionen"
+   "name": "Landesforst MV – Jagdbeteiligung",
+   "url": "https://www.wald-mv.de/walderlebnis/jagd/Jagdbeteiligung/",
+   "ergebnis": "Entgelte und 1 freier Drückjagdtermin (Nossentiner Heide, 09.01.2027)"
   },
   {
-   "name": "kleinanzeigen.de („pirschbezirk“)",
-   "url": "https://www.kleinanzeigen.de/s-anzeige:angebote/pirschbezirk/k0",
-   "ergebnis": "keine Anzeigen"
+   "name": "Landesforst MV – Jagdverpachtung",
+   "url": "https://www.wald-mv.de/walderlebnis/jagd/jagdverpachtung/",
+   "ergebnis": "1 Pachtobjekt (Torfmoorwiesen, Forstamt Friedrichsmoor)"
   },
   {
-   "name": "Google News (Regionen)",
-   "url": "https://news.google.com/rss/search?q=%28Begehungsschein%20OR%20Pirschbezirk%20OR%20Jagderlaubnis%20OR%20%22J%C3%A4ger%20gesucht%22%20OR%20Jagdbeteiligung%29%20%28Schleswig-Holstein%20OR%20Hamburg%20OR%20Niedersachsen%20OR%20Mecklenburg%29%20when%3A90d&hl=de&gl=DE&ceid=DE:de",
-   "ergebnis": "0 passende Meldungen"
+   "name": "Landesforst MV – Forstämter West",
+   "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/",
+   "ergebnis": "10 Forstamtsseiten erreichbar (Karbow, Nossentiner Heide, Gädebehn, Bad Doberan, Grevesmühlen, Radelübbe, Schildfeld, Jasnitz, Sandhof, Grabow)"
   },
   {
-   "name": "Websuche (Brave)",
+   "name": "Niedersächsische Landesforsten",
+   "url": "https://www.landesforsten.de/bewirtschaften/jagd-und-wild/jagdangebote/",
+   "ergebnis": "nicht abrufbar (HTTP 502, auch beim zweiten Versuch) – betrifft Jagdangebote sowie Forstämter Neuenburg, Oerrel, Sellhorn, Fuhrberg, Unterlüß"
+  },
+  {
+   "name": "Schleswig-Holsteinische Landesforsten",
+   "url": "https://www.forst-sh.de/werte/jagd-wild/",
+   "ergebnis": "2 Einträge (Jagdseite und Preisliste, Stand 1.4.2023)"
+  },
+  {
+   "name": "Klosterkammer Hannover – Klosterforsten",
+   "url": "https://www.klosterkammer.de/klosterforsten/wild-jagd/",
+   "ergebnis": "1 Eintrag"
+  },
+  {
+   "name": "Bundesforst (BImA)",
+   "url": "https://www.bundesimmobilien.de/jagderlaubnisscheine-6b7490fa03bbd962",
+   "ergebnis": "2 Einträge (Jagderlaubnisscheine, Rothirsch Lüneburger Heide)"
+  },
+  {
+   "name": "Hamburg BUKEA – Jagd",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/agrarwirtschaft/jagd",
+   "ergebnis": "1 Eintrag (Bewerbung Jagderlaubnisschein)"
+  },
+  {
+   "name": "Kreis Herzogtum Lauenburg – Bürgerportal",
+   "url": "https://kreis-rz.buergerportal.sh/buergerportal/details/dienste/ansicht/jagderlaubnis-in-den-kreisforsten-beantragen-19888",
+   "ergebnis": "1 Eintrag"
+  },
+  {
+   "name": "KJS Herzogtum Lauenburg – Lehrrevier",
+   "url": "https://kjs-herzogtum-lauenburg.de/kreisjagerschaft/lehrrevier/",
+   "ergebnis": "1 Eintrag"
+  },
+  {
+   "name": "LJV Schleswig-Holstein – Jungjägeransitz",
+   "url": "https://ljv-sh.de/jungjaegeransitz-2026/",
+   "ergebnis": "abgelaufen (Ansitz 01.05.2026) – entfernt"
+  },
+  {
+   "name": "LJV Mecklenburg-Vorpommern – AG Junge Jäger",
+   "url": "https://www.ljv-mecklenburg-vorpommern.de/Der-Verband/Regionale-Jagdverb%C3%A4nde-Arbeitsgruppen/Arbeitsgruppen/Junge-J%C3%A4ger/",
+   "ergebnis": "1 Eintrag (Lehrprinzen-Vermittlung)"
+  },
+  {
+   "name": "Altes Haus MV – Kaarzer Holz",
+   "url": "https://www.alteshaus-mv.de/jagd",
+   "ergebnis": "1 Eintrag"
+  },
+  {
+   "name": "Wild und Hund Forum",
+   "url": "https://forum.wildundhund.de/threads/suche-anschluss-jungjaeger-aus-hamburg-ost.148212/",
+   "ergebnis": "nur Gesuch – entfernt"
+  },
+  {
+   "name": "Sachsenforst / Landesverband Lippe / Fürstliches Forstamt Südwestfalen / Hessen-Forst",
+   "url": "https://www.sbs.sachsen.de/jagdmoeglichkeiten-7822.html",
+   "ergebnis": "außerhalb der Zielregionen – entfernt"
+  },
+  {
+   "name": "WebSearch (allgemeine Suchen Begehungsschein/Drückjagd/Pacht/Jungjägerbörse/Gänse)",
    "url": "",
-   "ergebnis": "20 Abfragen (Begehungsschein zu vergeben, Begehungsschein, Jagderlaubnisschein Forstamt, Pirschbezirk zu vergeben, Mitjäger gesucht Revier), 384 Treffer, 197 neue Seiten, 4 geholt, 2 von der KI gelesen, 0 Angebote; 20 Anfragen heute, 340 im Monat 2026-12 (Limit 900)"
-  },
-  {
-   "name": "KI – bekannte Seiten frisch gelesen",
-   "url": "",
-   "ergebnis": "0 Seiten, 0 mit neuen Angaben"
-  },
-  {
-   "name": "Lokale KI (Ollama)",
-   "url": "",
-   "ergebnis": "ministral-3:8b: 2 Anfragen in 1241 s, 2 Fehler"
-  },
-  {
-   "name": "Deutsches Jagdportal",
-   "url": "https://www.deutsches-jagdportal.de/",
-   "ergebnis": "nur von Hand prüfbar (liefert Automaten Fehler 500)"
+   "ergebnis": "nichts Neues im Zielgebiet; Treffer überwiegend TED-Ausschreibungen und Tourismus"
   }
  ]
 };

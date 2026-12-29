@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-28T14:45",
+ "stand": "2026-12-29T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-29",
+   "title": "Feldhasenkebab: Vom Grill ins Pita-Brot",
+   "tag": "Wildbret",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/wildrezepte/feldhasenkebab-vom-grill/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-28",
    "title": "Ein unvergesslicher Winterabend am Ententümpel",
@@ -79,13 +86,6 @@ window.DJZ = {
   },
   {
    "date": "2026-12-21",
-   "title": "Wolfsabschuss: Streit um Brief der EU-Kommission",
-   "tag": "Wolf",
-   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolfsabschuss-streit-um-brief-der-eu-kommission/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-21",
    "title": "Erst zwei Bundesländer mit Managementplan für Wolf",
    "tag": "Wolf",
    "url": "https://www.jagdverband.de/blog/article/erst-zwei-bundeslaender-mit-managementplan-fuer-wolf/",
@@ -104,6 +104,13 @@ window.DJZ = {
    "tag": "Jagdhunde",
    "url": "https://www.jagdverband.de/blog/article/djv-und-jghv-veroeffentlichen-leitfaden-zur-jagdhundeausbildung/",
    "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Wolfsabschuss: Streit um Brief der EU-Kommission",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wolfsabschuss-streit-um-brief-der-eu-kommission/",
+   "quelle": "Jägermagazin"
   },
   {
    "date": "2026-12-20",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "Schießkinos in Deutschland - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03NHFPYTAycjFSV3JCUkVGam1SaEtZV0N3V1F6TXp2QXFiLXJhdFAwejVvbm5VVGxwWk1lOFdRN1oyMzlSLTdBYg?oc=5",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Treibjagd in Rossatz: Hund verliert rechte Vorderpfote - DJZ",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16NkVEQWFjT3ozRUpadHd5TnRWOEVZU3EwTU9GYXFLZG91dUFJUk85djRPUEI2X1dOZzA4bUl4WmhRbTRURWRKdHNYdkZOcklLWW9CVnoycUhUNW41MlFEOVRKbm1VSk9Ra2RtSjY2SXRPaDB2c1NtQQ?oc=5",
    "quelle": "DJZ"
   }
  ]
