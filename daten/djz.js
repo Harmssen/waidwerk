@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-29T06:30",
+ "stand": "2026-12-29T14:10",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-29",
+   "title": "Vogelgrippe in der Schweiz: Erster Fall seit Februar",
+   "tag": "Tiergesundheit",
+   "url": "https://www.jaegermagazin.de/artikel/vogelgrippe-in-der-schweiz-erster-fall-seit-februar/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-29",
    "title": "Feldhasenkebab: Vom Grill ins Pita-Brot",
@@ -72,17 +79,17 @@ window.DJZ = {
   },
   {
    "date": "2026-12-22",
-   "title": "Die Bache im Visier: Wann ist ein Bachenabschuss sinnvoll?",
-   "tag": "Schwarzwild",
-   "url": "https://www.jaegermagazin.de/jaeger-praxis/praxistipps/die-bache-im-visier-wann-ist-ein-bachenabschuss-sinnvoll/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-22",
    "title": "IUCN-Analyse: Artenschutz durch verantwortungsvolle Auslandsjagd",
    "tag": "Ausrüstung",
    "url": "https://www.jagdverband.de/blog/article/iucn-analyse-artenschutz-durch-verantwortungsvolle-auslandsjagd/",
    "quelle": "DJV"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Die Bache im Visier: Wann ist ein Bachenabschuss sinnvoll?",
+   "tag": "Schwarzwild",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/praxistipps/die-bache-im-visier-wann-ist-ein-bachenabschuss-sinnvoll/",
+   "quelle": "Jägermagazin"
   },
   {
    "date": "2026-12-21",
@@ -276,13 +283,6 @@ window.DJZ = {
   {
    "date": "2026-12-10",
    "title": "Schießkinos in Deutschland",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03NHFPYTAycjFSV3JCUkVGam1SaEtZV0N3V1F6TXp2QXFiLXJhdFAwejVvbm5VVGxwWk1lOFdRN1oyMzlSLTdBYg?oc=5",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Schießkinos in Deutschland - DJZ",
    "tag": "Jagd",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03NHFPYTAycjFSV3JCUkVGam1SaEtZV0N3V1F6TXp2QXFiLXJhdFAwejVvbm5VVGxwWk1lOFdRN1oyMzlSLTdBYg?oc=5",
    "quelle": "DJZ"
