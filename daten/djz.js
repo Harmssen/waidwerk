@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-29T14:10",
+ "stand": "2026-12-30T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-30",
+   "title": "Der Fasan: Herkunft, Lebensraum und wie Jäger den Besatz fördern können",
+   "tag": "Jagd",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/der-fasan-herkunft-lebensraum-besatz/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-29",
    "title": "Vogelgrippe in der Schweiz: Erster Fall seit Februar",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "Treibjagd in Rossatz: Hund verliert rechte Vorderpfote",
    "tag": "Jagdhunde",
    "url": "https://djz.de/treibjagd-in-rossatz-hund-verliert-rechte-vorderpfote/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Schießkinos in Deutschland",
-   "tag": "Jagd",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03NHFPYTAycjFSV3JCUkVGam1SaEtZV0N3V1F6TXp2QXFiLXJhdFAwejVvbm5VVGxwWk1lOFdRN1oyMzlSLTdBYg?oc=5",
    "quelle": "DJZ"
   }
  ]
