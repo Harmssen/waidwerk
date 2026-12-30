@@ -1,5 +1,5 @@
 window.DJZ = {
- "stand": "2026-12-30T06:30",
+ "stand": "2026-12-30T13:23",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
@@ -7,6 +7,13 @@ window.DJZ = {
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-30",
+   "title": "Feuerwerksverbot wegen ASP",
+   "tag": "Tiergesundheit",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/feuerwerksverbot-wegen-asp/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-30",
    "title": "Der Fasan: Herkunft, Lebensraum und wie Jäger den Besatz fördern können",
@@ -278,13 +285,6 @@ window.DJZ = {
    "title": "Österreich: Jäger stürzt mit Auto 30 Meter in die Tiefe – Hund eingeschlossen",
    "tag": "Unfall",
    "url": "https://djz.de/oesterreich-jaeger-stuerzt-mit-auto-30-meter-in-die-tiefe-hund-eingeschlossen/",
-   "quelle": "DJZ"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Treibjagd in Rossatz: Hund verliert rechte Vorderpfote",
-   "tag": "Jagdhunde",
-   "url": "https://djz.de/treibjagd-in-rossatz-hund-verliert-rechte-vorderpfote/",
    "quelle": "DJZ"
   }
  ]
