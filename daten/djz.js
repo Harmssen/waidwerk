@@ -1,12 +1,18 @@
 window.DJZ = {
- "stand": "2026-12-30T13:23",
+ "stand": "2026-12-31T06:42",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
-  "DJZ",
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2026-12-31",
+   "title": "Welches Hundefutter ist besser – nass oder trocken?",
+   "tag": "Jagdhunde",
+   "url": "https://www.jaegermagazin.de/jaeger-praxis/jagdhunde/welches-hundefutter-ist-besser-nass-oder-trocken/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-30",
    "title": "Feuerwerksverbot wegen ASP",
@@ -279,13 +285,6 @@ window.DJZ = {
    "tag": "Jagd",
    "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/fischotter-land-verdreifacht-abschuss-quote/",
    "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Österreich: Jäger stürzt mit Auto 30 Meter in die Tiefe – Hund eingeschlossen",
-   "tag": "Unfall",
-   "url": "https://djz.de/oesterreich-jaeger-stuerzt-mit-auto-30-meter-in-die-tiefe-hund-eingeschlossen/",
-   "quelle": "DJZ"
   }
  ]
 };
