@@ -1,11 +1,18 @@
 window.DJZ = {
- "stand": "2026-12-31T13:48",
+ "stand": "2027-01-01T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2027-01-01",
+   "title": "Cyberangriff: Daten von Nachsucheführern betroffen",
+   "tag": "Jagdhunde",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/cyberangriff-daten-von-nachsuchenfuehrern-betroffen/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2026-12-31",
    "title": "Welches Hundefutter ist besser – nass oder trocken?",
@@ -277,13 +284,6 @@ window.DJZ = {
    "title": "Wilderei-Verdacht bei Mittenwald: Gams angeschossen",
    "tag": "Jagd",
    "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wilderei-verdacht-bei-mittenwald-gams-angeschossen/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Fischotter: Steiermark verdreifacht Abschuss-Quote",
-   "tag": "Jagd",
-   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/fischotter-land-verdreifacht-abschuss-quote/",
    "quelle": "Jägermagazin"
   }
  ]
