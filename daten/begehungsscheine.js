@@ -1,5 +1,5 @@
 window.BEGEHUNGSSCHEINE = {
- "stand": "2027-01-01T14:43",
+ "stand": "2027-01-01T17:00",
  "angebote": [
   {
    "titel": "Begehungsschein im Hochwildrevier bei Faßberg (Südheide)",
@@ -1636,7 +1636,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "Wildbretverkauf an Private: Damwild 4,50 €/kg, Rehwild 5,00 €/kg (netto zzgl. 7 % MwSt., ganze Stücke ohne Haupt, mit Decke). Ob Jagdgäste Wild behalten dürfen, wird nicht ausdrücklich gesagt.",
    "beschreibung": "Jagd auf verschiedene Schalenwildarten vom Jagderlaubnisschein bis zur Jagdpacht. Auskunft bei den Revierförstereien oder beim Forstamt.",
    "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2027-01-01"
   },
   {
    "titel": "Forstamt Sellhorn: Jagderlaubnisscheine auf Rot-, Schwarz- und Rehwild",
@@ -1658,7 +1658,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "",
    "beschreibung": "Mehrtägige bis mehrjährige Jagderlaubnisscheine, Details im 'Jagdwegweiser' (PDF) des Forstamts. Anfrage beim Forstamt.",
    "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2027-01-01"
   },
   {
    "titel": "Forstamt Fuhrberg: Jagderlaubnisscheine und Gemeinschaftsjagden",
@@ -1681,7 +1681,7 @@ window.BEGEHUNGSSCHEINE = {
    "wildbret_info": "",
    "beschreibung": "Ein- bis mehrjährige Jagderlaubnisscheine oder Teilnahme an herbstlichen Gemeinschaftsjagden. Auskunft beim Forstamt oder den Revierförstereien.",
    "zuerst_gesehen": "2026-10-06",
-   "zuletzt_gesehen": "2026-12-28"
+   "zuletzt_gesehen": "2027-01-01"
   },
   {
    "titel": "Forstamt Unterlüß: Jagdgäste bei Bewegungsjagden",
@@ -1706,7 +1706,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Bestand (bekannte Seiten erneut geprüft)",
    "url": "",
-   "ergebnis": "73 von 80 Seiten weiter erreichbar; nicht mehr erreichbar: Begehungsschein im Hochwildrevier, Südwest-Mecklen, Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Jungjäger für eigenen Revierteil gesucht (PLZ 21**, Langfristige Jagdmöglichkeit im Niederwildrevier, , Jungjäger für eigenen Revierteil gesucht (PLZ-Gebi"
+   "ergebnis": "76 von 80 Seiten weiter erreichbar; nicht mehr erreichbar: Begehungsschein im Hochwildrevier, Südwest-Mecklen, Langfristige Jagdmöglichkeit im Niederwildrevier, , Lüneburger Heide: Langfristige Jagdmöglichkeit im , Begehungsjäger für Revier bei Plau am See gesucht"
   },
   {
    "name": "Waidscout (begehungsschein)",
@@ -1746,7 +1746,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Websuche (Brave)",
    "url": "",
-   "ergebnis": "20 Abfragen (Begehungsschein zu vergeben, Begehungsschein, Jagderlaubnisschein Forstamt, Pirschbezirk zu vergeben, Mitjäger gesucht Revier), 388 Treffer, 187 neue Seiten, 5 geholt, 3 von der KI gelesen, 0 Angebote; 20 Anfragen heute, 20 im Monat 2027-01 (Limit 900)"
+   "ergebnis": "20 Abfragen (Begehungsschein zu vergeben, Begehungsschein, Jagderlaubnisschein Forstamt, Pirschbezirk zu vergeben, Mitjäger gesucht Revier), 386 Treffer, 176 neue Seiten, 21 geholt, 2 von der KI gelesen, 0 Angebote; 20 Anfragen heute, 42 im Monat 2027-01 (Limit 900)"
   },
   {
    "name": "KI – bekannte Seiten frisch gelesen",
@@ -1756,7 +1756,7 @@ window.BEGEHUNGSSCHEINE = {
   {
    "name": "Lokale KI (Ollama)",
    "url": "",
-   "ergebnis": "ministral-3:8b: 3 Anfragen in 1268 s, 1 Fehler"
+   "ergebnis": "ministral-3:8b: 2 Anfragen in 944 s"
   },
   {
    "name": "Deutsches Jagdportal",
