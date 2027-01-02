@@ -1,11 +1,18 @@
 window.DJZ = {
- "stand": "2027-01-01T16:36",
+ "stand": "2027-01-02T06:30",
  "quelle": "https://www.djz.de/",
  "quellen": [
   "DJV",
   "Jägermagazin"
  ],
  "meldungen": [
+  {
+   "date": "2027-01-02",
+   "title": "Natürliches Gleichgewicht? Die wahren Auswirkungen des Wolfs",
+   "tag": "Wolf",
+   "url": "https://www.jaegermagazin.de/jagd-aktuell/woelfe-in-deutschland/natuerliches-gleichgewicht-die-wahren-auswirkungen-des-wolfs/",
+   "quelle": "Jägermagazin"
+  },
   {
    "date": "2027-01-01",
    "title": "Cyberangriff: Daten von Nachsucheführern betroffen",
@@ -277,13 +284,6 @@ window.DJZ = {
    "title": "Damwildhaxe mit Gemüsepfanne und Grießklößchen",
    "tag": "Wildbret",
    "url": "https://www.jaegermagazin.de/jaeger-praxis/wildrezepte/damwildhaxe-mit-gemuesepfanne-und-griesskloesschen/",
-   "quelle": "Jägermagazin"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Wilderei-Verdacht bei Mittenwald: Gams angeschossen",
-   "tag": "Jagd",
-   "url": "https://www.jaegermagazin.de/jagd-aktuell/news-fuer-jaeger/wilderei-verdacht-bei-mittenwald-gams-angeschossen/",
    "quelle": "Jägermagazin"
   }
  ]

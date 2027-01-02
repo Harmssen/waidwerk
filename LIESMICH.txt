@@ -1,7 +1,7 @@
 WAIDWERK STEINBURG – Website zum Mitnehmen
 ===========================================
 
-Paket vom: 01.01.2027
+Paket vom: 02.01.2027
 Online-Version: https://harmssen.github.io/waidwerk/
 
 STARTEN (Windows / Mac)
